@@ -213,6 +213,16 @@ async function fetchOddsForSport(sport, dateStr) {
   ].join('');
   try {
     const res = await fetch(url);
+    // Log remaining credits. Nothing read these headers before, which is why
+    // the key has silently emptied this pipeline three times — the board just
+    // goes quiet. A full run costs 3 credits per sport, so ~24/day.
+    const remaining = Number(res.headers.get('x-requests-remaining'));
+    if (Number.isFinite(remaining)) {
+      const used = res.headers.get('x-requests-used') ?? '?';
+      const line = `  [odds-quota] ${remaining} remaining (used ${used}) after ${sport}`;
+      if (remaining < 2000) console.error(`${line}  <-- LOW`);
+      else console.log(line);
+    }
     if (!res.ok) {
       const err = await res.text();
       console.error(`  Odds API error for ${sport}: ${res.status} ${err.slice(0, 200)}`);
@@ -513,24 +523,32 @@ If ${sport} has no games today, return {"picks": []}.`;
       return true;
     });
 
-    // Never publish both sides of the same total.
+    // Never publish both sides of the same market on the same game.
     //
     // On 2026-09-23 a one-match MLS slate produced "Under 3.5" and "Over 3.5"
     // on the same fixture, both marked high confidence. They cannot both win,
-    // so as a pair they carry no information and read as broken. Keep the
-    // first, drop any later pick on the same game and line.
+    // so as a pair they carry no information and read as broken.
+    //
+    // Totals were guarded first, but the same thing happens on spreads: on
+    // 2026-10-21 the board carried "Buffalo Sabres -1.5" and "Philadelphia
+    // Flyers +1.5" on the same game — opposite sides of one line, one of them
+    // guaranteed to lose. Moneylines have the same failure mode (both teams to
+    // win), and MAX_MONEYLINES below only catches it board-wide, not per game.
+    //
+    // So key on the game plus the market, not the line. Two totals on one game
+    // at different numbers (Over 44.5 and Under 47.5) are not contradictory in
+    // principle, but they are both noise and the model never means them — the
+    // stricter rule is the right one. Keep the first, drop the rest.
     {
-      const seenTotals = new Set();
+      const seenMarkets = new Set();
       picks = picks.filter(p => {
-        if (p.betType !== 'total') return true;
-        const line = String(p.pick ?? '').match(/(\d+(?:\.\d+)?)/)?.[1];
-        if (!line) return true;
-        const key = `${p.game}|${line}`;
-        if (seenTotals.has(key)) {
-          console.log(`  dropped contradictory total on ${p.game}: ${p.pick}`);
+        if (!['total', 'spread', 'moneyline'].includes(p.betType)) return true;
+        const key = `${p.game}|${p.betType}`;
+        if (seenMarkets.has(key)) {
+          console.log(`  dropped contradictory ${p.betType} on ${p.game}: ${p.pick}`);
           return false;
         }
-        seenTotals.add(key);
+        seenMarkets.add(key);
         return true;
       });
     }
@@ -1374,12 +1392,36 @@ async function main() {
                  'allowance is exhausted). Picks were built from ESPN fixtures with ' +
                  'Gemini sourcing lines by search.');
   }
+  // Never overwrite a good board with an empty one.
+  //
+  // On 2026-10-21 Gemini's prepaid credits ran out. Every sport failed at the
+  // same step, the script wrote {"sports": [], "playerProps": []}, the Action
+  // went green, and the app served an empty board on NBA opening night. Nobody
+  // noticed for three days.
+  //
+  // A board with zero picks is never a legitimate result — the generator
+  // already skips sports with no fixtures, so reaching here with nothing means
+  // the pipeline failed, not that there was nothing on. Leaving yesterday's
+  // file in place is strictly better: stale picks are clearly dated in the UI,
+  // an empty app just looks broken. Exiting non-zero turns the Action red,
+  // which is the only part of this that actually tells anyone.
+  const totalPicks = sports.reduce((n, s) => n + (s.picks?.length ?? 0), 0) + playerProps.length;
+  if (totalPicks === 0) {
+    console.error(
+      '\nFATAL: generated 0 picks across all sports — refusing to publish an empty board.\n' +
+      'The previous daily-picks.json is left untouched. This is a pipeline failure:\n' +
+      'check the Gemini key (402 = prepaid credits depleted), the Odds API quota,\n' +
+      'and ESPN availability above.'
+    );
+    process.exit(1);
+  }
+
   if (DRY_RUN) {
     console.log(`\nDRY RUN — would have written ${sports.length} sport(s):`);
     console.log(JSON.stringify(payload, null, 2));
   } else {
     writeFileSync('daily-picks.json', JSON.stringify(payload, null, 2));
-    console.log(`\nWrote ${sports.length} sport(s) to daily-picks.json`);
+    console.log(`\nWrote ${sports.length} sport(s), ${totalPicks} pick(s) to daily-picks.json`);
   }
 }
 
