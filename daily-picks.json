@@ -1,73 +1,23 @@
 {
-  "date": "2026-11-27",
-  "generatedAt": "2026-11-27T18:49:11.216Z",
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T17:28:35.399Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "Philadelphia 76ers @ Indiana Pacers",
+          "game": "Philadelphia 76ers @ Houston Rockets",
           "betType": "total",
-          "pick": "Over 230.5",
-          "odds": "-108",
-          "confidence": "medium",
-          "rationale": "The Philadelphia 76ers have been a high-scoring team recently, averaging 118.7 points over their last 10 games. They also have a strong head-to-head record against the Indiana Pacers, winning their last five matchups and averaging 119.6 points per game in those contests. While the Pacers will be without key offensive player Tyrese Haliburton, their last encounter on November 15th still resulted in a high-scoring 131-124 game, easily surpassing the current total. Given the 76ers' offensive prowess and historical success against Indiana, this game is poised to go Over the total of 230.5.",
-          "awayRecord": "15-4",
-          "homeRecord": "6-12",
-          "startTime": "2026-11-28T00:30Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Memphis Grizzlies @ Minnesota Timberwolves",
-          "betType": "total",
-          "pick": "Under 220.5",
+          "pick": "Over 219.5",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "Both the Memphis Grizzlies and Minnesota Timberwolves boast impressive 8-2 records in their last ten games, but a critical injury impacts the scoring potential for Minnesota. Anthony Edwards, a primary scorer for the Timberwolves, has been ruled OUT for this contest, which will significantly dampen their offensive output. While the last five head-to-head games averaged 232.4 combined points, three of the last five matchups between these teams have gone Under the total, including their most recent game which finished 104-95. With Edwards sidelined, expect a more defensive struggle and a final score below the 220.5 total.",
-          "awayRecord": "14-5",
+          "rationale": "The Philadelphia 76ers are severely shorthanded with Joel Embiid and LeBron James both ruled out for injury management, and Jaylen Brown also sidelined. Despite these significant absences, the Houston Rockets have been a high-scoring team, averaging 118.1 points per game in their last 10 outings. The head-to-head history between these two teams also supports a higher-scoring contest, with the Over hitting in 4 of their last 5 matchups. Furthermore, the Rockets hold a significant rest advantage, playing at home after three full days off, while the 76ers are on the second night of a back-to-back.",
+          "awayRecord": "16-4",
           "homeRecord": "14-5",
-          "startTime": "2026-11-28T01:30Z",
+          "startTime": "2026-11-29T01:30Z",
           "awayLast5": [
             "W",
             "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Golden State Warriors @ Portland Trail Blazers",
-          "betType": "total",
-          "pick": "Under 216.5",
-          "odds": "-105",
-          "confidence": "medium",
-          "rationale": "The Golden State Warriors will be severely hampered by the absence of Stephen Curry, their leading scorer, who is OUT for this game. Both the Warriors and the Portland Trail Blazers are playing on the second night of a back-to-back, which often leads to fatigue and decreased offensive efficiency. The Warriors have averaged 108.0 points in their last 10 games, while the Trail Blazers have averaged 113.1, but these figures are likely to be lower without Curry and on tired legs. Considering Curry's significant offensive impact and the back-to-back situation for both teams, the Under 216.5 is a strong play.",
-          "awayRecord": "10-8",
-          "homeRecord": "12-6",
-          "startTime": "2026-11-28T02:30Z",
-          "awayLast5": [
-            "L",
-            "L",
             "L",
             "W",
             "W"
@@ -81,45 +31,45 @@
           ]
         },
         {
-          "game": "Milwaukee Bucks @ Detroit Pistons",
+          "game": "Oklahoma City Thunder @ Milwaukee Bucks",
           "betType": "spread",
-          "pick": "Detroit Pistons -10.5",
-          "odds": "-102",
+          "pick": "Milwaukee Bucks +11.5",
+          "odds": "-112",
           "confidence": "medium",
-          "rationale": "The Milwaukee Bucks are in abysmal form this season, holding a league-worst 2-17 record, indicating a significant struggle to compete. In contrast, the Detroit Pistons have a solid 11-6 record and will be playing on their home court. While the Pistons are without Cade Cunningham, the sheer disparity in team performance and the Bucks' consistent losing make Detroit a strong candidate to cover a double-digit spread. The Bucks' struggles are profound, and even a slightly depleted Pistons team should be able to exploit their weaknesses for a comfortable victory.",
-          "awayRecord": "2-17",
-          "homeRecord": "11-6",
-          "startTime": "2026-11-28T00:30Z",
+          "rationale": "The Oklahoma City Thunder are severely impacted by injuries, with Chet Holmgren, Jalen Williams, Cason Wallace, and Jaylin Williams all ruled out for this game. This extensive list of absences significantly weakens the Thunder, who are already on a three-game losing streak and have a 2-8 record against the spread in their last 10 games. While the Milwaukee Bucks have struggled this season, their opponent's decimated roster at home provides a strong opportunity to cover a double-digit spread. The Bucks are on a back-to-back, but the Thunder's injuries are too substantial to overcome such a large handicap.",
+          "awayRecord": "10-9",
+          "homeRecord": "2-18",
+          "startTime": "2026-11-29T01:00Z",
           "awayLast5": [
             "L",
-            "L",
-            "L",
             "W",
+            "L",
+            "L",
             "L"
           ],
           "homeLast5": [
-            "W",
-            "W",
             "L",
             "L",
-            "W"
+            "W",
+            "L",
+            "L"
           ]
         },
         {
-          "game": "New Orleans Pelicans @ LA Clippers",
+          "game": "Brooklyn Nets @ Charlotte Hornets",
           "betType": "total",
-          "pick": "Over 230.5",
+          "pick": "Under 212.5",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "The LA Clippers are currently in a deep slump, having lost their last five games and posting a 3-7 record over their last ten, with their defense allowing an average of 118.7 points per game in that span. The New Orleans Pelicans, despite their own struggles at 5-14, are also dealing with significant injuries to key offensive players like McCollum, which could lead to a more open, less structured game. Given the Clippers' recent defensive struggles and tendency for high-scoring losses, combined with the Pelicans' offensive absences potentially leading to a faster pace, this game has a strong likelihood of exceeding the 230.5 total.",
-          "awayRecord": "5-14",
+          "rationale": "The Charlotte Hornets are in poor form, having won only 1 of their last 10 games and currently on a six-game losing streak, averaging a low 102.7 points per game. They are also missing key players Dennis Schroder and Kon Knueppel, with Grayson Allen questionable, further hindering their offensive production. The Brooklyn Nets are playing on the second night of a back-to-back, which can often lead to decreased offensive efficiency and a slower pace. Given the Hornets' anemic offense and significant injuries, combined with the Nets' potential fatigue, this game is projected to be a lower-scoring affair.",
+          "awayRecord": "4-14",
           "homeRecord": "4-13",
-          "startTime": "2026-11-28T02:30Z",
+          "startTime": "2026-11-28T23:00Z",
           "awayLast5": [
+            "L",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "L",
             "L"
           ],
           "homeLast5": [
@@ -128,6 +78,56 @@
             "L",
             "L",
             "L"
+          ]
+        },
+        {
+          "game": "Orlando Magic @ Washington Wizards",
+          "betType": "total",
+          "pick": "Under 218.5",
+          "odds": "-112",
+          "confidence": "medium",
+          "rationale": "The Orlando Magic are significantly shorthanded, with star Paolo Banchero, Jonathan Isaac, and Kevin Porter Jr. all ruled out, and Anthony Black questionable. These absences severely impact their offensive capabilities, as evidenced by their 108.6 points per game average over their last 10 contests. The Washington Wizards also have several players sidelined, which could affect their scoring depth. The most recent head-to-head matchup on November 23rd resulted in a 116-96 Wizards victory, totaling 212 points, which is below today's posted total. With both teams missing key offensive contributors, a lower-scoring game is highly anticipated.",
+          "awayRecord": "7-10",
+          "homeRecord": "7-12",
+          "startTime": "2026-11-28T22:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Indiana Pacers @ Chicago Bulls",
+          "betType": "total",
+          "pick": "Under 232.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The Indiana Pacers will be without their star point guard Tyrese Haliburton, a major blow to their offensive rhythm and scoring potential. Additionally, the Pacers are playing on the second night of a back-to-back, a situation that often leads to reduced offensive efficiency and overall scoring. While the Chicago Bulls have Norman Powell out, key players like Noa Essengue and Jalen Smith are probable to play. Haliburton's absence combined with the Pacers' back-to-back situation strongly suggests a slower-paced game with fewer points, making the Under on this relatively high total an attractive pick.",
+          "awayRecord": "6-13",
+          "homeRecord": "6-12",
+          "startTime": "2026-11-29T01:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "W"
           ]
         }
       ]
@@ -136,208 +136,128 @@
       "sport": "NHL",
       "picks": [
         {
-          "game": "Colorado Avalanche @ Minnesota Wild",
+          "game": "Tampa Bay Lightning vs Florida Panthers",
           "betType": "total",
-          "pick": "Under 6",
-          "odds": "+100",
+          "pick": "Over 6.5",
+          "odds": "+110",
           "confidence": "medium",
-          "rationale": "The Minnesota Wild are in excellent recent form, boasting an 8-0-2 record in their last 10 games and a strong defensive unit that ranks second in the NHL with just 2.26 goals against per game. The Colorado Avalanche will be severely hampered by the absence of superstar Nathan MacKinnon, who is expected to miss 12 weeks due to injury. This significant offensive loss for the Avalanche, combined with Minnesota's tight defense, creates a strong scenario for a lower-scoring game, making the Under 6 a high-confidence pick.",
-          "awayRecord": "14-7-3",
-          "homeRecord": "18-4-5",
-          "startTime": "2026-11-27T21:00Z",
+          "rationale": "Both teams are on a back-to-back, which often leads to more open play and defensive lapses. The Tampa Bay Lightning are significantly impacted by injuries to key defensemen Victor Hedman (questionable) and Erik Cernak (day-to-day), and forward Pontus Holmberg is out for four weeks, weakening their defensive core. Conversely, the Florida Panthers are getting healthier with the return of Aleksander Barkov and Brad Marchand, bolstering their offensive capabilities. Historically, 8 of the last 10 head-to-head matchups between these two Florida rivals have gone over the total, indicating a trend towards high-scoring affairs. These factors combined strongly suggest a game exceeding the 6.5 goal total.",
+          "awayRecord": "15-8-2",
+          "homeRecord": "15-8-3",
+          "startTime": "2026-11-28T23:00Z",
           "awayLast5": [
-            "L",
+            "W",
             "W",
             "L",
-            "W",
-            "W"
+            "L",
+            "L"
           ],
           "homeLast5": [
-            "W",
-            "W",
+            "L",
             "L",
             "W",
-            "L"
+            "W",
+            "W"
           ]
         },
         {
-          "game": "Dallas Stars @ St. Louis Blues",
+          "game": "Utah Mammoth vs Dallas Stars",
           "betType": "total",
           "pick": "Over 5.5",
-          "odds": "-120",
+          "odds": "-130",
           "confidence": "high",
-          "rationale": "The St. Louis Blues have demonstrated a propensity for high-scoring games recently, with their last 10 games showing a 6-2-2 record and featuring scores like 5-3, 7-5, 6-3, and 5-3. Both the Stars and Blues are performing well this season, suggesting a competitive matchup. The Blues' consistent involvement in games exceeding the 5.5 total indicates a strong likelihood of this trend continuing, making the Over 5.5 a confident play.",
-          "awayRecord": "15-7-2",
-          "homeRecord": "13-9-3",
-          "startTime": "2026-11-27T19:00Z",
+          "rationale": "Both the Utah Mammoth and Dallas Stars are playing on the second night of a back-to-back, which can lead to fatigue and defensive breakdowns. The Mammoth are particularly vulnerable defensively, dealing with multiple key injuries including Michael Carcone, John Marino, Nick Schmaltz, and Nate Schmidt. Utah's previous game was a high-scoring 6-5 shootout victory where their defense was noted as having significant problems. The last head-to-head meeting between these teams also resulted in a high-scoring 6-3 game. Given these circumstances, an offensive tilt is highly probable.",
+          "awayRecord": "14-10-3",
+          "homeRecord": "15-8-2",
+          "startTime": "2026-11-29T01:00Z",
           "awayLast5": [
             "W",
-            "W",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Vancouver Canucks @ Philadelphia Flyers",
-          "betType": "spread",
-          "pick": "Philadelphia Flyers -1.5",
-          "odds": "+100",
-          "confidence": "high",
-          "rationale": "The Vancouver Canucks are in dismal form, coming off a 5-1 loss yesterday and holding a league-worst 4.41 goals against per game this season. Compounding their struggles, the Canucks are playing on a back-to-back. The Philadelphia Flyers have a significant head-to-head advantage, winning 4 of their last 5 matchups against Vancouver with a +5 goal differential. Given Vancouver's poor performance and the Flyers' strong historical record in this pairing, Philadelphia covering the -1.5 spread is a high-confidence pick.",
-          "awayRecord": "6-20-1",
-          "homeRecord": "9-12-6",
-          "startTime": "2026-11-27T20:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "W",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Pittsburgh Penguins @ Buffalo Sabres",
-          "betType": "total",
-          "pick": "Under 6.5",
-          "odds": "-105",
-          "confidence": "medium",
-          "rationale": "The Buffalo Sabres will be without key offensive contributors Zach Benson (upper body) and Noah Ostlund (undisclosed) for today's game, with Benson being a particularly significant loss as the team's third-leading scorer. These absences are expected to severely limit Buffalo's scoring potential. With a relatively high total of 6.5, the diminished offensive firepower of the Sabres strongly points towards an Under outcome for this matchup.",
-          "awayRecord": "7-15-2",
-          "homeRecord": "11-10-4",
-          "startTime": "2026-11-28T01:00Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
             "W",
             "L",
             "W",
             "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "L"
           ]
         },
         {
-          "game": "Winnipeg Jets @ New York Islanders",
+          "game": "Washington Capitals vs St. Louis Blues",
           "betType": "moneyline",
-          "pick": "Winnipeg Jets",
-          "odds": "+100",
-          "confidence": "medium",
-          "rationale": "The Winnipeg Jets have a dominant head-to-head record against the New York Islanders, winning 5 of their last 7 meetings and holding a 4-1-0 record in the last 5 matchups with a +5 goal differential. Furthermore, the Islanders are missing key forward Kyle Palmieri, who is out for the season with a knee injury, weakening their lineup. The Jets have also won their last three straight games against the Islanders, including a recent 4-3 overtime victory on November 20, 2026. This combination of H2H superiority and a critical injury for the Islanders makes the Winnipeg Jets moneyline a high-confidence selection.",
-          "awayRecord": "13-9-4",
-          "homeRecord": "12-7-5",
-          "startTime": "2026-11-28T00:30Z",
+          "pick": "St. Louis Blues",
+          "odds": "-102",
+          "confidence": "high",
+          "rationale": "The St. Louis Blues are in strong form at home, having won their last four consecutive games at Enterprise Center. They also boast a dominant head-to-head record against the Washington Capitals, winning 7 of their last 10 matchups, including a 3-0 victory in their most recent encounter. The Capitals, on the other hand, have been struggling on the road, losing their last three away games and four of their last five overall. Despite both teams playing on a back-to-back, the Blues' superior home performance and historical advantage in this matchup make them a confident moneyline pick.",
+          "awayRecord": "11-12-0",
+          "homeRecord": "14-9-3",
+          "startTime": "2026-11-29T00:00Z",
           "awayLast5": [
             "L",
-            "W",
+            "L",
             "L",
             "W",
-            "W"
+            "L"
           ],
           "homeLast5": [
             "W",
-            "L",
+            "W",
             "W",
             "L",
             "W"
           ]
-        }
-      ]
-    },
-    {
-      "sport": "NFL",
-      "picks": [
+        },
         {
-          "game": "Denver Broncos vs Pittsburgh Steelers",
+          "game": "Winnipeg Jets vs New Jersey Devils",
           "betType": "spread",
-          "pick": "Denver Broncos -4.5",
-          "odds": "-119",
-          "confidence": "high",
-          "rationale": "The Pittsburgh Steelers are in significant disarray, having benched and subsequently released quarterback Aaron Rodgers this week, forcing Mason Rudolph into the starting role on short notice. Conversely, the Denver Broncos are one of the league's hottest teams, boasting an 8-2 record and riding a six-game winning streak, putting them in contention for the AFC's top seed. Denver's offensive line has been stellar, allowing only 12 sacks in 10 games, which should effectively neutralize a Steelers pass rush that is weakened by the absence of key linebackers Alex Highsmith (ankle) and Cole Holcomb (OUT). The betting line movement from Denver -2.5 to -4.5, coupled with 83% of spread bets on the Broncos, strongly indicates sharp money favoring Denver to cover.",
-          "awayRecord": "8-2",
-          "homeRecord": "6-4",
-          "startTime": "2026-11-27T20:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Denver Broncos vs Pittsburgh Steelers",
-          "betType": "total",
-          "pick": "Under 36.5",
-          "odds": "-107",
+          "pick": "Winnipeg Jets +1.5",
+          "odds": "-162",
           "confidence": "medium",
-          "rationale": "The total for this game has seen substantial line movement, dropping from an opening of 39.5 points to the current 36.5, signaling that professional money is heavily backing the Under. Pittsburgh's offense is expected to struggle with Mason Rudolph stepping in at quarterback on short notice amidst the team's recent turmoil, especially given their offensive line allowed a league-worst 31 sacks with Rodgers. The Steelers are likely to lean heavily on their run game with Jaylen Warren, which can help keep the clock moving and limit offensive possessions, contributing to a lower-scoring affair. Additionally, the forecast for rain and wind in Pittsburgh further supports a defensive, grind-it-out game with fewer points.",
-          "awayRecord": "8-2",
-          "homeRecord": "6-4",
-          "startTime": "2026-11-27T20:00Z",
+          "rationale": "Both the Winnipeg Jets and New Jersey Devils are on the second night of a back-to-back, which can level the playing field. The Jets have a remarkable head-to-head record against the Devils, currently holding a five-game winning streak and having won six of their last seven meetings. Over the last ten years, the Devils have struggled significantly against the Jets, posting a 3-13-3 record. This consistent historical dominance by Winnipeg in this specific matchup provides a strong indication that they will either win or keep the game within one goal.",
+          "awayRecord": "14-9-4",
+          "homeRecord": "18-8-0",
+          "startTime": "2026-11-29T00:00Z",
           "awayLast5": [
             "W",
-            "W",
+            "L",
             "W",
             "W",
             "W"
           ],
           "homeLast5": [
-            "W",
-            "W",
-            "W",
             "L",
-            "L"
+            "L",
+            "W",
+            "W",
+            "W"
           ]
         },
         {
-          "game": "Denver Broncos vs Pittsburgh Steelers",
-          "betType": "moneyline",
-          "pick": "Denver Broncos -239",
-          "odds": "-239",
-          "confidence": "high",
-          "rationale": "The Denver Broncos enter this contest on a commanding six-game winning streak, holding an impressive 8-2 record, while the Pittsburgh Steelers are reeling from two consecutive losses and significant organizational turmoil surrounding their quarterback situation. Denver has demonstrated strong performance as a favorite, boasting a 17-5 outright record as a road favorite and winning all five games this season when favored on the moneyline. The moneyline has seen substantial movement from Denver -142 to -239, with 90% of moneyline bets placed on the Broncos, reflecting high market confidence in their ability to secure an outright victory. Despite Pittsburgh's undefeated home record this season, the dramatic quarterback change and key defensive injuries make a Broncos win highly probable.",
-          "awayRecord": "8-2",
-          "homeRecord": "6-4",
-          "startTime": "2026-11-27T20:00Z",
+          "game": "Toronto Maple Leafs vs Pittsburgh Penguins",
+          "betType": "total",
+          "pick": "Over 6.5",
+          "odds": "-135",
+          "confidence": "medium",
+          "rationale": "Both the Toronto Maple Leafs and Pittsburgh Penguins are playing on consecutive nights, which can lead to tired defensive efforts and more scoring opportunities. The Penguins are coming off a high-scoring 6-3 victory over the Buffalo Sabres, snapping a five-game losing skid and suggesting their offense is finding its rhythm. The Maple Leafs are also dealing with a key defensive injury, as defenseman Chris Tanev left their last game and did not return, potentially weakening their blue line. These factors combine to create a favorable environment for a game exceeding 6.5 goals.",
+          "awayRecord": "10-14-3",
+          "homeRecord": "8-15-2",
+          "startTime": "2026-11-29T00:00Z",
           "awayLast5": [
-            "W",
-            "W",
-            "W",
+            "L",
+            "L",
+            "L",
             "W",
             "W"
           ],
           "homeLast5": [
-            "W",
-            "W",
-            "W",
             "L",
-            "L"
+            "L",
+            "L",
+            "L",
+            "W"
           ]
         }
       ]
@@ -346,90 +266,40 @@
       "sport": "NCAAF",
       "picks": [
         {
-          "game": "App State Mountaineers @ South Alabama Jaguars",
+          "game": "SMU Mustangs @ Stanford Cardinal",
           "betType": "total",
-          "pick": "Under 56.5",
-          "odds": "-110",
+          "pick": "Under 60.5",
+          "odds": "-112",
           "confidence": "medium",
-          "rationale": "App State's offense has been struggling significantly, failing to score more than 23 points in their last four games, with two of those wins coming by a combined five points. South Alabama is expected to lean heavily on their run game, which tends to shorten games and limit scoring opportunities. This aligns with the consensus that the Under 56.5 fits the game script, making it a strong play.",
+          "rationale": "Multiple sources indicate a strong trend for the Under in SMU road games and Stanford home games, with the 61.5 line not being covered in 8 of the last 10 SMU road games and 15 of the last 20 Stanford home games. SMU's recent road losses have been notably low-scoring, including a 24-3 defeat to Notre Dame. Both teams are dealing with key offensive injuries, as SMU is missing an RB and WR, while Stanford is without two WRs and two safeties. These factors, combined with the general trend, strongly suggest a lower-scoring affair than the posted total.",
           "awayRecord": "7-4",
           "homeRecord": "6-5",
-          "startTime": "2026-11-27T20:00Z",
+          "startTime": "2026-11-28T20:30Z",
           "awayLast5": [
             "W",
             "L",
-            "L",
             "W",
-            "W"
+            "L",
+            "L"
           ],
           "homeLast5": [
-            "L",
-            "L",
+            "W",
+            "W",
             "L",
             "W",
             "W"
           ]
         },
         {
-          "game": "Florida Gators @ Florida State Seminoles",
-          "betType": "spread",
-          "pick": "Florida Gators -6.5",
-          "odds": "-108",
-          "confidence": "high",
-          "rationale": "Florida State's roster is severely depleted by injuries, particularly at running back, and their rushing defense ranks among the worst in the Power 4. Florida, conversely, is much healthier and has a significant advantage in coaching stability with a new head coach in Jon Sumrall. The Gators have also dominated this rivalry recently, winning the last two and five of the last seven matchups, with favorites covering the spread in the last four contests.",
+          "game": "Oklahoma Sooners @ Missouri Tigers",
+          "betType": "total",
+          "pick": "Under 41.5",
+          "odds": "-105",
+          "confidence": "medium",
+          "rationale": "Both Oklahoma and Missouri are dealing with significant offensive injuries, with Oklahoma missing a key WR and Missouri's star RB Ahmad Hardy not at 100%, alongside multiple other offensive players out or questionable. The last head-to-head matchup between these teams was a low-scoring 17-6 contest, totaling only 23 points. Missouri's defense has been consistently strong, and the combined offensive struggles due to these injuries are expected to keep the score well under the total of 41.5.",
           "awayRecord": "7-4",
-          "homeRecord": "5-6",
-          "startTime": "2026-11-27T20:30Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "W",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Temple Owls @ Memphis Tigers",
-          "betType": "total",
-          "pick": "Under 66.5",
-          "odds": "-115",
-          "confidence": "medium",
-          "rationale": "Temple's offense is severely hampered by key injuries, with running back Sam Brown V and tight end Peter Clarke out for the season, contributing to their inability to consistently score. The Owls have failed to reach 20 points in two of their last four games, and this 66.5 total is 10 points higher than any total they've faced this season. While Memphis's offense is potent, Temple's offensive struggles make it highly unlikely they will contribute enough to push the game Over this elevated total.",
-          "awayRecord": "2-9",
-          "homeRecord": "8-3",
-          "startTime": "2026-11-27T20:30Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "W",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "North Dakota State Bison @ San José State Spartans",
-          "betType": "spread",
-          "pick": "North Dakota State Bison -9.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "North Dakota State enters this game on a three-game winning streak and boasts a strong 9-2 record in their inaugural FBS season. San Jose State, in contrast, has been inconsistent, losing their last two games and four of their last five at home. Analysts are confident in NDSU's ability to cover a similar spread, highlighting their offensive efficiency and San Jose State's struggles.",
-          "awayRecord": "9-2",
-          "homeRecord": "5-7",
-          "startTime": "2026-11-27T20:30Z",
+          "homeRecord": "7-4",
+          "startTime": "2026-11-28T21:15Z",
           "awayLast5": [
             "W",
             "L",
@@ -439,89 +309,86 @@
           ],
           "homeLast5": [
             "L",
-            "L",
             "W",
             "L",
-            "L"
+            "L",
+            "W"
           ]
         },
         {
-          "game": "Air Force Falcons @ New Mexico Lobos",
+          "game": "USC Trojans @ UCLA Bruins",
           "betType": "total",
-          "pick": "Under 42.5",
+          "pick": "Under 45.5",
           "odds": "-108",
           "confidence": "medium",
-          "rationale": "This matchup features two of the nation's top run defenses, with New Mexico leading in total defense and ranking third against the run, allowing only 73.5 rushing yards per game. Air Force's defense has also been exceptional, conceding just 18.1 points per game over their last four contests. Given both teams' reliance on strong ground games and stout defensive units, possessions are expected to be limited, favoring a lower-scoring affair. The Under 41.5 was also a recommended pick, reinforcing the expectation of a defensive battle.",
-          "awayRecord": "9-2",
-          "homeRecord": "9-2",
-          "startTime": "2026-11-27T21:30Z",
+          "rationale": "UCLA is facing significant quarterback issues with Ty Dieffenbach doubtful due to a lower-body injury and Nico Iamaleava out for the season, severely hampering their offensive potential. UCLA's defense has been a formidable unit this season, allowing only 14.5 points per game. Furthermore, historical betting trends show UCLA hitting the Under in home games, with a 12-6 record in home lined games. The combination of UCLA's defensive strength and offensive struggles due to injuries points to a low-scoring game.",
+          "awayRecord": "8-3",
+          "homeRecord": "10-1",
+          "startTime": "2026-11-28T20:30Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
           "homeLast5": [
             "W",
             "W",
             "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Troy Trojans @ Arkansas State Red Wolves",
+          "betType": "total",
+          "pick": "Under 47.5",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "Both Troy and Arkansas State are currently on three-game losing streaks and have demonstrated significant offensive struggles in recent games, with scores like 45-7 for Troy and 48-3 for Arkansas State. Key offensive injuries further limit their scoring potential, as Troy is without tight end Jackson Worley for the season and Arkansas State is missing running back Devin Spencer and right tackle Sterling Wiggins. The last head-to-head matchup between these two teams was a low-scoring 23-10 game, well under the current total, reinforcing the expectation for a defensive battle.",
+          "awayRecord": "4-7",
+          "homeRecord": "4-7",
+          "startTime": "2026-11-28T20:00Z",
+          "awayLast5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Baylor Bears @ Houston Cougars",
+          "betType": "moneyline",
+          "pick": "Houston Cougars",
+          "odds": "-160",
+          "confidence": "medium",
+          "rationale": "Houston enters this game with a strong 8-3 overall record and an undefeated 5-0 record when playing at home this season. In contrast, Baylor, while 6-5, is dealing with a significant injury list that includes two 'Out' players and seven more listed as 'Questionable,' which will severely impact their depth and performance. Despite Houston's recent struggles against the spread (3-8 ATS), their dominant home form and Baylor's extensive injury woes make them a solid moneyline play at home against a compromised opponent.",
+          "awayRecord": "6-5",
+          "homeRecord": "8-3",
+          "startTime": "2026-11-29T02:30Z",
+          "awayLast5": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
             "L",
             "W"
           ]
-        }
-      ]
-    },
-    {
-      "sport": "NCAAB",
-      "picks": [
-        {
-          "game": "Oakland Golden Grizzlies @ Houston Cougars",
-          "betType": "spread",
-          "pick": "Houston Cougars -36.5",
-          "odds": "-110",
-          "confidence": "high",
-          "rationale": "Houston, ranked #1, is a dominant 6-0 team with a +22.4 scoring differential, while Oakland is 1-7 with a -21.9 scoring differential, indicating a vast disparity in team quality. Oakland has suffered multiple blowout losses this season, including by 46, 32, and 41 points. Houston has demonstrated its ability to cover large spreads, having done so in their last two consecutive home games. Given Oakland's struggling offense (67.4 PPG) and porous defense (89.3 PPG allowed), Houston is well-positioned to cover this significant spread.",
-          "awayRecord": "1-7",
-          "homeRecord": "6-0",
-          "startTime": "2026-11-28T00:30Z"
-        },
-        {
-          "game": "Western Kentucky Hilltoppers @ Illinois Fighting Illini",
-          "betType": "total",
-          "pick": "Over 175.5",
-          "odds": "-115",
-          "confidence": "medium",
-          "rationale": "Illinois has been an offensive juggernaut, scoring 133, 114, 99, and 108 points in recent victories. Western Kentucky has also been involved in high-scoring contests, with game totals of 191 and 164 points in their recent schedule. Both teams exhibit a strong offensive prowess and a tendency for fast-paced games. The combined offensive firepower and recent scoring trends from both sides strongly suggest that the total points will exceed 175.5.",
-          "awayRecord": "5-2",
-          "homeRecord": "6-1",
-          "startTime": "2026-11-27T23:00Z"
-        },
-        {
-          "game": "Texas Longhorns @ Saint Mary's Gaels",
-          "betType": "total",
-          "pick": "Over 160.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Both Texas (7-0) and Saint Mary's (7-1) are coming off high-scoring games on a quick turnaround, having played yesterday. Texas is averaging an impressive 93.7 points per game this season. Saint Mary's has also consistently put up big numbers, with recent scores including 90, 105, 84, 94, and 95 points. The offensive efficiency and recent scoring outputs from both teams, coupled with potential defensive fatigue from back-to-back games, create a strong expectation for a high-scoring affair that will push the total Over 160.5.",
-          "awayRecord": "7-0",
-          "homeRecord": "7-1",
-          "startTime": "2026-11-27T22:00Z"
-        },
-        {
-          "game": "Creighton Bluejays @ Gonzaga Bulldogs",
-          "betType": "total",
-          "pick": "Over 160.5",
-          "odds": "-109",
-          "confidence": "medium",
-          "rationale": "Creighton enters this tournament final on a significant offensive surge, having scored at least 88 points in their last three games, with their last two contests exceeding 172 combined points. While Gonzaga's defense has been solid recently, their offense ranks 7th in efficiency, and historical matchups between these two teams have often resulted in high totals, including a 195-point game. With both teams playing their third game in a short span, potential fatigue could lead to a faster pace and less stringent defense, favoring the Over 160.5.",
-          "awayRecord": "6-1",
-          "homeRecord": "5-1",
-          "startTime": "2026-11-28T04:00Z"
-        },
-        {
-          "game": "Tennessee Volunteers @ Louisville Cardinals",
-          "betType": "moneyline",
-          "pick": "Louisville Cardinals",
-          "odds": "-155",
-          "confidence": "medium",
-          "rationale": "Louisville holds a significant historical advantage over Tennessee, having won their last five head-to-head matchups. The Cardinals are currently in strong offensive form, averaging 88.2 points per game in their last five victories. While Tennessee is undefeated, Louisville's proven ability to consistently defeat the Volunteers, combined with their current scoring prowess, makes them a confident moneyline pick. The implied home-court advantage for Louisville, as listed in the verified lines, further strengthens this selection.",
-          "awayRecord": "7-0",
-          "homeRecord": "5-1",
-          "startTime": "2026-11-28T02:00Z"
         }
       ]
     },
@@ -529,31 +396,49 @@
       "sport": "MLS",
       "picks": [
         {
-          "game": "Inter Miami CF @ Columbus Crew",
+          "game": "San Jose Earthquakes @ Houston Dynamo FC",
           "betType": "total",
-          "pick": "Over 3.5",
-          "odds": "-105",
+          "pick": "Over 2.5",
+          "odds": "-135",
+          "confidence": "high",
+          "rationale": "San Jose Earthquakes have seen Both Teams To Score (BTTS) in 4 of their last 5 games and in 68% of their matches this season. The last five head-to-head matchups between these teams have averaged 2.6 goals, with 18 of 32 all-time meetings producing three or more goals. Both teams are missing key defensive players, with Houston's Jimmy Maurer (back injury) and San Jose's DeJuan Jones (Achilles tendon injury) confirmed out. This combination of offensive trends and defensive absences strongly points to a higher-scoring affair, making the Over 2.5 a confident pick.",
+          "startTime": "2026-11-28T19:30Z"
+        },
+        {
+          "game": "New England Revolution @ Philadelphia Union",
+          "betType": "total",
+          "pick": "Under 3.5",
+          "odds": "-175",
+          "confidence": "high",
+          "rationale": "Despite Philadelphia Union's league-best expected goals (2.45 per match) and total shots (18.8 per match), their last five head-to-head matches against New England Revolution have averaged only 2.2 goals. The market is heavily favoring the Under 3.5 at -175, indicating strong confidence in a lower-scoring game. While Philadelphia is dealing with key defensive injuries to Alejandro Bedoya (eye) and Andre Blake (groin), the historical head-to-head trend and the significant line movement align with the Under.",
+          "startTime": "2026-11-28T21:30Z"
+        },
+        {
+          "game": "Nashville SC @ FC Cincinnati",
+          "betType": "total",
+          "pick": "Under 3.5",
+          "odds": "-165",
+          "confidence": "high",
+          "rationale": "While the overall head-to-head average for these teams is 3.2 goals in their last five meetings, recent matchups have been lower scoring, including Nashville's 2-0 away win and FC Cincinnati's 1-0 victory in their last two encounters. Nashville SC boasts an excellent defense, finishing first in the Eastern Conference with a 71-25 goal tally and remaining unbeaten at home throughout the regular season. FC Cincinnati is missing midfielder Tah Anunga due to a leg injury, which could further impact their offensive flow. The strong market lean towards the Under 3.5 at -165 further supports this pick.",
+          "startTime": "2026-11-28T23:30Z"
+        },
+        {
+          "game": "St. Louis CITY SC @ LAFC",
+          "betType": "total",
+          "pick": "Over 2.5",
+          "odds": "-185",
           "confidence": "medium",
-          "rationale": "Columbus Crew is in exceptional scoring form, netting 27 goals in their last 10 matches, averaging 2.7 goals per game. Inter Miami's defense has been struggling, conceding six goals in their last two outings and is significantly impacted by multiple defensive injuries, including Sergio Reguilon and David Ayala. The head-to-head history between these teams shows a tendency for high-scoring games, with their last ten meetings averaging 3.7 total goals. Given Inter Miami's need to push for a win in this playoff series after losing Game 1, an open and high-scoring match is highly probable.",
-          "startTime": "2026-11-28T01:00Z"
+          "rationale": "The most recent match between these two teams, played on November 23, 2026, resulted in a 3-2 scoreline, clearly indicating a propensity for goals. Both St. Louis CITY SC and LAFC have demonstrated strong offensive capabilities this season, scoring 62 and 52 goals respectively. LAFC's home form is good, with 9 wins in 17 matches, while St. Louis also has a strong offensive record. The market is heavily backing the Over 2.5 at -185, reflecting an expectation of a high-scoring game, aligning with recent H2H and offensive output.",
+          "startTime": "2026-11-29T01:30Z"
         },
         {
-          "game": "Vancouver Whitecaps @ Real Salt Lake",
-          "betType": "total",
-          "pick": "Under 2.5",
-          "odds": "+125",
-          "confidence": "high",
-          "rationale": "Vancouver Whitecaps secured a 2-0 victory with a clean sheet in Game 1 against Real Salt Lake and has kept clean sheets in all three of their wins against RSL this season. Both teams are missing key offensive players, with Vancouver's top scorer Brian White (20 goals) out due to injury and Real Salt Lake missing Diego Luna. The last three head-to-head matches in 2026 between these clubs have all finished with under 2.5 goals. Furthermore, the betting line has seen significant movement towards the Under 2.5, suggesting sharp money is backing a lower-scoring affair.",
-          "startTime": "2026-11-28T03:00Z"
-        },
-        {
-          "game": "Inter Miami CF @ Columbus Crew",
+          "game": "FC Dallas @ Portland Timbers",
           "betType": "moneyline",
-          "pick": "Columbus Crew",
-          "odds": "+130",
-          "confidence": "high",
-          "rationale": "Columbus Crew is currently in outstanding form, having won six consecutive MLS matches, scoring 18 goals and conceding only 4 during this impressive run. They convincingly defeated Inter Miami 3-0 in Game 1 of their playoff series, played away from home. Inter Miami is severely depleted by injuries, particularly on defense, and has managed only one win in their last five MLS fixtures. Columbus also boasts a strong home record and has remained unbeaten against Inter Miami in all three of their 2026 encounters.",
-          "startTime": "2026-11-28T01:00Z"
+          "pick": "FC Dallas",
+          "odds": "+200",
+          "confidence": "medium",
+          "rationale": "FC Dallas has a strong head-to-head record against Portland Timbers, winning 3 of their last 5 meetings, including a decisive 3-0 victory on November 21, 2026. FC Dallas is in very good recent form, with 5 wins, 3 draws, and 2 losses in their last 10 games, and a 'Very Good' overall season form. While Portland Timbers average 2.18 goals scored at home, FC Dallas's recent dominance in this specific matchup and their solid overall form make them an attractive underdog at +200.",
+          "startTime": "2026-11-29T03:30Z"
         }
       ]
     }
