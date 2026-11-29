@@ -1,5 +1,211 @@
 [
   {
+    "date": "2026-11-28",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Philadelphia 76ers @ Houston Rockets",
+            "betType": "total",
+            "pick": "Over 219.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Philadelphia 76ers 93, Houston Rockets 131"
+          },
+          {
+            "game": "Oklahoma City Thunder @ Milwaukee Bucks",
+            "betType": "spread",
+            "pick": "Milwaukee Bucks +11.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Oklahoma City Thunder 111, Milwaukee Bucks 119"
+          },
+          {
+            "game": "Brooklyn Nets @ Charlotte Hornets",
+            "betType": "total",
+            "pick": "Under 212.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Brooklyn Nets 118, Charlotte Hornets 116"
+          },
+          {
+            "game": "Orlando Magic @ Washington Wizards",
+            "betType": "total",
+            "pick": "Under 218.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Orlando Magic 116, Washington Wizards 91"
+          },
+          {
+            "game": "Indiana Pacers @ Chicago Bulls",
+            "betType": "total",
+            "pick": "Under 232.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Indiana Pacers 107, Chicago Bulls 108"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Tampa Bay Lightning vs Florida Panthers",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "+110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Tampa Bay Lightning 2, Florida Panthers 1"
+          },
+          {
+            "game": "Utah Mammoth vs Dallas Stars",
+            "betType": "total",
+            "pick": "Over 5.5",
+            "odds": "-130",
+            "confidence": "high",
+            "result": "W",
+            "score": "Utah Mammoth 4, Dallas Stars 7"
+          },
+          {
+            "game": "Washington Capitals vs St. Louis Blues",
+            "betType": "moneyline",
+            "pick": "St. Louis Blues",
+            "odds": "-102",
+            "confidence": "high",
+            "result": "L",
+            "score": "Washington Capitals 4, St. Louis Blues 1"
+          },
+          {
+            "game": "Winnipeg Jets vs New Jersey Devils",
+            "betType": "spread",
+            "pick": "Winnipeg Jets +1.5",
+            "odds": "-162",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Winnipeg Jets 1, New Jersey Devils 2"
+          },
+          {
+            "game": "Toronto Maple Leafs vs Pittsburgh Penguins",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-135",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Toronto Maple Leafs 2, Pittsburgh Penguins 3"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "SMU Mustangs @ Stanford Cardinal",
+            "betType": "total",
+            "pick": "Under 60.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "L",
+            "score": "SMU Mustangs 34, Stanford Cardinal 35"
+          },
+          {
+            "game": "Oklahoma Sooners @ Missouri Tigers",
+            "betType": "total",
+            "pick": "Under 41.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Oklahoma Sooners 34, Missouri Tigers 31"
+          },
+          {
+            "game": "USC Trojans @ UCLA Bruins",
+            "betType": "total",
+            "pick": "Under 45.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "L",
+            "score": "USC Trojans 45, UCLA Bruins 10"
+          },
+          {
+            "game": "Troy Trojans @ Arkansas State Red Wolves",
+            "betType": "total",
+            "pick": "Under 47.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Troy Trojans 7, Arkansas State Red Wolves 21"
+          },
+          {
+            "game": "Baylor Bears @ Houston Cougars",
+            "betType": "moneyline",
+            "pick": "Houston Cougars",
+            "odds": "-160",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Baylor Bears 27, Houston Cougars 30"
+          }
+        ]
+      },
+      {
+        "sport": "MLS",
+        "picks": [
+          {
+            "game": "San Jose Earthquakes @ Houston Dynamo FC",
+            "betType": "total",
+            "pick": "Over 2.5",
+            "odds": "-135",
+            "confidence": "high",
+            "result": "W",
+            "score": "San Jose Earthquakes 2, Houston Dynamo FC 3"
+          },
+          {
+            "game": "New England Revolution @ Philadelphia Union",
+            "betType": "total",
+            "pick": "Under 3.5",
+            "odds": "-175",
+            "confidence": "high",
+            "result": "W",
+            "score": "New England Revolution 0, Philadelphia Union 1"
+          },
+          {
+            "game": "Nashville SC @ FC Cincinnati",
+            "betType": "total",
+            "pick": "Under 3.5",
+            "odds": "-165",
+            "confidence": "high",
+            "result": "W",
+            "score": "Nashville SC 0, FC Cincinnati 1"
+          },
+          {
+            "game": "St. Louis CITY SC @ LAFC",
+            "betType": "total",
+            "pick": "Over 2.5",
+            "odds": "-185",
+            "confidence": "medium",
+            "result": "W",
+            "score": "St. Louis CITY SC 1, LAFC 4"
+          },
+          {
+            "game": "FC Dallas @ Portland Timbers",
+            "betType": "moneyline",
+            "pick": "FC Dallas",
+            "odds": "+200",
+            "confidence": "medium",
+            "result": "L",
+            "score": "FC Dallas 2, Portland Timbers 2"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-11-27",
     "sports": [
       {
@@ -6284,162 +6490,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Kent State Golden Flashes 10, Sacramento State Hornets 31"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-10-29",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Cleveland Cavaliers vs Atlanta Hawks",
-            "betType": "spread",
-            "pick": "Cleveland Cavaliers +1.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cleveland Cavaliers 111, Atlanta Hawks 114"
-          },
-          {
-            "game": "Cleveland Cavaliers vs Atlanta Hawks",
-            "betType": "total",
-            "pick": "Under 237.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Cleveland Cavaliers 111, Atlanta Hawks 114"
-          },
-          {
-            "game": "Sacramento Kings vs New Orleans Pelicans",
-            "betType": "spread",
-            "pick": "New Orleans Pelicans -5.5",
-            "odds": "-120",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Sacramento Kings 120, New Orleans Pelicans 132"
-          },
-          {
-            "game": "Sacramento Kings vs New Orleans Pelicans",
-            "betType": "total",
-            "pick": "Under 236.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Sacramento Kings 120, New Orleans Pelicans 132"
-          },
-          {
-            "game": "Memphis Grizzlies vs Portland Trail Blazers",
-            "betType": "total",
-            "pick": "Over 232.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Memphis Grizzlies 124, Portland Trail Blazers 103"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Carolina Panthers vs Green Bay Packers",
-            "betType": "total",
-            "pick": "O/U 46.5 — Under",
-            "odds": "+100",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Carolina Panthers 19, Green Bay Packers 27"
-          },
-          {
-            "game": "Carolina Panthers vs Green Bay Packers",
-            "betType": "spread",
-            "pick": "Carolina Panthers +3.5",
-            "odds": "-108",
-            "confidence": "high",
-            "result": "L",
-            "score": "Carolina Panthers 19, Green Bay Packers 27"
-          },
-          {
-            "game": "Carolina Panthers vs Green Bay Packers",
-            "betType": "prop",
-            "pick": "Christian Watson Over 71.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "high",
-            "result": "W",
-            "score": "Christian Watson: 113 Receiving Yards (line 71.5)"
-          },
-          {
-            "game": "Carolina Panthers vs Green Bay Packers",
-            "betType": "prop",
-            "pick": "Tucker Kraft Over 46.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Tucker Kraft: 53 Receiving Yards (line 46.5)"
-          },
-          {
-            "game": "Carolina Panthers vs Green Bay Packers",
-            "betType": "prop",
-            "pick": "Darren Waller Over 19.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Darren Waller: 11 Receiving Yards (line 19.5)"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Florida Atlantic Owls @ North Texas Mean Green",
-            "betType": "total",
-            "pick": "Over 77.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Florida Atlantic Owls 41, North Texas Mean Green 48"
-          },
-          {
-            "game": "Troy Trojans @ James Madison Dukes",
-            "betType": "total",
-            "pick": "Under 51.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Troy Trojans 24, James Madison Dukes 21"
-          },
-          {
-            "game": "Florida Atlantic Owls @ North Texas Mean Green",
-            "betType": "spread",
-            "pick": "North Texas Mean Green -14.5",
-            "odds": "+100",
-            "confidence": "high",
-            "result": "L",
-            "score": "Florida Atlantic Owls 41, North Texas Mean Green 48"
-          },
-          {
-            "game": "Troy Trojans @ James Madison Dukes",
-            "betType": "spread",
-            "pick": "James Madison Dukes -18.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Troy Trojans 24, James Madison Dukes 21"
-          },
-          {
-            "game": "Troy Trojans @ James Madison Dukes",
-            "betType": "spread",
-            "pick": "Troy Trojans +18.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Troy Trojans 24, James Madison Dukes 21"
           }
         ]
       }
