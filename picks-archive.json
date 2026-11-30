@@ -1,5 +1,202 @@
 [
   {
+    "date": "2026-11-29",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "LA Clippers vs Golden State Warriors",
+            "betType": "total",
+            "pick": "LA Clippers @ Golden State Warriors Under 215.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "?",
+            "score": "LA Clippers 103, Golden State Warriors 105"
+          },
+          {
+            "game": "Denver Nuggets vs Toronto Raptors",
+            "betType": "total",
+            "pick": "Denver Nuggets @ Toronto Raptors Under 223.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "?",
+            "score": "Denver Nuggets 105, Toronto Raptors 118"
+          },
+          {
+            "game": "Phoenix Suns vs Utah Jazz",
+            "betType": "spread",
+            "pick": "Phoenix Suns -4.5",
+            "odds": "-118",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Phoenix Suns 105, Utah Jazz 112"
+          },
+          {
+            "game": "Miami Heat vs Cleveland Cavaliers",
+            "betType": "total",
+            "pick": "Miami Heat @ Cleveland Cavaliers Over 239.5",
+            "odds": "-118",
+            "confidence": "medium",
+            "result": "?",
+            "score": "Miami Heat 124, Cleveland Cavaliers 119"
+          },
+          {
+            "game": "Los Angeles Lakers vs Memphis Grizzlies",
+            "betType": "total",
+            "pick": "Los Angeles Lakers @ Memphis Grizzlies Over 230.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "?",
+            "score": "Los Angeles Lakers 103, Memphis Grizzlies 95"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Minnesota Wild vs Chicago Blackhawks",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-142",
+            "confidence": "high",
+            "result": "W",
+            "score": "Minnesota Wild 2, Chicago Blackhawks 3"
+          },
+          {
+            "game": "Vancouver Canucks vs Boston Bruins",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Vancouver Canucks 3, Boston Bruins 4"
+          },
+          {
+            "game": "Vancouver Canucks vs Boston Bruins",
+            "betType": "spread",
+            "pick": "Boston Bruins -1.5",
+            "odds": "-118",
+            "confidence": "high",
+            "result": "L",
+            "score": "Vancouver Canucks 3, Boston Bruins 4"
+          },
+          {
+            "game": "Minnesota Wild vs Chicago Blackhawks",
+            "betType": "spread",
+            "pick": "Minnesota Wild -1.5",
+            "odds": "+105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Minnesota Wild 2, Chicago Blackhawks 3"
+          },
+          {
+            "game": "Minnesota Wild vs Chicago Blackhawks",
+            "betType": "moneyline",
+            "pick": "Minnesota Wild",
+            "odds": "-250",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Minnesota Wild 2, Chicago Blackhawks 3"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Seattle Seahawks vs San Francisco 49ers",
+            "betType": "total",
+            "pick": "Under 40.5",
+            "odds": "-111",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Seattle Seahawks 17, San Francisco 49ers 20"
+          },
+          {
+            "game": "New England Patriots vs Los Angeles Chargers",
+            "betType": "total",
+            "pick": "Under 36.5",
+            "odds": "-116",
+            "confidence": "high",
+            "result": "L",
+            "score": "New England Patriots 35, Los Angeles Chargers 10"
+          },
+          {
+            "game": "Baltimore Ravens vs Houston Texans",
+            "betType": "total",
+            "pick": "Over 47.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Baltimore Ravens 23, Houston Texans 26"
+          },
+          {
+            "game": "New York Giants vs Indianapolis Colts",
+            "betType": "spread",
+            "pick": "Indianapolis Colts +4.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "New York Giants 34, Indianapolis Colts 30"
+          },
+          {
+            "game": "New York Jets vs Miami Dolphins",
+            "betType": "spread",
+            "pick": "Miami Dolphins +6.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New York Jets 23, Miami Dolphins 12"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Memphis Tigers vs Dayton Flyers",
+            "betType": "spread",
+            "pick": "Dayton Flyers +5.5",
+            "odds": "-110",
+            "confidence": "high",
+            "result": "W",
+            "score": "Memphis Tigers 70, Dayton Flyers 78"
+          },
+          {
+            "game": "Memphis Tigers vs Dayton Flyers",
+            "betType": "total",
+            "pick": "Over 153.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Memphis Tigers 70, Dayton Flyers 78"
+          },
+          {
+            "game": "Queens University Royals vs Houston Cougars",
+            "betType": "spread",
+            "pick": "Houston Cougars -35.5",
+            "odds": "-115",
+            "confidence": "high",
+            "result": "L",
+            "score": "Queens University Royals 60, Houston Cougars 95"
+          },
+          {
+            "game": "Queens University Royals vs Houston Cougars",
+            "betType": "total",
+            "pick": "Under 154.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Queens University Royals 60, Houston Cougars 95"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-11-28",
     "sports": [
       {
@@ -6334,162 +6531,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Orlando City SC 0, Charlotte FC 4"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-10-30",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Charlotte Hornets @ Washington Wizards",
-            "betType": "total",
-            "pick": "O/U 219.5 Over",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Charlotte Hornets 79, Washington Wizards 95"
-          },
-          {
-            "game": "Chicago Bulls @ Boston Celtics",
-            "betType": "total",
-            "pick": "O/U 234.5 Under",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Chicago Bulls 111, Boston Celtics 125"
-          },
-          {
-            "game": "Detroit Pistons @ Brooklyn Nets",
-            "betType": "spread",
-            "pick": "Detroit Pistons -8.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Detroit Pistons 110, Brooklyn Nets 94"
-          },
-          {
-            "game": "New York Knicks @ Philadelphia 76ers",
-            "betType": "total",
-            "pick": "O/U 226.5 Under",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "?",
-            "score": "New York Knicks 93, Philadelphia 76ers 98"
-          },
-          {
-            "game": "Indiana Pacers @ Miami Heat",
-            "betType": "total",
-            "pick": "O/U 237.5 Over",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Indiana Pacers 125, Miami Heat 145"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "New Jersey Devils @ Vegas Golden Knights",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-130",
-            "confidence": "high",
-            "result": "L",
-            "score": "New Jersey Devils 5, Vegas Golden Knights 2"
-          },
-          {
-            "game": "Winnipeg Jets @ Florida Panthers",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Winnipeg Jets 2, Florida Panthers 5"
-          },
-          {
-            "game": "Seattle Kraken @ Calgary Flames",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-102",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Seattle Kraken 2, Calgary Flames 6"
-          },
-          {
-            "game": "New Jersey Devils @ Vegas Golden Knights",
-            "betType": "moneyline",
-            "pick": "Vegas Golden Knights",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New Jersey Devils 5, Vegas Golden Knights 2"
-          },
-          {
-            "game": "New Jersey Devils @ Vegas Golden Knights",
-            "betType": "spread",
-            "pick": "Vegas Golden Knights -1.5",
-            "odds": "+215",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New Jersey Devils 5, Vegas Golden Knights 2"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Tulane Green Wave vs Charlotte 49ers",
-            "betType": "total",
-            "pick": "Under 47.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Tulane Green Wave 38, Charlotte 49ers 31"
-          },
-          {
-            "game": "Kent State Golden Flashes vs Sacramento State Hornets",
-            "betType": "total",
-            "pick": "Over 46.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Kent State Golden Flashes 10, Sacramento State Hornets 31"
-          },
-          {
-            "game": "Baylor Bears vs UCF Knights",
-            "betType": "total",
-            "pick": "Under 48.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Baylor Bears 41, UCF Knights 9"
-          },
-          {
-            "game": "Tulane Green Wave vs Charlotte 49ers",
-            "betType": "spread",
-            "pick": "Tulane Green Wave -8.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Tulane Green Wave 38, Charlotte 49ers 31"
-          },
-          {
-            "game": "Kent State Golden Flashes vs Sacramento State Hornets",
-            "betType": "spread",
-            "pick": "Kent State Golden Flashes -7.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Kent State Golden Flashes 10, Sacramento State Hornets 31"
           }
         ]
       }
