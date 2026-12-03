@@ -1,97 +1,227 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T06:46:43.281Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T11:15:27.914Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "Charlotte Hornets vs Boston Celtics",
+          "game": "Washington Wizards vs Miami Heat",
+          "betType": "total",
+          "pick": "Over 230.5",
+          "odds": "Over (-106) / Under (-114)",
+          "confidence": "high",
+          "rationale": "The Miami Heat boast the league's top-scoring offense at 118.6 points per game while ranking 24th in defensive scoring, creating an ideal recipe for a high-scoring environment. Washington has lost three straight games and struggles defensively, ranking 23rd in points allowed while giving up high conversion rates. Miami has dominated the recent head-to-head series by winning 8 of the last 9 meetings, regularly pushing the pace against the struggling Wizards. With zero injuries listed for the high-powered Heat, expect their star-driven attack to exploit Washington's porous defense and cruise past the total.",
+          "awayRecord": "7-14",
+          "homeRecord": "13-7",
+          "startTime": "2026-12-04T00:30Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Cleveland Cavaliers vs Chicago Bulls",
+          "betType": "total",
+          "pick": "Under 237.5",
+          "odds": "Over (-106) / Under (-114)",
+          "confidence": "high",
+          "rationale": "Cleveland will be missing Evan Mobley due to a toe injury, and James Harden is listed as questionable with an illness that kept him out of their previous contest. The Cavaliers' offense stalled down the stretch without Harden recently, managing just 16 fourth-quarter points in their last outing. Meanwhile, Chicago is dealing with backcourt depth issues with Norman Powell sidelined by a hamstring strain. The head-to-head trend and recent tactical adjustments point toward a more physical, half-court struggle under the total line.",
+          "awayRecord": "9-12",
+          "homeRecord": "8-12",
+          "startTime": "2026-12-04T01:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Utah Jazz vs Portland Trail Blazers",
+          "betType": "total",
+          "pick": "Under 224.5",
+          "odds": "Over (-110) / Under (-110)",
+          "confidence": "high",
+          "rationale": "The Portland Trail Blazers will play their fourth consecutive game without Damian Lillard, who remains sidelined due to calf injury management. Lillard's absence has caused Portland's three-point shooting efficiency to completely dry up, shooting a dismal 24.2% from deep over their last three games including an 8-of-38 stinker against Minnesota. The Jazz are heavily depleted themselves with Lauri Markkanen and Jaren Jackson Jr. out, severely limiting their offensive ceiling. This combination of missing elite primary scorers and severely depressed perimeter shooting makes the under a high-confidence play.",
+          "awayRecord": "5-17",
+          "homeRecord": "14-7",
+          "startTime": "2026-12-04T03:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Cleveland Cavaliers vs Chicago Bulls",
           "betType": "spread",
-          "pick": "Charlotte Hornets +12.5 (-115)",
+          "pick": "Chicago Bulls +4.5",
+          "odds": "Cleveland Cavaliers -4.5 (-104) / Chicago Bulls +4.5 (-118)",
+          "confidence": "medium",
+          "rationale": "The Chicago Bulls already secured a victory over the Cavaliers earlier this season on November 23 and enter this matchup having won four straight games. Cleveland is dealing with significant roster turbulence as Evan Mobley remains out and primary playmaker James Harden is questionable due to an illness. The short-handed Cavaliers struggled offensively in their last game, whereas the Bulls have momentum at home in the United Center. Grabbing 4.5 points with a surging home underdog facing a depleted opponent offers strong value.",
+          "awayRecord": "9-12",
+          "homeRecord": "8-12",
+          "startTime": "2026-12-04T01:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Utah Jazz vs Portland Trail Blazers",
+          "betType": "spread",
+          "pick": "Portland Trail Blazers -10.5",
+          "odds": "Utah Jazz +10.5 (-110) / Portland Trail Blazers -10.5 (-110)",
+          "confidence": "medium",
+          "rationale": "Despite playing without Damian Lillard, the Trail Blazers sport a strong 14-7 record and maintain elite rebounding advantages behind Donovan Clingan while holding opponents to 109.7 points per game. The Utah Jazz sit deep in the basement of the Western Conference at 5-17 and are missing vital pieces like Lauri Markkanen and Jaren Jackson Jr. Portland won the first head-to-head meeting earlier this year comfortably by 22 points in Salt Lake City, 112-90. Expect the superior depth of the Blazers to wear down a heavily short-handed Jazz squad on their home floor.",
+          "awayRecord": "5-17",
+          "homeRecord": "14-7",
+          "startTime": "2026-12-04T03:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "picks": [
+        {
+          "game": "Florida Panthers vs Toronto Maple Leafs",
+          "betType": "total",
+          "pick": "Under 6.5",
+          "odds": "-122",
+          "confidence": "high",
+          "rationale": "The Florida Panthers visit the Toronto Maple Leafs at Scotiabank Arena in a high-profile Atlantic Division showdown. Both teams feature tight defensive structures and strong goaltending, with Sergei Bobrovsky facing his former club in what projects to be a tactical, lower-scoring affair. Head-to-head trends and computer models lean toward a tighter game than the 6.5 line suggests. Expect both squads to check tightly in the neutral zone, keeping the total under the number.",
+          "awayRecord": "16-9-3",
+          "homeRecord": "11-14-4",
+          "startTime": "2026-12-04T00:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Colorado Avalanche vs Detroit Red Wings",
+          "betType": "total",
+          "pick": "Under 5.5",
+          "odds": "+110",
+          "confidence": "medium",
+          "rationale": "The Colorado Avalanche hit the road to take on the Detroit Red Wings at Little Caesars Arena. While Colorado's offense is explosive, Detroit has leaned heavily into low-scoring, structured defensive games to compensate for roster limitations. The 5.5 total is low, but recent head-to-head meetings in Detroit frequently trend toward tightly contested, physical battles where goaltenders steal the show. Look for a 3-2 type of game that stays under the threshold.",
+          "awayRecord": "17-7-3",
+          "homeRecord": "10-14-3",
+          "startTime": "2026-12-04T00:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "New Jersey Devils vs Ottawa Senators",
+          "betType": "spread",
+          "pick": "New Jersey Devils +1.5",
+          "odds": "-225",
+          "confidence": "high",
+          "rationale": "The New Jersey Devils carry a stellar 20-8-0 record and a five-game winning streak into Canada's capital to face the Ottawa Senators. New Jersey has shown remarkable resilience on the road this season, controlling play efficiently even when missing key personnel. Ottawa is tough at the Canadian Tire Centre, but the Devils' depth and current form make them a very safe bet on the puck line to keep it close or win outright.",
+          "awayRecord": "20-8-0",
+          "homeRecord": "18-8-3",
+          "startTime": "2026-12-04T00:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Washington Capitals vs Edmonton Oilers",
+          "betType": "total",
+          "pick": "Over 6.5",
           "odds": "-115",
           "confidence": "medium",
-          "rationale": "The Boston Celtics host a struggling Charlotte Hornets squad at TD Garden, sitting at 13-8 against a Hornets team trying to find footing at 5-14. While Boston boasts superior talent and home-court advantage, laying 12.5 points in a regular season conference matchup is a substantial margin. Charlotte's recent form shows fight in keeping games within arm's reach when catching double-digit points, and the Celtics have occasionally rotated or managed minutes with their depth. Expect Boston to secure the win, but the Hornets do enough defensively and offensively to cover the large spread.",
-          "awayRecord": "5-14",
-          "homeRecord": "13-8",
-          "startTime": "2026-12-03T00:30Z",
+          "rationale": "The Washington Capitals travel to Edmonton for an exciting clash against the Oilers during Alex Ovechkin's much-anticipated visit. Edmonton's high-octane offense featuring Connor McDonald regularly pushes games into high-scoring environments, especially against defensively vulnerable opponents. Washington will look to trade chances in an up-tempo atmosphere, making the over 6.5 total a sharp choice for tonight's slate.",
+          "awayRecord": "13-12-0",
+          "homeRecord": "19-7-4",
+          "startTime": "2026-12-04T01:00Z",
           "awayLast5": [
             "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Orlando Magic vs Dallas Mavericks",
-          "betType": "total",
-          "pick": "Under 219.5 (-118)",
-          "odds": "-118",
-          "confidence": "high",
-          "rationale": "The Orlando Magic travel to face the Dallas Mavericks in a matchup featuring two teams trending toward defensive structure. Orlando operates at a deliberate pace and relies heavily on half-court execution, while Dallas has tightened up its defensive rotations under recent form. The total line sitting at 219.5 reflects expectations of an up-tempo game, but both teams' recent head-to-head trends and defensive profiles point toward a slower, more physical grind. Expect both squads to struggle to break past efficiency thresholds, comfortably cashing the under.",
-          "awayRecord": "9-10",
-          "homeRecord": "12-8",
-          "startTime": "2026-12-03T01:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Sacramento Kings vs Phoenix Suns",
-          "betType": "total",
-          "pick": "Under 224.5 (-110)",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "The Sacramento Kings visit the Phoenix Suns with Sacramento struggling mightily at 2-18 and missing key rotation pieces like Maxime Raynaud and Ben Simmons. Phoenix holds a 9-11 record and leans on Devin Booker to generate offense, but their overall tempo has been throttled by injuries and cautious pace management. With Sacramento's offense severely depleted and ranking near the bottom of the league in efficiency, points will be hard to come by on both ends. This line of 224.5 is inflated based on historical Phoenix matchups, making the under a strong value play.",
-          "awayRecord": "2-18",
-          "homeRecord": "9-11",
-          "startTime": "2026-12-03T02:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Minnesota Timberwolves vs LA Clippers",
-          "betType": "total",
-          "pick": "Under 216.5 (-108)",
-          "odds": "-108",
-          "confidence": "medium",
-          "rationale": "The Minnesota Timberwolves bring their stellar 16-6 record on the road to face a depleted 5-15 LA Clippers side at the Intuit Dome. Minnesota's defensive identity underpins everything they do, consistently locking down opponents and keeping games in low-scoring, half-court environments. The Clippers, missing core rhythm without a fully healthy cast, often struggle to find consistent secondary scoring against elite perimeter defenses. At 216.5, this total accounts for Minnesota's defensive suppression, but the under remains favored as the Timberwolves control the tempo from the opening tip.",
-          "awayRecord": "16-6",
-          "homeRecord": "5-15",
-          "startTime": "2026-12-03T03:30Z",
-          "awayLast5": [
-            "W",
             "W",
             "L",
             "W",
@@ -99,31 +229,6 @@
           ],
           "homeLast5": [
             "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "New York Knicks vs Milwaukee Bucks",
-          "betType": "moneyline",
-          "pick": "New York Knicks (-320)",
-          "odds": "-320",
-          "confidence": "medium",
-          "rationale": "The New York Knicks hit the road to take on a reeling Milwaukee Bucks team that has stumbled to a dismal 4-18 start. New York sits comfortably at 12-9 with a much more cohesive rotation and high-intensity defensive approach under Tom Thibodeau. Milwaukee continues to deal with severe roster disarray and a lack of form, dropping deep into the Eastern Conference basement. While heavy moneylines carry inherent risk, the talent and stability gap between these two squads makes the Knicks an exceptionally safe outright winner.",
-          "awayRecord": "12-9",
-          "homeRecord": "4-18",
-          "startTime": "2026-12-03T01:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
             "L",
             "L",
             "W",
@@ -133,80 +238,80 @@
       ]
     },
     {
-      "sport": "NHL",
+      "sport": "NFL",
       "picks": [
         {
-          "game": "Tampa Bay Lightning vs Montreal Canadiens",
+          "game": "Kansas City Chiefs vs Los Angeles Rams",
           "betType": "total",
-          "pick": "Under 5.5",
-          "odds": "+105",
-          "confidence": "medium",
-          "rationale": "The Montreal Canadiens are mired in a severe five-game losing streak and struggling mightily to generate offense, highlighted by a recent 1-0 overtime defeat against Utah. Meanwhile, Tampa Bay plays a tight defensive style on the road, leaning on Andrei Vasilevskiy who boasts a stellar historical record against Montreal. Expect a low-scoring, playoff-intensity rematch of their recent postseason series with scoring chances at a premium. The under offers great plus-money value given Montreal's current offensive slump.",
-          "awayRecord": "16-8-2",
-          "homeRecord": "14-9-5",
-          "startTime": "2026-12-03T00:30Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Pittsburgh Penguins vs St. Louis Blues",
-          "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-108",
-          "confidence": "medium",
-          "rationale": "The Pittsburgh Penguins bring one of the league's most porous defensive units into St. Louis, sporting an abysmal .871 team save percentage and surrendering high volumes of scoring chances. St. Louis has shown strong offensive capabilities lately, powered by key contributors like Robert Thomas and Dylan Holloway. With Pittsburgh's leaky goaltending and defensive breakdowns on full display in recent losses, this matchup points toward an open, high-scoring affair that clears the 6.5 total.",
-          "awayRecord": "9-16-2",
-          "homeRecord": "14-10-3",
-          "startTime": "2026-12-03T01:00Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Winnipeg Jets vs Utah Mammoth",
-          "betType": "total",
-          "pick": "Under 6.5",
-          "odds": "-130",
+          "pick": "Under 42.5",
+          "odds": "Under (-102)",
           "confidence": "high",
-          "rationale": "The Utah Mammoth are severely depleted offensively, missing top goal-scorers Logan Cooley and Nick Schmaltz alongside standout defenseman Mikhail Sergachev due to injuries. Despite these heavy absences, Karel Vejmelka anchored them to a 1-0 shutout win last time out by relying on a disciplined, low-risk defensive structure. Winnipeg has also stumbled offensively over their last two contests, failing to sustain leads and struggling to finish chances. This combination of Utah's defensive resilience without key skaters and Winnipeg's recent offensive friction makes the under a very solid play.",
-          "awayRecord": "14-11-4",
-          "homeRecord": "15-11-3",
-          "startTime": "2026-12-03T02:30Z",
+          "rationale": "The Kansas City Chiefs enter this matchup at 8-3 relying heavily on an elite defense, coming off a low-scoring 13-10 battle against Buffalo. The Los Angeles Rams (7-4) are dealing with notable offensive line attrition, missing Coleman Shelton while key weapons manage minor tags. Both squads lean on disciplined, high-stakes game plans with major playoff positioning on the line in prime time. With Kansas City's recent trend of low-scoring defensive grinds and the total sitting at 42.5, the under represents a strong value edge.",
+          "awayRecord": "8-3",
+          "homeRecord": "7-4",
+          "startTime": "2026-12-04T01:15Z",
           "awayLast5": [
-            "W",
-            "W",
-            "W",
             "L",
+            "W",
+            "W",
+            "W",
             "L"
           ],
           "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Kansas City Chiefs vs Los Angeles Rams",
+          "betType": "spread",
+          "pick": "Los Angeles Rams +1.5",
+          "odds": "+1.5 (-111)",
+          "confidence": "medium",
+          "rationale": "The Los Angeles Rams hold a strong 7-4 record and return to the friendly confines of SoFi Stadium for this prime-time showcase. Kansas City comes in at 8-3 but faces key injuries on the offensive line, including Trey Smith being ruled out. Sharp money has shown slight hesitation on laying points with the Chiefs on the road against a well-coached Rams team. Expect a tight, possession-by-possession battle where catching over a field-goal equivalent spread provides a solid safety cushion.",
+          "awayRecord": "8-3",
+          "homeRecord": "7-4",
+          "startTime": "2026-12-04T01:15Z",
+          "awayLast5": [
             "L",
             "W",
             "W",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Kansas City Chiefs vs Los Angeles Rams",
+          "betType": "moneyline",
+          "pick": "Los Angeles Rams",
+          "odds": "+102",
+          "confidence": "medium",
+          "rationale": "The Los Angeles Rams are playing inspired football at 7-4 and hold home-field advantage at SoFi Stadium against an 8-3 Chiefs squad missing crucial offensive linemen like Trey Smith. Matthew Stafford and Sean McVay have plenty of tactical answers to navigate Kansas City's pressure schemes. Given the plus-money payout at +102, backing the home underdog outright aligns well with the situational constraints and injury disadvantages facing the visitors.",
+          "awayRecord": "8-3",
+          "homeRecord": "7-4",
+          "startTime": "2026-12-04T01:15Z",
+          "awayLast5": [
             "L",
+            "W",
+            "W",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
             "W"
           ]
         }
@@ -216,69 +321,41 @@
       "sport": "NCAAB",
       "picks": [
         {
-          "game": "Minnesota Golden Gophers vs Michigan State Spartans",
-          "betType": "total",
-          "pick": "Under 138.5",
-          "odds": "-113",
-          "confidence": "medium",
-          "rationale": "Michigan State hosts Minnesota in a Big Ten clash at the Breslin Center where defensive intensity typically dominates conference openers. The Spartans enter with a 6-1 record built heavily on a gritty defensive identity, allowing just 66.1 points per game. Minnesota is dealing with backcourt injuries as Winters Grady is ruled out and Cade Tyson remains questionable, which will further limit their offensive ceiling on the road. Head-to-head trends and the sluggish nature of early Big Ten games point toward a half-court battle. To cash the under, both squads need to struggle from deep and maintain high defensive pressure for 40 minutes.",
-          "awayRecord": "7-1",
-          "homeRecord": "6-1",
-          "startTime": "2026-12-02T23:30Z"
-        },
-        {
-          "game": "Kentucky Wildcats vs Virginia Cavaliers",
+          "game": "Western Illinois Leathernecks vs Indiana Hoosiers",
           "betType": "spread",
-          "pick": "Virginia Cavaliers -13.5",
-          "odds": "-112",
-          "confidence": "high",
-          "rationale": "Undefeated Virginia returns to John Paul Jones Arena to host Kentucky in an elite SEC/ACC Challenge matchup. The Cavaliers sit at a pristine 9-0 on the season with their trademark pack-line defense suffocating opponents, while Kentucky enters at a shaky 4-3 following recent offensive struggles. Kentucky's perimeter shooting has been inconsistent, and they will find it nearly impossible to crack Virginia's disciplined home defense. Historical trends show Virginia dominating opponents in Charlottesville by double digits when holding a clear form advantage. For the spread to cover, Virginia's defense must limit second-chance points and dictate a slow tempo from the opening tip.",
-          "awayRecord": "4-3",
+          "pick": "Western Illinois Leathernecks +37.5",
+          "odds": "-114",
+          "confidence": "medium",
+          "rationale": "The 9-0 Indiana Hoosiers host the struggling 2-8 Western Illinois Leathernecks at Simon Skjodt Assembly Hall. Western Illinois will likely be missing their leading scorer and rebounder Daivion Traylor, compounding an already severe offensive deficiency as they rank 354th nationally in adjusted offensive efficiency. However, a 37.5-point spread is an astronomical margin in college basketball, even against a high-major opponent on a roll. Indiana is coming off a physical conference game against Rutgers on Tuesday, creating a potential flat spot or slow start on short rest. For the bet to cover, Western Illinois simply needs to avoid a complete offensive collapse and rely on Indiana easing off the gas late.",
+          "awayRecord": "2-8",
           "homeRecord": "9-0",
-          "startTime": "2026-12-03T00:15Z"
-        },
-        {
-          "game": "Vanderbilt Commodores vs Notre Dame Fighting Irish",
-          "betType": "spread",
-          "pick": "Notre Dame Fighting Irish +6.5",
-          "odds": "-118",
-          "confidence": "medium",
-          "rationale": "Notre Dame returns to Purcell Pavilion to host an undefeated Vanderbilt squad in an intriguing ACC/SEC Challenge matchup. Notre Dame boasts a stellar 6-0 home record and has historically covered the number at home, going 16-20 in recent home stretches including 6 straight ATS at home when catching points. Vanderbilt comes in at 8-0 but has struggled to cover large spreads on the road historically. Although Vanderbilt's offense has been electric, Notre Dame's disciplined home court advantage and solid rebounding should keep this game well within the 6.5-point margin. Notre Dame needs to control the pace and hit timely perimeter shots to secure the cover.",
-          "awayRecord": "8-0",
-          "homeRecord": "8-1",
-          "startTime": "2026-12-03T00:15Z"
-        },
-        {
-          "game": "Alabama Crimson Tide vs Miami Hurricanes",
-          "betType": "total",
-          "pick": "Over 169.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Alabama and Miami meet in Coral Gables for an immediate rematch of their high-scoring thriller just days ago at the Players Era Festival, where Miami won an 87-81 shootout. Both teams feature explosive, up-tempo offenses led by elite guard play like Aden Holloway, completely shunning slow-paced possessions. The previous meeting combined for 168 points, and both coaching staffs lean heavily into fast-break transition opportunities rather than locking down defensively. With revenge on Alabama's mind and Miami comfortable playing at a blistering pace at home, this total should easily sail over. Both teams simply need to maintain their typical high shooting efficiency from the field.",
-          "awayRecord": "6-2",
-          "homeRecord": "7-2",
-          "startTime": "2026-12-03T02:15Z"
-        },
-        {
-          "game": "Washington Huskies vs USC Trojans",
-          "betType": "total",
-          "pick": "Over 152.5",
-          "odds": "-108",
-          "confidence": "medium",
-          "rationale": "USC hosts Washington in a high-total conference matchup at the Galen Center featuring two teams trending toward fast offensive tempos. Both the Trojans and Huskies have showcased strong scoring outputs over their last ten games while exhibiting occasional lapses on the defensive perimeter. The high opening total reflects both teams' preference for transition baskets and high possession counts. For this over to cash, both backcourts must convert their open looks early and push the tempo whenever defensive rebounds are secured.",
-          "awayRecord": "6-2",
-          "homeRecord": "7-1",
-          "startTime": "2026-12-03T03:30Z",
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "L"
-          ]
+          "startTime": "2026-12-03T23:00Z"
         }
       ]
     }
   ],
-  "playerProps": []
+  "playerProps": [
+    {
+      "player": "Scoot Henderson",
+      "team": "Portland Trail Blazers",
+      "game": "Utah Jazz vs Portland Trail Blazers",
+      "propType": "points",
+      "pick": "Scoot Henderson Over 17.5 Points",
+      "odds": "-110",
+      "confidence": "high",
+      "rationale": "With Damian Lillard ruled out due to injury management, Scoot Henderson assumes an expanded offensive burden and heavy minutes in the backcourt. Facing a porous Utah Jazz defense that ranks near the bottom of the league, Henderson will see plenty of usage and transition opportunities. His prop line has not fully adjusted to account for the full scoring load he carries in Lillard's absence.",
+      "caution": null
+    },
+    {
+      "player": "Keyonte George",
+      "team": "Utah Jazz",
+      "game": "Utah Jazz vs Portland Trail Blazers",
+      "propType": "assists",
+      "pick": "Keyonte George Over 6.5 Assists",
+      "odds": "-115",
+      "confidence": "medium",
+      "rationale": "Keyonte George acts as the primary engine for the Utah offense, leading the team in both points and assists. Facing the Portland Trail Blazers tonight, George will command near-total control of the half-court initiation with multiple rotation pieces sidelined. Expect him to exploit Portland's defensive rotations and clear this assist threshold comfortably through heavy pick-and-roll volume.",
+      "caution": null
+    }
+  ]
 }
