@@ -1,5 +1,175 @@
 [
   {
+    "date": "2026-12-03",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Washington Wizards vs Miami Heat",
+            "betType": "total",
+            "pick": "Over 230.5",
+            "odds": "Over (-106) / Under (-114)",
+            "confidence": "high",
+            "result": "W",
+            "score": "Washington Wizards 121, Miami Heat 125"
+          },
+          {
+            "game": "Cleveland Cavaliers vs Chicago Bulls",
+            "betType": "total",
+            "pick": "Under 237.5",
+            "odds": "Over (-106) / Under (-114)",
+            "confidence": "high",
+            "result": "W",
+            "score": "Cleveland Cavaliers 116, Chicago Bulls 104"
+          },
+          {
+            "game": "Utah Jazz vs Portland Trail Blazers",
+            "betType": "total",
+            "pick": "Under 224.5",
+            "odds": "Over (-110) / Under (-110)",
+            "confidence": "high",
+            "result": "L",
+            "score": "Utah Jazz 109, Portland Trail Blazers 118"
+          },
+          {
+            "game": "Cleveland Cavaliers vs Chicago Bulls",
+            "betType": "spread",
+            "pick": "Chicago Bulls +4.5",
+            "odds": "Cleveland Cavaliers -4.5 (-104) / Chicago Bulls +4.5 (-118)",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Cleveland Cavaliers 116, Chicago Bulls 104"
+          },
+          {
+            "game": "Utah Jazz vs Portland Trail Blazers",
+            "betType": "spread",
+            "pick": "Portland Trail Blazers -10.5",
+            "odds": "Utah Jazz +10.5 (-110) / Portland Trail Blazers -10.5 (-110)",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Utah Jazz 109, Portland Trail Blazers 118"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Florida Panthers vs Toronto Maple Leafs",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-122",
+            "confidence": "high",
+            "result": "W",
+            "score": "Florida Panthers 2, Toronto Maple Leafs 1"
+          },
+          {
+            "game": "Colorado Avalanche vs Detroit Red Wings",
+            "betType": "total",
+            "pick": "Under 5.5",
+            "odds": "+110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Colorado Avalanche 4, Detroit Red Wings 0"
+          },
+          {
+            "game": "New Jersey Devils vs Ottawa Senators",
+            "betType": "spread",
+            "pick": "New Jersey Devils +1.5",
+            "odds": "-225",
+            "confidence": "high",
+            "result": "W",
+            "score": "New Jersey Devils 5, Ottawa Senators 1"
+          },
+          {
+            "game": "Washington Capitals vs Edmonton Oilers",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Washington Capitals 2, Edmonton Oilers 4"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Kansas City Chiefs vs Los Angeles Rams",
+            "betType": "total",
+            "pick": "Under 42.5",
+            "odds": "Under (-102)",
+            "confidence": "high",
+            "result": "W",
+            "score": "Kansas City Chiefs 17, Los Angeles Rams 10"
+          },
+          {
+            "game": "Kansas City Chiefs vs Los Angeles Rams",
+            "betType": "spread",
+            "pick": "Los Angeles Rams +1.5",
+            "odds": "+1.5 (-111)",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Kansas City Chiefs 17, Los Angeles Rams 10"
+          },
+          {
+            "game": "Kansas City Chiefs vs Los Angeles Rams",
+            "betType": "moneyline",
+            "pick": "Los Angeles Rams",
+            "odds": "+102",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Kansas City Chiefs 17, Los Angeles Rams 10"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Western Illinois Leathernecks vs Indiana Hoosiers",
+            "betType": "spread",
+            "pick": "Western Illinois Leathernecks +37.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Western Illinois Leathernecks 57, Indiana Hoosiers 88"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Scoot Henderson",
+        "team": "Portland Trail Blazers",
+        "game": "Utah Jazz vs Portland Trail Blazers",
+        "propType": "points",
+        "pick": "Scoot Henderson Over 17.5 Points",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "With Damian Lillard ruled out due to injury management, Scoot Henderson assumes an expanded offensive burden and heavy minutes in the backcourt. Facing a porous Utah Jazz defense that ranks near the bottom of the league, Henderson will see plenty of usage and transition opportunities. His prop line has not fully adjusted to account for the full scoring load he carries in Lillard's absence.",
+        "caution": null,
+        "result": "W",
+        "score": "Scoot Henderson: 26 Points (line 17.5)"
+      },
+      {
+        "player": "Keyonte George",
+        "team": "Utah Jazz",
+        "game": "Utah Jazz vs Portland Trail Blazers",
+        "propType": "assists",
+        "pick": "Keyonte George Over 6.5 Assists",
+        "odds": "-115",
+        "confidence": "medium",
+        "rationale": "Keyonte George acts as the primary engine for the Utah offense, leading the team in both points and assists. Facing the Portland Trail Blazers tonight, George will command near-total control of the half-court initiation with multiple rotation pieces sidelined. Expect him to exploit Portland's defensive rotations and clear this assist threshold comfortably through heavy pick-and-roll volume.",
+        "caution": null,
+        "result": "L",
+        "score": "Keyonte George: 3 Assists (line 6.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "sports": [
       {
@@ -6230,212 +6400,6 @@
             "confidence": "medium",
             "result": "W",
             "score": "AS Roma 2, Manchester United 3"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-02",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Atlanta Hawks @ Indiana Pacers",
-            "betType": "total",
-            "pick": "Under 230.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Atlanta Hawks 108, Indiana Pacers 104"
-          },
-          {
-            "game": "Detroit Pistons @ Charlotte Hornets",
-            "betType": "total",
-            "pick": "Under 210.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Detroit Pistons 124, Charlotte Hornets 91"
-          },
-          {
-            "game": "New Orleans Pelicans @ Memphis Grizzlies",
-            "betType": "spread",
-            "pick": "Memphis Grizzlies -5.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New Orleans Pelicans 135, Memphis Grizzlies 134"
-          },
-          {
-            "game": "Chicago Bulls @ Philadelphia 76ers",
-            "betType": "total",
-            "pick": "Under 238.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Chicago Bulls 107, Philadelphia 76ers 126"
-          },
-          {
-            "game": "Phoenix Suns @ Golden State Warriors",
-            "betType": "total",
-            "pick": "Over 226.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Phoenix Suns 113, Golden State Warriors 116"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Vegas Golden Knights vs Boston Bruins",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Vegas Golden Knights 2, Boston Bruins 3"
-          },
-          {
-            "game": "Detroit Red Wings vs Florida Panthers",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-125",
-            "confidence": "high",
-            "result": "W",
-            "score": "Detroit Red Wings 5, Florida Panthers 3"
-          },
-          {
-            "game": "Colorado Avalanche vs Chicago Blackhawks",
-            "betType": "spread",
-            "pick": "Colorado Avalanche -1.5",
-            "odds": "+110",
-            "confidence": "high",
-            "result": "W",
-            "score": "Colorado Avalanche 5, Chicago Blackhawks 2"
-          },
-          {
-            "game": "Colorado Avalanche vs Chicago Blackhawks",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-125",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Colorado Avalanche 5, Chicago Blackhawks 2"
-          },
-          {
-            "game": "Detroit Red Wings vs Florida Panthers",
-            "betType": "moneyline",
-            "pick": "Detroit Red Wings (+154)",
-            "odds": "+154",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Detroit Red Wings 5, Florida Panthers 3"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Chicago Bears vs Seattle Seahawks",
-            "betType": "total",
-            "pick": "Under 46.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Chicago Bears 34, Seattle Seahawks 17"
-          },
-          {
-            "game": "Chicago Bears vs Seattle Seahawks",
-            "betType": "spread",
-            "pick": "Chicago Bears +3",
-            "odds": "+100",
-            "confidence": "high",
-            "result": "W",
-            "score": "Chicago Bears 34, Seattle Seahawks 17"
-          },
-          {
-            "game": "Chicago Bears vs Seattle Seahawks",
-            "betType": "prop",
-            "pick": "D'Andre Swift Over 59.5 Rushing Yards",
-            "odds": "-114",
-            "confidence": "high",
-            "result": "W",
-            "score": "D'Andre Swift: 69 Rushing Yards (line 59.5)"
-          },
-          {
-            "game": "Chicago Bears vs Seattle Seahawks",
-            "betType": "prop",
-            "pick": "Jaxon Smith-Njigba Anytime TD",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "?",
-            "score": ""
-          },
-          {
-            "game": "Chicago Bears vs Seattle Seahawks",
-            "betType": "prop",
-            "pick": "Luther Burden III Over 4.5 Receptions",
-            "odds": "-102",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Luther Burden III: 7 Receptions (line 4.5)"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Gardner-Webb Runnin' Bulldogs @ UConn Huskies",
-            "betType": "total",
-            "pick": "Under 147.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Gardner-Webb Runnin' Bulldogs 46, UConn Huskies 86"
-          },
-          {
-            "game": "Fairleigh Dickinson Knights @ Illinois Fighting Illini",
-            "betType": "total",
-            "pick": "Under 156.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Fairleigh Dickinson Knights 45, Illinois Fighting Illini 120"
-          },
-          {
-            "game": "La Salle Explorers @ Houston Cougars",
-            "betType": "total",
-            "pick": "Under 134.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "La Salle Explorers 55, Houston Cougars 94"
-          },
-          {
-            "game": "Memphis Tigers @ Iowa State Cyclones",
-            "betType": "spread",
-            "pick": "Iowa State Cyclones -15.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Memphis Tigers 80, Iowa State Cyclones 76"
-          },
-          {
-            "game": "Ohio State Buckeyes @ BYU Cougars",
-            "betType": "moneyline",
-            "pick": "BYU Cougars",
-            "odds": "-170",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Ohio State Buckeyes 83, BYU Cougars 94"
           }
         ]
       }
