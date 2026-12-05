@@ -1,83 +1,135 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T17:52:14.253Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T17:53:20.453Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "Philadelphia 76ers vs Atlanta Hawks",
-          "betType": "total",
-          "pick": "Under 226.5",
-          "odds": "-105",
-          "confidence": "medium",
-          "rationale": "The under in this Emirates Cup quarterfinal clash has seen heavy sharp backing, commanding 97% of the total handle despite a balanced ticket split. Both the 76ers and Hawks enter this single-elimination knockout match with elite defensive metrics, ranking high in adjusted defensive efficiency and turnover generation. Atlanta's recent offensive struggles, highlighted by a poor shooting night against Indiana, point to further friction against Philadelphia's length. Expect both teams to tighten up in high-stakes playoff environment basketball, keeping the final score well below the 226.5 threshold.",
-          "awayRecord": "18-5",
-          "homeRecord": "13-8",
-          "startTime": "2026-12-05T00:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "San Antonio Spurs vs Dallas Mavericks",
-          "betType": "total",
-          "pick": "Under 223.5",
-          "odds": "-105",
-          "confidence": "medium",
-          "rationale": "Sharp money is heavily concentrated on the under for this Lone Star matchup, with over 80% of the financial handle backing a lower-scoring affair despite minimal ticket percentages. Dallas has trended heavily under this season, carrying an 8-13 over/under record due to their half-court defensive intensity. San Antonio's defense remains ferocious, anchored by Victor Wembanyama's rim protection against a Mavericks offense missing consistent perimeter rhythm. With a spot in the next round of the NBA Cup on the line, possessions will slow down significantly, leading to a gritty defensive battle.",
-          "awayRecord": "18-5",
-          "homeRecord": "12-9",
-          "startTime": "2026-12-05T02:30Z",
-          "awayLast5": [
-            "L",
-            "W",
-            "W",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "San Antonio Spurs vs Dallas Mavericks",
+          "game": "Boston Celtics vs Detroit Pistons",
           "betType": "spread",
-          "pick": "San Antonio Spurs -8.5",
-          "odds": "-112",
+          "pick": "Boston Celtics -5.5 (-111)",
+          "odds": "-111",
           "confidence": "medium",
-          "rationale": "The San Antonio Spurs arrive at the American Airlines Center playing dominant basketball with an 18-5 record, led by Victor Wembanyama's MVP-caliber production. Dallas enters with a mediocre 12-9 record and has struggled to contain dominant interior scorers like Wembanyama, who capitalizes heavily on weak opponent restricted-area percentages. San Antonio's depth features rising contributors like Dylan Harper and a resurgent De'Aaron Fox rounding into form. Expect the Spurs' elite two-way execution to cover the -8.5 spread in this high-profile tournament quarterfinal.",
-          "awayRecord": "18-5",
-          "homeRecord": "12-9",
-          "startTime": "2026-12-05T02:30Z",
+          "rationale": "The Boston Celtics head into this NBA Cup quarterfinal matching up against a Detroit Pistons squad severely undermanned without star Cade Cunningham due to a knee injury. Detroit also misses Jalen Duren, stripping them of key production that fueled their early-season meeting. Boston features an elite half-court defense ranking second in opponent scoring and relies on veteran leadership like Jayson Tatum and Paul George to control high-stakes environments. Sharp money has gravitated toward the visitors as Detroit's depth takes a major hit against Boston's suffocating perimeter pressure. The Celtics should pull away late and comfortably cover the 5.5-point spread.",
+          "awayRecord": "14-8",
+          "homeRecord": "14-7",
+          "startTime": "2026-12-06T00:30Z",
           "awayLast5": [
-            "L",
-            "W",
             "W",
             "L",
+            "L",
+            "W",
             "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Boston Celtics vs Detroit Pistons",
+          "betType": "total",
+          "pick": "Under 207.5 (-110)",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "This elimination-style NBA Cup matchup features two formidable defensive units playing with heightened intensity. Without Cade Cunningham running the Detroit offense, the Pistons' half-court execution is expected to stall significantly against Boston's top-tier defense. Meanwhile, the Celtics operate at one of the slowest paces in the league, deliberately grinding possessions down to pick high-percentage spots. Recent trends show both teams prioritizing lockdown defense over run-and-gun play, making the under an extremely strong angle. Expect a tight, low-scoring defensive struggle well beneath the 207.5 total line.",
+          "awayRecord": "14-8",
+          "homeRecord": "14-7",
+          "startTime": "2026-12-06T00:30Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Memphis Grizzlies vs Portland Trail Blazers",
+          "betType": "total",
+          "pick": "Under 224.5 (-114)",
+          "odds": "-114",
+          "confidence": "medium",
+          "rationale": "The Memphis Grizzlies enter this late-night NBA Cup quarterfinal struggling offensively, having scored fewer than 100 points in three consecutive games. Portland has also locked down defensively lately, holding three of their last four opponents well under their season averages. Zach Edey anchors a Memphis interior defense that drastically suppresses opponent efficiency whenever he mans the paint. With high stakes and intense playoff-like pressure at the Moda Center, both squads will lean heavily on physical half-court execution. This points profile heavily supports an under wager on the 224.5 line.",
+          "awayRecord": "15-8",
+          "homeRecord": "15-7",
+          "startTime": "2026-12-06T03:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "L"
           ],
           "homeLast5": [
             "W",
             "W",
             "W",
             "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Memphis Grizzlies vs Portland Trail Blazers",
+          "betType": "spread",
+          "pick": "Memphis Grizzlies +4.5 (-113)",
+          "odds": "-113",
+          "confidence": "medium",
+          "rationale": "The Portland Trail Blazers are favored by 4.5 points at home, but the Memphis Grizzlies boast a tough, gritty roster that thrives in high-leverage tournament settings. Memphis features exceptional defensive presence inside through Zach Edey and multi-level playmakers who consistently keep games competitive despite recent offensive droughts. Portland deals with minor rotation questions including Jrue Holiday listed day-to-day with a shoulder issue. Expect the Grizzlies to leverage their defensive intensity to keep this quarterfinal well within a single possession throughout.",
+          "awayRecord": "15-8",
+          "homeRecord": "15-7",
+          "startTime": "2026-12-06T03:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
             "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Boston Celtics vs Detroit Pistons",
+          "betType": "prop",
+          "pick": "Jayson Tatum Over 6.5 assists",
+          "odds": "+100",
+          "confidence": "medium",
+          "rationale": "Jayson Tatum has evolved into a premier facilitator for the Boston Celtics, averaging 6.9 assists per game while frequently hitting this number against elite defensive resistance. With Detroit deploying tenacious perimeter defender Ausar Thompson to hound him, Tatum will frequently be forced to kick out to open shooters and cutters. He has surpassed this assist mark in four of his last five outings, demonstrating exceptional vision out of double-teams. Look for Tatum to exploit Detroit's defensive focus on his scoring by orchestrating Boston's half-court offense efficiently.",
+          "propPlayer": "Jayson Tatum",
+          "propTeam": "Boston Celtics",
+          "awayRecord": "14-8",
+          "homeRecord": "14-7",
+          "startTime": "2026-12-06T00:30Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
           ]
         }
       ]
@@ -86,128 +138,128 @@
       "sport": "NHL",
       "picks": [
         {
-          "game": "San Jose Sharks vs New York Islanders",
+          "game": "Detroit Red Wings vs Boston Bruins",
           "betType": "total",
-          "pick": "Over 6.5",
+          "pick": "Under 5.5",
+          "odds": "+114",
+          "confidence": "medium",
+          "rationale": "The Detroit Red Wings travel to face the Boston Bruins in an Original Six matchup where low-scoring defensive structures typically dominate. Boston is playing solid structured hockey, while Detroit's offense continues to struggle with consistency on the road. Historical trends between these division rivals lean heavily toward tight, low-volume games where goals are hard to come by. With goaltending expected to hold strong and plus-money value on the board, backing the under offers a clean edge.",
+          "awayRecord": "10-15-3",
+          "homeRecord": "16-10-1",
+          "startTime": "2026-12-05T18:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Tampa Bay Lightning vs Ottawa Senators",
+          "betType": "total",
+          "pick": "Under 5.5",
           "odds": "-118",
           "confidence": "high",
-          "rationale": "The San Jose Sharks are playing the second leg of a brutal back-to-back after getting hammered 10-3 by the New York Rangers, exposing a depleted and exhausted defense. Backup goalie Yaroslav Askarov is expected to start after allowing three goals on eight relief shots following Alex Nedeljkovic's struggles. Meanwhile, the Islanders are playing strong offensive hockey and boast numerous recent high-scoring matches. With San Jose's defensive structure completely compromised on zero rest, expect plenty of defensive lapses and goals. To cash this over, both teams simply need to exploit porous goaltending and maintain a high-paced transition game.",
-          "awayRecord": "12-17-2",
-          "homeRecord": "14-9-5",
-          "startTime": "2026-12-05T00:00Z",
+          "rationale": "The Tampa Bay Lightning visit the Ottawa Senators at the Canadian Tire Centre with Linus Ullmark projected in goal for Ottawa. Ottawa's recent morning skate lines show a heavy emphasis on defensive responsibility against an elite Tampa Bay forward group. Both teams feature strong penalty kills and structured neutral-zone play that suppresses high-danger chances. Expect a playoff-style, low-scoring affair where the under cashes comfortably.",
+          "awayRecord": "17-8-2",
+          "homeRecord": "18-9-3",
+          "startTime": "2026-12-06T00:00Z",
           "awayLast5": [
             "L",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "L"
+            "W"
           ],
           "homeLast5": [
-            "W",
             "L",
             "W",
             "L",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
-          "game": "Chicago Blackhawks vs St. Louis Blues",
+          "game": "Toronto Maple Leafs vs Carolina Hurricanes",
           "betType": "total",
           "pick": "Under 6.5",
-          "odds": "-130",
-          "confidence": "high",
-          "rationale": "The Chicago Blackhawks are playing on the backend of a back-to-back following a shutout 6-0 loss to Nashville and missing key offensive weapons like Connor Bedard and Patrick Kane. St. Louis has also struggled offensively lately, getting heavily outshot and managing minimal sustained zone pressure in their recent games. Joel Hofer gets the nod for the Blues while the Blackhawks turn to Drew Commesso after getting dismantled last night. This matchup features two depleted attacks and tired legs, making a low-scoring, grinding defensive battle highly probable.",
-          "awayRecord": "12-15-2",
-          "homeRecord": "14-11-3",
-          "startTime": "2026-12-05T01:00Z",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The Toronto Maple Leafs visit the Carolina Hurricanes, who are turning to Brandon Bussi in net after a stellar November. Carolina remains without key offensive weapons Nikolaj Ehlers and Andrei Svechnikov, dampening their overall scoring ceiling. Toronto's rookie Gavin McKenna is banged up after a heavy hit, further impacting depth scoring. With Carolina's elite defensive suppression systems at home, this game projects to stay under the 6.5 total.",
+          "awayRecord": "11-15-4",
+          "homeRecord": "21-4-3",
+          "startTime": "2026-12-06T00:00Z",
           "awayLast5": [
             "W",
             "W",
-            "W",
+            "L",
             "W",
             "L"
           ],
           "homeLast5": [
             "W",
-            "L",
             "W",
-            "L",
+            "W",
+            "W",
             "L"
           ]
         },
         {
-          "game": "Buffalo Sabres vs Vancouver Canucks",
+          "game": "Colorado Avalanche vs New York Rangers",
           "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-122",
+          "pick": "Under 6.5",
+          "odds": "-135",
           "confidence": "medium",
-          "rationale": "The Buffalo Sabres travel to Vancouver to face a reeling Canucks team that sits at the bottom of the league standings with a dismal 6-22-2 record. While Buffalo played strongly in a 4-0 shutout against Calgary, playing on consecutive nights often leads to defensive fatigue and special teams breakdowns. Vancouver gives up goals at an alarming rate, allowing plenty of high-danger chances to opposing top lines like Tage Thompson's crew. For the over to cash, Buffalo's offense must continue rolling while Vancouver chips in a couple of goals against a tired Sabres squad.",
-          "awayRecord": "12-11-5",
-          "homeRecord": "6-22-2",
-          "startTime": "2026-12-05T02:00Z",
+          "rationale": "The Colorado Avalanche face the New York Rangers at Madison Square Garden under difficult circumstances for the hosts. The Rangers are dealing with significant health issues, including Adam Fox being evaluated for an upper-body injury and Pavel Dorofeyev sidelined with a lower-body injury. Missing key blue-line leadership and forward depth will force New York into a more conservative, defensive posture. This stylistic adjustment heavily favors a lower-scoring game script.",
+          "awayRecord": "18-7-3",
+          "homeRecord": "15-12-1",
+          "startTime": "2026-12-06T00:00Z",
           "awayLast5": [
             "W",
             "W",
-            "L",
-            "L",
+            "W",
+            "W",
             "W"
           ],
           "homeLast5": [
             "L",
             "L",
+            "W",
             "L",
-            "L",
-            "L"
+            "W"
           ]
         },
         {
-          "game": "Seattle Kraken vs Anaheim Ducks",
+          "game": "Philadelphia Flyers vs Minnesota Wild",
           "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-130",
+          "pick": "Under 6.5",
+          "odds": "-135",
           "confidence": "medium",
-          "rationale": "Both the Seattle Kraken and Anaheim Ducks play an open style that consistently yields high-scoring results, with Anaheim's last four games flying over the total. Seattle is playing on the road on a back-to-back after defeating Dallas 4-3, meaning their defensive structure and penalty kill—which ranks near the bottom of the league—will be vulnerable. Anaheim boasts dynamic young star Cutter Gauthier, who is chasing historic goal-scoring milestones against a fatigued Kraken defensive corps. To hit this over, both struggling defensive units need to continue their trend of high combined match totals and porous zone coverage.",
-          "awayRecord": "13-11-2",
-          "homeRecord": "12-15-2",
-          "startTime": "2026-12-05T03:00Z",
+          "rationale": "The Philadelphia Flyers take on the high-flying Minnesota Wild, who boast a dominant 20-5-6 record and exceptional defensive metrics at home. Minnesota excels at controlling the pace and stifling opponent entries, often dragging lower-tier opponents into low-event hockey. Philadelphia's road scoring struggles combined with Minnesota's shutdown defensive structure point straight toward a lower-scoring contest. Grabbing the under at -135 reflects solid alignment with the Wild's preferred style of play.",
+          "awayRecord": "10-15-6",
+          "homeRecord": "20-5-6",
+          "startTime": "2026-12-06T01:00Z",
           "awayLast5": [
             "L",
             "W",
             "L",
             "L",
-            "W"
+            "L"
           ],
           "homeLast5": [
             "L",
-            "W",
             "L",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Seattle Kraken vs Anaheim Ducks",
-          "betType": "moneyline",
-          "pick": "Anaheim Ducks (-198)",
-          "odds": "-198",
-          "confidence": "medium",
-          "rationale": "The Anaheim Ducks return home to host a Seattle Kraken squad that is playing on the second leg of a back-to-back after a taxing game against Dallas. Seattle has to travel down the coast to California for this matchup, putting them at a major rest and travel disadvantage. Anaheim is eager to snap a three-game skid and features an explosive offensive catalyst in Cutter Gauthier to pressure Seattle's weary defense. For this moneyline to cash, the rested Ducks must jump out to an early lead and exploit the Kraken's heavy legs in the third period.",
-          "awayRecord": "13-11-2",
-          "homeRecord": "12-15-2",
-          "startTime": "2026-12-05T03:00Z",
-          "awayLast5": [
             "L",
             "W",
-            "L",
-            "L",
             "W"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "L",
-            "L",
-            "L"
           ]
         }
       ]
@@ -216,70 +268,70 @@
       "sport": "NCAAF",
       "picks": [
         {
-          "game": "North Dakota State Bison vs New Mexico Lobos",
+          "game": "Texas Longhorns vs Georgia Bulldogs",
           "betType": "total",
-          "pick": "Under 38.5",
-          "odds": "-116",
-          "confidence": "high",
-          "rationale": "North Dakota State and New Mexico meet in the Mountain West Championship following a low-scoring 21-16 regular-season defensive battle earlier this year. Both squads heavily lean on physical rushing attacks and grind-it-out clock management, which naturally limits offensive possessions. The previous head-to-head matchup stayed well under this threshold, and stakes of a conference title game will tighten play-calling further. Expect both defenses to keep things tightly checked in a game where scoring opportunities remain scarce.",
+          "pick": "Under 43.5",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "The SEC Championship game features two of the nation's most elite defensive units, with Georgia allowing just 12.8 points per game and Texas giving up only 15.6 points per contest. Recent line movement has seen the total drop from an opening of 44.5 down to 43.5 as sharp money aligns with a low-scoring, physical affair. In their previous head-to-head history and high-profile matchups, both teams struggle to establish consistent offensive success rates against top-tier stop units. For the under to cash, both defenses must maintain strict containment and limit explosive plays throughout all four quarters.",
+          "awayRecord": "10-2",
+          "homeRecord": "11-1",
+          "startTime": "2026-12-05T21:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "UCLA Bruins vs Indiana Hoosiers",
+          "betType": "total",
+          "pick": "Under 39.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The Big Ten Championship game brings together two exceptional defenses, with UCLA ranking seventh nationally and featuring a relentless 52% blitz rate. UCLA's offense is severely compromised with quarterback Ty Dieffenbach dealing with lingering injuries and turnover struggles following a blowout loss to USC. Indiana's offense has also sputtered recently under Josh Hoover, failing to consistently reach explosive production against high-end competition. For this under to cash, UCLA's elite defense must suffocate the Hoosiers' attack while the banged-up Bruins offense grinds the clock on the ground.",
           "awayRecord": "10-2",
           "homeRecord": "10-2",
-          "startTime": "2026-12-05T02:00Z",
+          "startTime": "2026-12-06T01:00Z",
           "awayLast5": [
+            "W",
+            "W",
+            "W",
             "L",
-            "W",
-            "W",
-            "W",
-            "W"
+            "L"
           ],
           "homeLast5": [
             "W",
             "W",
-            "L",
             "W",
+            "L",
             "W"
           ]
         },
         {
-          "game": "Jacksonville State Gamecocks vs Liberty Flames",
+          "game": "UCLA Bruins vs Indiana Hoosiers",
           "betType": "spread",
-          "pick": "Jacksonville State Gamecocks +11.5",
+          "pick": "UCLA Bruins +14",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "Liberty enters the Conference USA Championship at 11-1 and hosts the game at Williams Stadium, but laying double digits in a conference title game is a steep price. Jacksonville State brings a robust 9-3 record and an explosive dual-threat offensive presence behind Caden Creel that can keep them within striking distance. While the Flames boast superior statistical advantages in line play, the double-digit spread offers substantial padding for a gritty Gamecocks side. Look for Jacksonville State to exploit chunk plays and keep the final margin inside the 11.5-point cushion.",
-          "awayRecord": "9-3",
-          "homeRecord": "11-1",
-          "startTime": "2026-12-04T23:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "San Diego State Aztecs vs Boise State Broncos",
-          "betType": "total",
-          "pick": "Over 57.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Boise State seeks revenge in the Pac-12 Championship after suffering a stunning 22-20 regular-season defeat to San Diego State just weeks ago. The Broncos' high-powered offense averages 38.8 points per game and has rolled through recent weeks with massive yardage totals through both air and ground. San Diego State showed in the first meeting that they can trade scores when forced, though outdoor December elements in Boise introduce slight variance. Expect an aggressive offensive response from Boise State's elite scheme, pushing this total past the 57.5 mark.",
-          "awayRecord": "6-6",
+          "rationale": "UCLA enters the Big Ten title game looking to bounce back from consecutive losses after a 10-0 start under first-year head coach Bob Chesney. Despite offensive limitations with a banged-up quarterback rotation, the Bruins boast a fierce defense that ranks ninth nationally in EPA per play and excels at creating havoc. Indiana enters with a 3-9 ATS record on the season and has historically struggled to cover large spreads against top-30 defensive units. To cash this spread, the Bruins defense must keep the score close enough to comfortably cover the two-touchdown cushion.",
+          "awayRecord": "10-2",
           "homeRecord": "10-2",
-          "startTime": "2026-12-05T01:00Z",
+          "startTime": "2026-12-06T01:00Z",
           "awayLast5": [
+            "W",
+            "W",
+            "W",
             "L",
-            "W",
-            "W",
-            "W",
             "L"
           ],
           "homeLast5": [
@@ -291,50 +343,50 @@
           ]
         },
         {
-          "game": "Texas Tech Red Raiders vs Utah Utes",
-          "betType": "total",
-          "pick": "Under 61.5",
-          "odds": "-108",
-          "confidence": "medium",
-          "rationale": "The Big 12 Championship features an elite clash between undefeated Utah and 11-1 Texas Tech at AT&T Stadium with massive playoff implications. Both teams feature disciplined defensive units ranking among the conference's best, neutralizing explosive transitions despite standout quarterback play. High-profile conference title games with playoff bids on the line frequently witness conservative adjustments in the red zone as coaching staffs prioritize ball security. Expect a hard-fought, tactical battle that falls short of the inflated 61.5 total.",
-          "awayRecord": "11-1",
-          "homeRecord": "12-0",
-          "startTime": "2026-12-05T01:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Louisiana Tech Bulldogs vs Georgia Southern Eagles",
-          "betType": "total",
-          "pick": "Under 50.5",
+          "game": "North Texas Mean Green vs UTSA Roadrunners",
+          "betType": "spread",
+          "pick": "North Texas Mean Green +4.5",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "Georgia Southern recently dominated Louisiana Tech 41-3 in their regular-season finale on November 28, but quick rematches often see major defensive adjustments and regression toward the mean. Louisiana Tech's offense turned the ball over five times in that blowout, an anomalous disaster that is unlikely to repeat with identical severity. Simultaneously, Georgia Southern may lean into a more conservative ground-and-pound game script to protect a lead, draining the clock. Combined with the defensive adjustments from the quick turnaround, the total should stay under 50.5.",
-          "awayRecord": "9-3",
-          "homeRecord": "8-4",
-          "startTime": "2026-12-05T00:00Z",
+          "rationale": "The AAC Championship game features a rematch where UTSA previously defeated North Texas 35-16, but line movement has shifted sharply down from an opener of 6.5 to 4.5 in favor of the Roadrunners. This line correction reflects mounting sharp support for North Texas as starting quarterback Tayven Jackson tracks toward returning from a collarbone injury. While the Mean Green offense scuffled during his absence, getting points below the key number of 5 provides strong value for an explosive team playing with redemption on its mind. To cash this ticket, North Texas needs Jackson to orchestrate enough early scores to stay well within a one-possession margin.",
+          "awayRecord": "8-4",
+          "homeRecord": "10-2",
+          "startTime": "2026-12-06T01:00Z",
           "awayLast5": [
             "W",
             "W",
-            "W",
-            "W",
-            "L"
+            "L",
+            "L",
+            "W"
           ],
           "homeLast5": [
             "W",
+            "L",
             "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "North Texas Mean Green vs UTSA Roadrunners",
+          "betType": "total",
+          "pick": "Under 57.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Both North Texas and UTSA clash at the Alamodome for the American Conference title with significant stakes on the line. North Texas has averaged just 21 points over its last three contests as quarterback injuries forced conservative play-calling and extensive reliance on backups. UTSA's defense has tightened up significantly over the second half of the year, holding opponents in check during key conference stretches. For the under to hit, UTSA's defensive front must neutralize the returning, rusty North Texas passing attack and keep total game possessions to a minimum.",
+          "awayRecord": "8-4",
+          "homeRecord": "10-2",
+          "startTime": "2026-12-06T01:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
             "W",
             "W",
             "W"
@@ -346,33 +398,80 @@
       "sport": "NCAAB",
       "picks": [
         {
-          "game": "UConn Huskies vs Illinois Fighting Illini",
+          "game": "Nebraska Cornhuskers vs Creighton Bluejays",
           "betType": "total",
-          "pick": "Over",
-          "odds": "O/U 163.5 — Over (-112)",
-          "confidence": "high",
-          "rationale": "Illinois enters this marquee matchup averaging a blistering 110.0 points per game, ranking first nationally while playing at an elite tempo under Brad Underwood. UConn boasts lethal offensive weapons like Braylon Mullins and Silas Demary Jr., pushing their average to 83.3 points per contest. Both powerhouses feature high-octane perimeter shooting and struggled to slow elite competition earlier this season, setting up a fast-paced environment at the United Center. With Illinois giving up points in transition and UConn needing to trade baskets to keep pace, expect this game to sail comfortably over the 163.5 total.",
-          "awayRecord": "5-2",
-          "homeRecord": "7-1",
-          "startTime": "2026-12-05T00:00Z"
+          "pick": "Under 157.5",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "Both Nebraska and Creighton enter this rivalry game looking to bounce back from recent setbacks, with Nebraska coming off a hard-fought loss to Ohio State and Creighton dropping their tournament finale against Louisville. The intensity of this historic in-state matchup typically leads to physical half-court defense and heightened attention to detail on the defensive end. Creighton's perimeter defense and Nebraska's adjustment to their first true road test in a hostile Omaha environment will constrain offensive efficiency. Historical trends in this series suggest tighter defensive struggles when the stakes are high, pointing toward a lower-scoring affair than the high total suggests.",
+          "awayRecord": "7-1",
+          "homeRecord": "7-2",
+          "startTime": "2026-12-05T18:00Z"
         },
         {
-          "game": "Harvard Crimson vs Duke Blue Devils",
-          "betType": "spread",
-          "pick": "Duke Blue Devils",
-          "odds": "Duke Blue Devils -31.5 (-118)",
-          "confidence": "high",
-          "rationale": "Duke returns to Cameron Indoor Stadium riding a strong three-game winning streak that includes dominant victories over UConn and Florida. Harvard enters struggling badly at 3-7 overall, ranking poorly in defensive efficiency and effective field-goal percentage after consecutive losses to low-tier opponents. Blue Devils center Patrick Ngongba II has been unstoppable, averaging 16.0 points and 7.5 rebounds, creating a severe mismatch against Harvard's weak interior defense. Given Duke's proven ability to blow out inferior competition at home, laying the 31.5 points is a solid high-confidence angle.",
-          "awayRecord": "3-7",
-          "homeRecord": "6-2",
-          "startTime": "2026-12-05T00:00Z",
+          "game": "Northwestern Wildcats vs BYU Cougars",
+          "betType": "total",
+          "pick": "Over 149.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "BYU boasts one of the most explosive and efficient offensive units in the country, ranking near the top nationally in offensive efficiency under their system. Northwestern brings a high-usage guard in Jake West who drives their scoring output, though the Wildcats' defensive shortcomings and struggles on the glass will expose them heavily to BYU's length and pace. BYU averages nearly 90 points per game, and with Northwestern capable of chipping in efficiently from the free-throw line and perimeter, this game projects to play at a high tempo. The combined firepower and rebounding disparities point comfortably toward the over cashing.",
+          "awayRecord": "5-4",
+          "homeRecord": "7-1",
+          "startTime": "2026-12-05T21:00Z",
           "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Gonzaga Bulldogs vs UCLA Bruins",
+          "betType": "total",
+          "pick": "Over 151.5",
+          "odds": "-114",
+          "confidence": "medium",
+          "rationale": "Both Gonzaga and UCLA feature elite, high-octane offenses capable of putting up points in bunches on any given night. UCLA enters this neutral-site showdown at the Honda Center averaging over 89 points per contest with a blistering pace, while Gonzaga counters with potent playmakers like Davis Fogle and Xaivian Lee. Defensive lapses have plagued both teams at times against elite competition early this year, setting up a fast-paced environment where transition scoring will flourish. Expect both coaching staffs to lean heavily on their offensive depth in a marquee late-night showcase, driving the final score well past the 151.5 mark.",
+          "awayRecord": "6-2",
+          "homeRecord": "8-1",
+          "startTime": "2026-12-06T04:30Z",
+          "homeLast5": [
+            "W",
             "W",
             "L",
             "W",
-            "W",
             "W"
           ]
+        },
+        {
+          "game": "USC Trojans vs Oregon Ducks",
+          "betType": "spread",
+          "pick": "USC Trojans -5.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "USC has started the season in strong form at 8-1, showcasing dynamic scoring depth led by Alijah Arenas and Rodney Rice. Oregon sits at 4-4 and has struggled to find consistency on either side of the ball, particularly lagging in rebounding metrics and defensive stops against high-major opponents. The Trojans bring superior length and a rebounding advantage into Matthew Knight Arena for this Big Ten battle. Look for USC to maintain control throughout and cover the modest -5.5 spread comfortably.",
+          "awayRecord": "8-1",
+          "homeRecord": "4-4",
+          "startTime": "2026-12-05T21:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Drake Bulldogs vs Michigan State Spartans",
+          "betType": "total",
+          "pick": "Under 143.5",
+          "odds": "-105",
+          "confidence": "medium",
+          "rationale": "Michigan State relies on Tom Izzo's trademark suffocating defense and deliberate half-court execution to dictate the tempo at home. Drake will struggle to generate clean looks against a disciplined Spartans perimeter defense that closes out hard and limits transition opportunities. While Michigan State can score efficiently, their methodical pace often suppresses the overall game total when facing mid-major opposition. This matchup profiles as a grind-it-out defensive battle where possessions are valued heavily, making the under a solid look.",
+          "awayRecord": "5-4",
+          "homeRecord": "7-1",
+          "startTime": "2026-12-05T19:30Z"
         }
       ]
     }
