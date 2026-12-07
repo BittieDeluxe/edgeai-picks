@@ -1,5 +1,238 @@
 [
   {
+    "date": "2026-12-06",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Washington Wizards vs New York Knicks",
+            "betType": "total",
+            "pick": "Under 216.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Washington Wizards 115, New York Knicks 112"
+          },
+          {
+            "game": "Phoenix Suns vs Houston Rockets",
+            "betType": "total",
+            "pick": "Under 220.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Phoenix Suns 110, Houston Rockets 121"
+          },
+          {
+            "game": "Sacramento Kings vs Denver Nuggets",
+            "betType": "total",
+            "pick": "Over 229.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Sacramento Kings 102, Denver Nuggets 115"
+          },
+          {
+            "game": "Milwaukee Bucks vs Utah Jazz",
+            "betType": "spread",
+            "pick": "Milwaukee Bucks +3.5",
+            "odds": "-118",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Milwaukee Bucks 109, Utah Jazz 136"
+          },
+          {
+            "game": "LA Clippers vs Minnesota Timberwolves",
+            "betType": "spread",
+            "pick": "LA Clippers +8.5",
+            "odds": "-118",
+            "confidence": "medium",
+            "result": "W",
+            "score": "LA Clippers 104, Minnesota Timberwolves 105"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "San Jose Sharks vs Pittsburgh Penguins",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "Over (-135)",
+            "confidence": "high",
+            "result": "L",
+            "score": "San Jose Sharks 2, Pittsburgh Penguins 3"
+          },
+          {
+            "game": "Nashville Predators vs St. Louis Blues",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "Under (-135)",
+            "confidence": "high",
+            "result": "L",
+            "score": "Nashville Predators 4, St. Louis Blues 5"
+          },
+          {
+            "game": "Winnipeg Jets vs Anaheim Ducks",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "Over (-135)",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Winnipeg Jets 3, Anaheim Ducks 4"
+          },
+          {
+            "game": "Buffalo Sabres vs Seattle Kraken",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "Over (-118)",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Buffalo Sabres 3, Seattle Kraken 5"
+          },
+          {
+            "game": "Buffalo Sabres vs Seattle Kraken",
+            "betType": "prop",
+            "pick": "Jack Quinn Over 2.5 Shots on Goal",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Jack Quinn: 0 Shots on Goal (line 2.5)"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Cincinnati Bengals vs Cleveland Browns",
+            "betType": "total",
+            "pick": "Under 38.5",
+            "odds": "-103",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Cincinnati Bengals 10, Cleveland Browns 27"
+          },
+          {
+            "game": "Detroit Lions vs Atlanta Falcons",
+            "betType": "total",
+            "pick": "Over 54.5",
+            "odds": "-111",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Detroit Lions 20, Atlanta Falcons 12"
+          },
+          {
+            "game": "San Francisco 49ers vs New York Giants",
+            "betType": "total",
+            "pick": "Under 47.5",
+            "odds": "-107",
+            "confidence": "medium",
+            "result": "L",
+            "score": "San Francisco 49ers 33, New York Giants 23"
+          },
+          {
+            "game": "Washington Commanders vs Tennessee Titans",
+            "betType": "spread",
+            "pick": "Washington Commanders -3.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Washington Commanders 20, Tennessee Titans 27"
+          },
+          {
+            "game": "Green Bay Packers vs New Orleans Saints",
+            "betType": "total",
+            "pick": "Over 44.5",
+            "odds": "-117",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Green Bay Packers 33, New Orleans Saints 20"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Kansas Jayhawks vs Missouri Tigers",
+            "betType": "total",
+            "pick": "Over 151.5",
+            "odds": "O/U 151.5 — Over (-105)",
+            "confidence": "high",
+            "result": "W",
+            "score": "Kansas Jayhawks 97, Missouri Tigers 64"
+          },
+          {
+            "game": "NC State Wolfpack vs Tennessee Volunteers",
+            "betType": "spread",
+            "pick": "NC State Wolfpack +5.5",
+            "odds": "NC State Wolfpack +5.5 (-115)",
+            "confidence": "medium",
+            "result": "W",
+            "score": "NC State Wolfpack 79, Tennessee Volunteers 78"
+          },
+          {
+            "game": "Vanderbilt Commodores vs California Golden Bears",
+            "betType": "total",
+            "pick": "Over 150.5",
+            "odds": "O/U 150.5 — Over (-115)",
+            "confidence": "high",
+            "result": "W",
+            "score": "Vanderbilt Commodores 87, California Golden Bears 70"
+          },
+          {
+            "game": "Kansas Jayhawks vs Missouri Tigers",
+            "betType": "spread",
+            "pick": "Missouri Tigers +5.5",
+            "odds": "Missouri Tigers +5.5 (+100)",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Kansas Jayhawks 97, Missouri Tigers 64"
+          },
+          {
+            "game": "NC State Wolfpack vs Tennessee Volunteers",
+            "betType": "total",
+            "pick": "Under 146.5",
+            "odds": "O/U 146.5 — Under (-110)",
+            "confidence": "medium",
+            "result": "L",
+            "score": "NC State Wolfpack 79, Tennessee Volunteers 78"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Darius Acuff",
+        "team": "Sacramento Kings",
+        "game": "Sacramento Kings vs Denver Nuggets",
+        "propType": "points",
+        "pick": "Darius Acuff Over 25.5 Points",
+        "odds": "-119",
+        "confidence": "high",
+        "rationale": "With Zach LaVine sidelined due to a knee injury, rookie standout Darius Acuff absorbs massive offensive responsibility for the Kings. Acuff has been heavily relied upon as the focal point of the offense, averaging 25.0 points per game while consistently logging massive shooting volume, including 22 field-goal attempts last time out. Facing the Denver Nuggets, his elevated usage and high shot frequency make him a strong candidate to clear this scoring threshold.",
+        "caution": null,
+        "result": "?",
+        "score": "Darius Acuff: not found in box score"
+      },
+      {
+        "player": "Karl-Anthony Towns",
+        "team": "New York Knicks",
+        "game": "Washington Wizards vs New York Knicks",
+        "propType": "points",
+        "pick": "Karl-Anthony Towns Over 33.5 Points",
+        "odds": "-115",
+        "confidence": "medium",
+        "rationale": "Karl-Anthony Towns faces a favorable matchup against a depleted and defensively struggling Washington Wizards frontcourt. Towns has been a consistent offensive anchor for the Knicks and commands heavy minutes and usage inside. Given Washington's severe defensive vulnerabilities and low rating over the last two weeks, Towns is well-positioned to dominate on the boards and put up high scoring volume.",
+        "caution": null,
+        "result": "L",
+        "score": "Karl-Anthony Towns: 20 Points (line 33.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "sports": [
       {
@@ -6044,276 +6277,6 @@
             "confidence": "medium",
             "result": "W",
             "score": "North Florida Ospreys 63, UCLA Bruins 114"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-05",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Miami Heat vs Golden State Warriors",
-            "betType": "total",
-            "pick": "Under 233.5",
-            "odds": "-107",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Miami Heat 100, Golden State Warriors 120"
-          },
-          {
-            "game": "Orlando Magic vs Phoenix Suns",
-            "betType": "total",
-            "pick": "Over 222.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Orlando Magic 104, Phoenix Suns 117"
-          },
-          {
-            "game": "Orlando Magic vs Phoenix Suns",
-            "betType": "moneyline",
-            "pick": "Orlando Magic (-108)",
-            "odds": "-108",
-            "confidence": "high",
-            "result": "L",
-            "score": "Orlando Magic 104, Phoenix Suns 117"
-          },
-          {
-            "game": "Miami Heat vs Golden State Warriors",
-            "betType": "spread",
-            "pick": "Golden State Warriors -7.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Miami Heat 100, Golden State Warriors 120"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Anaheim Ducks vs Edmonton Oilers",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-148",
-            "confidence": "high",
-            "result": "W",
-            "score": "Anaheim Ducks 5, Edmonton Oilers 4"
-          },
-          {
-            "game": "Carolina Hurricanes vs New York Islanders",
-            "betType": "total",
-            "pick": "Under 5.5",
-            "odds": "+114",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Carolina Hurricanes 5, New York Islanders 3"
-          },
-          {
-            "game": "Chicago Blackhawks vs Tampa Bay Lightning",
-            "betType": "spread",
-            "pick": "Tampa Bay Lightning -1.5",
-            "odds": "-166",
-            "confidence": "high",
-            "result": "W",
-            "score": "Chicago Blackhawks 1, Tampa Bay Lightning 4"
-          },
-          {
-            "game": "St. Louis Blues vs New Jersey Devils",
-            "betType": "spread",
-            "pick": "New Jersey Devils -1.5",
-            "odds": "+130",
-            "confidence": "medium",
-            "result": "L",
-            "score": "St. Louis Blues 4, New Jersey Devils 5"
-          },
-          {
-            "game": "Philadelphia Flyers vs New York Rangers",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-130",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Philadelphia Flyers 2, New York Rangers 3"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Jacksonville Jaguars vs Baltimore Ravens",
-            "betType": "total",
-            "pick": "Under 39.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Jacksonville Jaguars 33, Baltimore Ravens 10"
-          },
-          {
-            "game": "Jacksonville Jaguars vs Baltimore Ravens",
-            "betType": "spread",
-            "pick": "Jacksonville Jaguars -10",
-            "odds": "-105",
-            "confidence": "high",
-            "result": "W",
-            "score": "Jacksonville Jaguars 33, Baltimore Ravens 10"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "UTSA Roadrunners vs Florida Atlantic Owls",
-            "betType": "total",
-            "pick": "Over 72.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "UTSA Roadrunners 29, Florida Atlantic Owls 60"
-          },
-          {
-            "game": "James Madison Dukes vs Southern Miss Golden Eagles",
-            "betType": "total",
-            "pick": "Over 57.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "James Madison Dukes 54, Southern Miss Golden Eagles 23"
-          },
-          {
-            "game": "UTSA Roadrunners vs Florida Atlantic Owls",
-            "betType": "spread",
-            "pick": "Florida Atlantic Owls +6.5",
-            "odds": "-102",
-            "confidence": "high",
-            "result": "W",
-            "score": "UTSA Roadrunners 29, Florida Atlantic Owls 60"
-          },
-          {
-            "game": "James Madison Dukes vs Southern Miss Golden Eagles",
-            "betType": "spread",
-            "pick": "James Madison Dukes -13.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "W",
-            "score": "James Madison Dukes 54, Southern Miss Golden Eagles 23"
-          },
-          {
-            "game": "UTSA Roadrunners vs Florida Atlantic Owls",
-            "betType": "moneyline",
-            "pick": "UTSA Roadrunners (-265)",
-            "odds": "-265",
-            "confidence": "medium",
-            "result": "L",
-            "score": "UTSA Roadrunners 29, Florida Atlantic Owls 60"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Wake Forest Demon Deacons vs Vanderbilt Commodores",
-            "betType": "spread",
-            "pick": "Vanderbilt Commodores -17.5",
-            "odds": "-120",
-            "confidence": "high",
-            "result": "W",
-            "score": "Wake Forest Demon Deacons 51, Vanderbilt Commodores 74"
-          },
-          {
-            "game": "Jacksonville Dolphins vs Florida Gators",
-            "betType": "spread",
-            "pick": "Jacksonville Dolphins +35.5",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "W",
-            "score": "Jacksonville Dolphins 57, Florida Gators 88"
-          },
-          {
-            "game": "Coastal Carolina Chanticleers vs Duke Blue Devils",
-            "betType": "total",
-            "pick": "Over 150.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Coastal Carolina Chanticleers 52, Duke Blue Devils 113"
-          },
-          {
-            "game": "Toledo Rockets vs Michigan State Spartans",
-            "betType": "total",
-            "pick": "Under 154.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Toledo Rockets 61, Michigan State Spartans 91"
-          },
-          {
-            "game": "Cal Poly Mustangs vs Arizona Wildcats",
-            "betType": "total",
-            "pick": "Under 173.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cal Poly Mustangs 84, Arizona Wildcats 104"
-          }
-        ]
-      },
-      {
-        "sport": "UEL",
-        "picks": [
-          {
-            "game": "Marseille @ Bayer Leverkusen",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "-120",
-            "confidence": "high",
-            "result": "L",
-            "score": "Marseille 1, Bayer Leverkusen 0"
-          },
-          {
-            "game": "Besiktas @ Celtic",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "+110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Besiktas 2, Celtic 3"
-          },
-          {
-            "game": "NK Celje @ SK Sturm Graz",
-            "betType": "total",
-            "pick": "Under 2.5",
-            "odds": "+130",
-            "confidence": "high",
-            "result": "L",
-            "score": "NK Celje 3, SK Sturm Graz 2"
-          },
-          {
-            "game": "Lyon @ Real Sociedad",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "+120",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Lyon 1, Real Sociedad 1"
-          },
-          {
-            "game": "AFC Bournemouth @ Sparta Prague",
-            "betType": "total",
-            "pick": "Under 2.5",
-            "odds": "+130",
-            "confidence": "medium",
-            "result": "L",
-            "score": "AFC Bournemouth 3, Sparta Prague 1"
           }
         ]
       }
