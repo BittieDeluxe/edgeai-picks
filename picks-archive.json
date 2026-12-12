@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-10",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Denver Nuggets vs Golden State Warriors",
+            "betType": "total",
+            "pick": "Over 233.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Denver Nuggets 117, Golden State Warriors 142"
+          },
+          {
+            "game": "Houston Rockets vs LA Clippers",
+            "betType": "spread",
+            "pick": "Houston Rockets -9.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Houston Rockets 127, LA Clippers 113"
+          },
+          {
+            "game": "Minnesota Timberwolves vs Sacramento Kings",
+            "betType": "total",
+            "pick": "Under 216.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Minnesota Timberwolves 106, Sacramento Kings 109"
+          },
+          {
+            "game": "Utah Jazz vs Los Angeles Lakers",
+            "betType": "spread",
+            "pick": "Utah Jazz +6.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Utah Jazz 120, Los Angeles Lakers 119"
+          },
+          {
+            "game": "Denver Nuggets vs Golden State Warriors",
+            "betType": "moneyline",
+            "pick": "Golden State Warriors (+108)",
+            "odds": "+108",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Denver Nuggets 117, Golden State Warriors 142"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Washington Capitals vs Seattle Kraken",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "Over (-130)",
+            "confidence": "high",
+            "result": "W",
+            "score": "Washington Capitals 6, Seattle Kraken 3"
+          },
+          {
+            "game": "Washington Capitals vs Seattle Kraken",
+            "betType": "spread",
+            "pick": "Seattle Kraken +1.5",
+            "odds": "-148",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Washington Capitals 6, Seattle Kraken 3"
+          },
+          {
+            "game": "Washington Capitals vs Seattle Kraken",
+            "betType": "moneyline",
+            "pick": "Washington Capitals",
+            "odds": "-192",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Washington Capitals 6, Seattle Kraken 3"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "SE Louisiana Lions vs California Golden Bears",
+            "betType": "spread",
+            "pick": "California Golden Bears -18.5",
+            "odds": "-120",
+            "confidence": "high",
+            "result": "L",
+            "score": "SE Louisiana Lions 62, California Golden Bears 77"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Austin Reaves",
+        "team": "Los Angeles Lakers",
+        "game": "Utah Jazz vs Los Angeles Lakers",
+        "propType": "points",
+        "pick": "Austin Reaves Over 24.5 Points",
+        "odds": "-112",
+        "confidence": "high",
+        "rationale": "With superstar Luka Doncic sidelined due to a right calf contusion, Austin Reaves absorbs the primary ball-handling and playmaking load for the Lakers. Reaves is averaging 23.9 points per game this season and faces a struggling Utah Jazz defense that ranks near the bottom of the league. Expect increased shot volume and heavy minutes to push Reaves comfortably past his baseline scoring line.",
+        "result": "W",
+        "score": "Austin Reaves: 34 Points (line 24.5)"
+      },
+      {
+        "player": "Quentin Grimes",
+        "team": "Los Angeles Lakers",
+        "game": "Utah Jazz vs Los Angeles Lakers",
+        "propType": "threes",
+        "pick": "Quentin Grimes Over 1.5 Threes",
+        "odds": "-135",
+        "confidence": "high",
+        "rationale": "Quentin Grimes steps into enhanced perimeter spacing and extended minutes with Luka Doncic out of the lineup. Grimes is shooting nearly 40 percent from beyond the arc on the year and previously found great success against the Jazz by firing up multiple triples. With extra drive-and-kick opportunities created by Austin Reaves' penetration, Grimes is primed to hit at least two shots from deep.",
+        "result": "W",
+        "score": "Quentin Grimes: 2-8 Threes (line 1.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "sports": [
       {
@@ -5826,212 +5953,6 @@
             "confidence": "medium",
             "result": "W",
             "score": "Michigan State Spartans 79, Duke Blue Devils 73"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-09",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Cleveland Cavaliers vs Charlotte Hornets",
-            "betType": "total",
-            "pick": "Under 214.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cleveland Cavaliers 112, Charlotte Hornets 124"
-          },
-          {
-            "game": "Washington Wizards vs Detroit Pistons",
-            "betType": "total",
-            "pick": "Under 218.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Washington Wizards 111, Detroit Pistons 122"
-          },
-          {
-            "game": "Denver Nuggets vs Houston Rockets",
-            "betType": "spread",
-            "pick": "Houston Rockets -4.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Denver Nuggets 100, Houston Rockets 110"
-          },
-          {
-            "game": "Indiana Pacers vs Dallas Mavericks",
-            "betType": "total",
-            "pick": "Under 225.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Indiana Pacers 122, Dallas Mavericks 125"
-          },
-          {
-            "game": "Memphis Grizzlies vs Toronto Raptors",
-            "betType": "total",
-            "pick": "Under 228.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Memphis Grizzlies 118, Toronto Raptors 102"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "New York Rangers @ Edmonton Oilers",
-            "betType": "spread",
-            "pick": "Edmonton Oilers -1.5",
-            "odds": "+146",
-            "confidence": "high",
-            "result": "W",
-            "score": "New York Rangers 1, Edmonton Oilers 3"
-          },
-          {
-            "game": "Philadelphia Flyers @ Vancouver Canucks",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+104",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Philadelphia Flyers 3, Vancouver Canucks 1"
-          },
-          {
-            "game": "New York Islanders @ San Jose Sharks",
-            "betType": "spread",
-            "pick": "New York Islanders -1.5",
-            "odds": "+168",
-            "confidence": "high",
-            "result": "L",
-            "score": "New York Islanders 2, San Jose Sharks 3"
-          },
-          {
-            "game": "New York Rangers @ Edmonton Oilers",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New York Rangers 1, Edmonton Oilers 3"
-          },
-          {
-            "game": "New York Islanders @ San Jose Sharks",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-120",
-            "confidence": "medium",
-            "result": "W",
-            "score": "New York Islanders 2, San Jose Sharks 3"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Buffalo Bills vs Minnesota Vikings",
-            "betType": "total",
-            "pick": "Under 45.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Buffalo Bills 23, Minnesota Vikings 6"
-          },
-          {
-            "game": "Buffalo Bills vs Minnesota Vikings",
-            "betType": "spread",
-            "pick": "Buffalo Bills -3.5",
-            "odds": "-105",
-            "confidence": "high",
-            "result": "W",
-            "score": "Buffalo Bills 23, Minnesota Vikings 6"
-          },
-          {
-            "game": "Buffalo Bills vs Minnesota Vikings",
-            "betType": "prop",
-            "pick": "Carson Wentz Under 211.5 Passing Yards",
-            "odds": "-114",
-            "confidence": "high",
-            "result": "W",
-            "score": "Carson Wentz: 81 Passing Yards (line 211.5)"
-          },
-          {
-            "game": "Buffalo Bills vs Minnesota Vikings",
-            "betType": "prop",
-            "pick": "Josh Allen Over 230.5 Passing Yards",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Josh Allen: 234 Passing Yards (line 230.5)"
-          },
-          {
-            "game": "Buffalo Bills vs Minnesota Vikings",
-            "betType": "moneyline",
-            "pick": "Buffalo Bills (-198)",
-            "odds": "-198",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Buffalo Bills 23, Minnesota Vikings 6"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Grambling Tigers vs Texas Longhorns",
-            "betType": "total",
-            "pick": "Over 154.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Grambling Tigers 62, Texas Longhorns 93"
-          },
-          {
-            "game": "Radford Highlanders vs Tennessee Volunteers",
-            "betType": "total",
-            "pick": "Over 153.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Radford Highlanders 47, Tennessee Volunteers 70"
-          },
-          {
-            "game": "North Florida Ospreys vs Miami Hurricanes",
-            "betType": "total",
-            "pick": "Under 164.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "North Florida Ospreys 51, Miami Hurricanes 89"
-          },
-          {
-            "game": "Oakland Golden Grizzlies vs Alabama Crimson Tide",
-            "betType": "total",
-            "pick": "Under 170.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Oakland Golden Grizzlies 68, Alabama Crimson Tide 109"
-          },
-          {
-            "game": "Wagner Seahawks vs UConn Huskies",
-            "betType": "spread",
-            "pick": "UConn Huskies -39.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Wagner Seahawks 41, UConn Huskies 83"
           }
         ]
       }
