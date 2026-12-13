@@ -1,34 +1,280 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-12T02:21:22.372Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T01:03:55.407Z",
   "sports": [
     {
-      "sport": "NHL",
+      "sport": "NBA",
       "picks": [
         {
-          "game": "Los Angeles Kings vs San Jose Sharks",
+          "game": "New York Knicks vs Miami Heat",
           "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-118",
-          "confidence": "high",
-          "rationale": "These division rivals just faced off on Wednesday in a high-octane 6-3 contest that featured plenty of offensive fireworks and 96 penalty minutes. All three previous head-to-head meetings between the Kings and Sharks this season have sailed well past this total, combining for nine goals each time out. Both units feature explosive top-line talent like Quinton Byfield and Artemi Panarin for Los Angeles alongside Macklin Celebrini for San Jose. With high penalty trouble carrying over from their last meeting, special teams will have ample opportunity to push this score high again.",
-          "awayRecord": "13-13-2",
-          "homeRecord": "14-18-3",
-          "startTime": "2026-12-12T03:00Z",
+          "pick": "Over 221.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The Miami Heat possess a high-octane offense running at a blistering pace, averaging nearly 119 points per game and pushing possessions to the limit. New York arrives needing a bounce-back effort with Jalen Brunson and Karl-Anthony Towns leading an efficient attack that capitalizes on fast-paced environments. Defensive lapses for both squads over recent stretches combined with active stars like Giannis Antetokounmpo and Klay Thompson ensure ample scoring firepower. Expect a fast-paced game flow that easily clears the 221.5 total line.",
+          "awayRecord": "13-11",
+          "homeRecord": "15-8",
+          "startTime": "2026-12-13T01:30Z",
           "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Minnesota Timberwolves vs Phoenix Suns",
+          "betType": "spread",
+          "pick": "Minnesota Timberwolves -1.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Despite missing Anthony Edwards and LaMelo Ball, the Minnesota Timberwolves have shown incredible resilience going 4-2 without their star guards through sound team basketball and defensive execution. The Phoenix Suns continue to struggle deeply, dropping six of their last seven games amid glaring rebounding issues and defensive breakdowns. With Dejounte Murray still ramping up minutes off the bench and Phoenix failing to protect the glass, Minnesota holds the structural edge. Laying only 1.5 points on the road gives great value to the more cohesive squad.",
+          "awayRecord": "18-7",
+          "homeRecord": "10-13",
+          "startTime": "2026-12-13T02:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Denver Nuggets vs Utah Jazz",
+          "betType": "total",
+          "pick": "Over 235.5",
+          "odds": "-114",
+          "confidence": "medium",
+          "rationale": "Both the Denver Nuggets and Utah Jazz enter this matchup playing at high tempos and struggling defensively on short rest or back-to-back stretches. Denver is coming off a brutal defensive showing where they allowed 142 points, highlighting ongoing vulnerabilities in stopping perimeter and paint penetration. Utah will look to push the pace behind Lauri Markkanen and Keyonte George against a fatigued Nuggets team missing defensive depth. This game sets up as a high-scoring shootout where both offenses dictate the tempo over 235.5 total points.",
+          "awayRecord": "12-10",
+          "homeRecord": "7-18",
+          "startTime": "2026-12-13T02:30Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
             "W",
             "W",
             "L",
             "W",
             "W"
-          ],
-          "homeLast5": [
-            "L",
+          ]
+        },
+        {
+          "game": "Atlanta Hawks vs Portland Trail Blazers",
+          "betType": "spread",
+          "pick": "Atlanta Hawks +1.5",
+          "odds": "-112",
+          "confidence": "medium",
+          "rationale": "The Portland Trail Blazers are severely depleted on the perimeter, missing both Damian Lillard and Jrue Holiday to injury absences. This leaves Portland heavily reliant on secondary rotation pieces to generate offense against an opportunistic Atlanta squad. The Hawks catch a favorable situational spot against a shorthanded home team missing multiple primary ball-handlers. Grabbing the +1.5 points with Atlanta provides solid insurance as they exploit Portland's depleted backcourt rotation.",
+          "awayRecord": "14-9",
+          "homeRecord": "15-9",
+          "startTime": "2026-12-13T03:00Z",
+          "awayLast5": [
             "W",
+            "L",
             "L",
             "W",
             "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
           ]
+        },
+        {
+          "game": "Atlanta Hawks vs Portland Trail Blazers",
+          "betType": "total",
+          "pick": "Under 226.5",
+          "odds": "-106",
+          "confidence": "medium",
+          "rationale": "With Portland missing both Damian Lillard and Jrue Holiday, their offensive ceiling and primary half-court orchestrators are heavily compromised. Atlanta will look to slow down the tempo and pressure the ball against an undermanned Trail Blazers rotation forced to rely on deeper bench options. Both teams feature significant injury-driven absences in their regular guard rotations, naturally capping the overall scoring output. Expect a grind-it-out affair that stays underneath the 226.5 total line.",
+          "awayRecord": "14-9",
+          "homeRecord": "15-9",
+          "startTime": "2026-12-13T03:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "picks": [
+        {
+          "game": "Washington Capitals vs Colorado Avalanche",
+          "betType": "total",
+          "pick": "Over 6.5",
+          "odds": "-130",
+          "confidence": "high",
+          "rationale": "The Washington Capitals arrive playing high-tempo hockey, averaging 3.8 goals per game while surrendering 3.5 defensively. Colorado returns home to Ball Arena after a five-game road trip and will be missing backup goaltender Scott Wedgewood due to a lower-body injury, leaving a heavy load in net. The Avalanche possess elite offensive firepower headlined by Artturi Lehkonen, even as Nathan MacKinnon works his way back into form. Head-to-head metrics and recent defensive lapses from both sides point toward an open, high-scoring affair that clears the 6.5 threshold.",
+          "awayRecord": "16-13-0",
+          "homeRecord": "20-8-3",
+          "startTime": "2026-12-13T02:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Vancouver Canucks vs Los Angeles Kings",
+          "betType": "total",
+          "pick": "Under 6.5",
+          "odds": "-122",
+          "confidence": "medium",
+          "rationale": "The Vancouver Canucks continue to struggle offensively, holding a dismal 6-26-2 record and averaging very little support on the road. The Los Angeles Kings are playing the second night of a back-to-back set after a hard-fought game against San Jose, which typically suppresses offensive pacing and leads to tighter checking systems. Los Angeles is expected to lean heavily on structural defense to bounce back from their previous loss rather than trading high-risk chances. Look for a lower-scoring script where the defensively vulnerable Canucks fail to push the total over.",
+          "awayRecord": "6-26-2",
+          "homeRecord": "13-14-2",
+          "startTime": "2026-12-13T03:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Nashville Predators vs Seattle Kraken",
+          "betType": "total",
+          "pick": "Over 6.5",
+          "odds": "-112",
+          "confidence": "medium",
+          "rationale": "The Nashville Predators wrap up their four-legged western road trip at Climate Pledge Arena following high-scoring recent outings like their 5-1 win over Vancouver and a wild 6-5 loss to Calgary. Seattle activated Philipp Grubauer from injured reserve for his first action since late November, introducing potential early-game rust against a potent Nashville attack led by Steven Stamkos and Roman Josi. Both clubs feature vulnerable defensive zones and bottom-tier penalty killing metrics that regularly inflate game totals. Expect special teams execution and transition mistakes to push this matchup safely over the 6.5 line.",
+          "awayRecord": "16-9-7",
+          "homeRecord": "14-13-3",
+          "startTime": "2026-12-13T03:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Nashville Predators vs Seattle Kraken",
+          "betType": "spread",
+          "pick": "Nashville Predators -1.5",
+          "odds": "+140",
+          "confidence": "medium",
+          "rationale": "The Nashville Predators hold superior depth and enter tonight's matchup with momentum after dismantling Vancouver 5-1 to stabilize their road trip. Seattle is dealing with significant roster absences, including key forward Jared McCann and Mackie Samoskevich, leaving their forward lines thin against top-tier competition. Kraken goaltender Philipp Grubauer is returning straight from injured reserve into a difficult starting assignment against an aggressive Predators attack. Nashville has the necessary offensive edge to pull away by multiple goals and clear the puck line.",
+          "awayRecord": "16-9-7",
+          "homeRecord": "14-13-3",
+          "startTime": "2026-12-13T03:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Vancouver Canucks vs Los Angeles Kings",
+          "betType": "moneyline",
+          "pick": "Los Angeles Kings (-258)",
+          "odds": "-258",
+          "confidence": "medium",
+          "rationale": "The Los Angeles Kings return home to Crypto.com Arena to host the league-worst Vancouver Canucks squad, which sits at 6-26-2 overall. Vancouver ranks dead last in the NHL in goals allowed per game and penalty kill efficiency, creating an extreme mismatch against Los Angeles' power play unit. While the Kings played on Friday night, the vast disparity in talent and defensive stability heavily favors a home bounce-back victory. Los Angeles should control possession throughout and secure a straightforward win to wrap up their homestand.",
+          "awayRecord": "6-26-2",
+          "homeRecord": "13-14-2",
+          "startTime": "2026-12-13T03:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NCAAB",
+      "picks": [
+        {
+          "game": "Winthrop Eagles vs Utah State Aggies",
+          "betType": "spread",
+          "pick": "Winthrop Eagles +32.5 (-105)",
+          "odds": "-105",
+          "confidence": "medium",
+          "rationale": "No. 25 Utah State returns home to the Dee Glen Smith Spectrum boasting a stellar 9-1 record and a high-powered offense, but a 32.5-point spread against a resilient Winthrop side is massive. Winthrop enters this matchup sitting at 3-8 overall but has shown an ability to score on the road, averaging over 81 points in their away contests this year. While Utah State's high NET ranking and 6-0 home record give them a definitive edge to win outright, laying nearly 33 points against an Eagles squad featuring offensive sparkplugs like George Natsvlishvili leaves room for a backdoor cover. For this pick to cash, Utah State must coast in the second half and allow Winthrop enough late scoring to stay within the enormous number.",
+          "awayRecord": "3-8",
+          "homeRecord": "9-1",
+          "startTime": "2026-12-13T03:00Z"
         }
       ]
     }
