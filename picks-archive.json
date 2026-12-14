@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-12",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "New York Knicks vs Miami Heat",
+            "betType": "total",
+            "pick": "Over 221.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New York Knicks 98, Miami Heat 104"
+          },
+          {
+            "game": "Minnesota Timberwolves vs Phoenix Suns",
+            "betType": "spread",
+            "pick": "Minnesota Timberwolves -1.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Minnesota Timberwolves 131, Phoenix Suns 119"
+          },
+          {
+            "game": "Denver Nuggets vs Utah Jazz",
+            "betType": "total",
+            "pick": "Over 235.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Denver Nuggets 137, Utah Jazz 123"
+          },
+          {
+            "game": "Atlanta Hawks vs Portland Trail Blazers",
+            "betType": "spread",
+            "pick": "Atlanta Hawks +1.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Atlanta Hawks 121, Portland Trail Blazers 114"
+          },
+          {
+            "game": "Atlanta Hawks vs Portland Trail Blazers",
+            "betType": "total",
+            "pick": "Under 226.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Atlanta Hawks 121, Portland Trail Blazers 114"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Washington Capitals vs Colorado Avalanche",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-130",
+            "confidence": "high",
+            "result": "L",
+            "score": "Washington Capitals 2, Colorado Avalanche 0"
+          },
+          {
+            "game": "Vancouver Canucks vs Los Angeles Kings",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-122",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Vancouver Canucks 3, Los Angeles Kings 2"
+          },
+          {
+            "game": "Nashville Predators vs Seattle Kraken",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Nashville Predators 3, Seattle Kraken 2"
+          },
+          {
+            "game": "Nashville Predators vs Seattle Kraken",
+            "betType": "spread",
+            "pick": "Nashville Predators -1.5",
+            "odds": "+140",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Nashville Predators 3, Seattle Kraken 2"
+          },
+          {
+            "game": "Vancouver Canucks vs Los Angeles Kings",
+            "betType": "moneyline",
+            "pick": "Los Angeles Kings (-258)",
+            "odds": "-258",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Vancouver Canucks 3, Los Angeles Kings 2"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Winthrop Eagles vs Utah State Aggies",
+            "betType": "spread",
+            "pick": "Winthrop Eagles +32.5 (-105)",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Winthrop Eagles 72, Utah State Aggies 127"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-12-11",
     "sports": [
       {
@@ -5570,212 +5690,6 @@
             "confidence": "high",
             "result": "W",
             "score": "Montana State Bobcats 71, BYU Cougars 86"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-11",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Los Angeles Lakers @ Milwaukee Bucks",
-            "betType": "total",
-            "pick": "Over 229.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Los Angeles Lakers 123, Milwaukee Bucks 112"
-          },
-          {
-            "game": "Boston Celtics @ Toronto Raptors",
-            "betType": "total",
-            "pick": "Under 215.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Boston Celtics 98, Toronto Raptors 93"
-          },
-          {
-            "game": "Golden State Warriors @ Houston Rockets",
-            "betType": "total",
-            "pick": "Over 220.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Golden State Warriors 108, Houston Rockets 115"
-          },
-          {
-            "game": "Brooklyn Nets @ New Orleans Pelicans",
-            "betType": "spread",
-            "pick": "New Orleans Pelicans -3.5",
-            "odds": "-113",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Brooklyn Nets 145, New Orleans Pelicans 111"
-          },
-          {
-            "game": "Cleveland Cavaliers @ New York Knicks",
-            "betType": "total",
-            "pick": "Under 222.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Cleveland Cavaliers 115, New York Knicks 107"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Tampa Bay Lightning @ Buffalo Sabres",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Tampa Bay Lightning 8, Buffalo Sabres 3"
-          },
-          {
-            "game": "Philadelphia Flyers @ Edmonton Oilers",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Philadelphia Flyers 2, Edmonton Oilers 3"
-          },
-          {
-            "game": "Nashville Predators @ Anaheim Ducks",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-122",
-            "confidence": "high",
-            "result": "L",
-            "score": "Nashville Predators 4, Anaheim Ducks 2"
-          },
-          {
-            "game": "Pittsburgh Penguins @ San Jose Sharks",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-135",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Pittsburgh Penguins 3, San Jose Sharks 2"
-          },
-          {
-            "game": "Utah Mammoth @ Vegas Golden Knights",
-            "betType": "moneyline",
-            "pick": "Vegas Golden Knights",
-            "odds": "-125",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Utah Mammoth 3, Vegas Golden Knights 5"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Sacramento State Hornets vs Central Michigan Chippewas",
-            "betType": "total",
-            "pick": "Under 43.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Sacramento State Hornets 7, Central Michigan Chippewas 28"
-          },
-          {
-            "game": "Massachusetts Minutemen vs Toledo Rockets",
-            "betType": "total",
-            "pick": "Under 52.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Massachusetts Minutemen 0, Toledo Rockets 24"
-          },
-          {
-            "game": "Buffalo Bulls vs Ball State Cardinals",
-            "betType": "total",
-            "pick": "Over 51.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Buffalo Bulls 28, Ball State Cardinals 7"
-          },
-          {
-            "game": "Sacramento State Hornets vs Central Michigan Chippewas",
-            "betType": "spread",
-            "pick": "Sacramento State Hornets +17.5",
-            "odds": "-120",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Sacramento State Hornets 7, Central Michigan Chippewas 28"
-          },
-          {
-            "game": "Massachusetts Minutemen vs Toledo Rockets",
-            "betType": "spread",
-            "pick": "Toledo Rockets -14.5",
-            "odds": "+100",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Massachusetts Minutemen 0, Toledo Rockets 24"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Colgate Raiders vs St. John's Red Storm",
-            "betType": "total",
-            "pick": "Under 158.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Colgate Raiders 59, St. John's Red Storm 90"
-          },
-          {
-            "game": "Marquette Golden Eagles vs Michigan Wolverines",
-            "betType": "spread",
-            "pick": "Michigan -3.5",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "?",
-            "score": "Marquette Golden Eagles 70, Michigan Wolverines 84"
-          },
-          {
-            "game": "Arkansas-Pine Bluff Golden Lions vs UCLA Bruins",
-            "betType": "spread",
-            "pick": "UCLA -45.5",
-            "odds": "-115",
-            "confidence": "high",
-            "result": "?",
-            "score": "Arkansas-Pine Bluff Golden Lions 37, UCLA Bruins 106"
-          },
-          {
-            "game": "Lindenwood Lions vs Nebraska Cornhuskers",
-            "betType": "total",
-            "pick": "Under 150.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Lindenwood Lions 60, Nebraska Cornhuskers 94"
-          },
-          {
-            "game": "USC Trojans vs California Golden Bears",
-            "betType": "total",
-            "pick": "Over 161.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "USC Trojans 77, California Golden Bears 65"
           }
         ]
       }
