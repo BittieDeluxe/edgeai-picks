@@ -1,33 +1,108 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-14T00:44:15.042Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:29:14.794Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "New Orleans Pelicans vs Sacramento Kings",
-          "betType": "total",
-          "pick": "Over 230.5",
-          "odds": "-110",
+          "game": "San Antonio Spurs vs Cleveland Cavaliers",
+          "betType": "spread",
+          "pick": "San Antonio Spurs -4.5 (-112)",
+          "odds": "-112",
           "confidence": "medium",
-          "rationale": "The New Orleans Pelicans visit the Sacramento Kings with both squads sitting deep in the Western Conference standings and struggling significantly on defense. New Orleans enters on a three-game losing skid while Sacramento carries a dismal 3-20 record, pointing to a severe lack of rim protection and perimeter containment on both sides. Head-to-head history and the fast-paced nature of both rosters typically push their meetings into high-scoring affairs with minimal defensive resistance. Sharp money has leaned toward the over as oddsmakers set a manageable total given the defensive vulnerabilities of the Kings. For this pick to cash, both teams must push the tempo in transition and exploit each other's porous second-unit defenses to clear the 230-point threshold.",
-          "awayRecord": "7-18",
-          "homeRecord": "3-20",
-          "startTime": "2026-12-14T02:00Z",
+          "rationale": "The San Antonio Spurs enter this matchup rolling with a stellar 21-5 record, while the Cleveland Cavaliers struggle at 10-15 overall. San Antonio is dealing with injuries to key pieces like De'Aaron Fox and Keldon Johnson, but Victor Wembanyama continues to dominate on both ends with 32.2 points and 12.4 rebounds per game. Cleveland will be missing Nae'Qwan Tomlin and faces a massive talent deficit against the elite Spurs roster. Sharp money has leaned toward the rolling visitors to cover the modest 4.5-point spread on the road. To cash this bet, Wembanyama and the Spurs defense must contain Donovan Mitchell and maintain control throughout the second half.",
+          "awayRecord": "21-5",
+          "homeRecord": "10-15",
+          "startTime": "2026-12-16T01:00Z",
           "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
             "L",
             "W",
             "L",
             "L",
             "L"
+          ]
+        },
+        {
+          "game": "San Antonio Spurs vs Cleveland Cavaliers",
+          "betType": "total",
+          "pick": "Over 226.5 (-105)",
+          "odds": "-105",
+          "confidence": "medium",
+          "rationale": "Both the San Antonio Spurs and Cleveland Cavaliers feature high-powered offensive options capable of pushing the pace at Rocket Arena. Victor Wembanyama leads a potent Spurs attack, while Cleveland counters with Donovan Mitchell and James Harden orchestrating the offense. Recent head-to-head patterns and fast-paced styles suggest plenty of transition opportunities for both sides. Line movement has settled near 226.5, reflecting expectations of efficient scoring despite minor rotation injuries. For the over to hit, both teams need to convert efficiently from the perimeter and maintain a strong offensive rating down the stretch.",
+          "awayRecord": "21-5",
+          "homeRecord": "10-15",
+          "startTime": "2026-12-16T01:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
           ],
           "homeLast5": [
             "L",
+            "W",
             "L",
             "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Denver Nuggets vs Portland Trail Blazers",
+          "betType": "spread",
+          "pick": "Denver Nuggets -1.5 (-107)",
+          "odds": "-107",
+          "confidence": "medium",
+          "rationale": "The Denver Nuggets travel to face the Portland Trail Blazers at Moda Center in a tightly contested Western Conference battle. Denver features elite star power with Jamal Murray averaging 25.9 points and Nikola Jokic putting up a near triple-double nightly. Portland has put together a solid 15-10 start to the year, but Denver's playoff experience and superior execution give them a distinct edge. The narrow 1.5-point spread indicates a razor-thin margin, but the Nuggets' offensive firepower led by Murray and Jokic should prevail. To secure the cover, Denver must clean up their defensive rebounding and limit second-chance points.",
+          "awayRecord": "13-10",
+          "homeRecord": "15-10",
+          "startTime": "2026-12-16T04:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "W",
             "L",
             "W"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Denver Nuggets vs Portland Trail Blazers",
+          "betType": "total",
+          "pick": "Over 231.5 (-115)",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "The Denver Nuggets and Portland Trail Blazers matchup showcases two dynamic offenses that frequently lean into high-scoring affairs. Denver allows 116.1 points per game defensively while scoring at a high clip with Nikola Jokic facilitating and Jamal Murray starring. Portland enters this home fixture with plenty of pace, exploiting opponent defensive vulnerabilities in transition. The 231.5 total is well within reach given both teams' defensive metrics and offensive efficiency profiles. To push this game over the total, both squads need to maintain high shooting percentages from the field and trade baskets into the fourth quarter.",
+          "awayRecord": "13-10",
+          "homeRecord": "15-10",
+          "startTime": "2026-12-16T04:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
           ]
         }
       ]
@@ -36,72 +111,92 @@
       "sport": "NHL",
       "picks": [
         {
-          "game": "Tampa Bay Lightning vs St. Louis Blues",
+          "game": "Tampa Bay Lightning vs Pittsburgh Penguins",
           "betType": "total",
-          "pick": "Under 5.5",
-          "odds": "+105",
-          "confidence": "medium",
-          "rationale": "Both the Tampa Bay Lightning and St. Louis Blues are playing on the second half of a back-to-back set after playing heavy matches yesterday, which often leads to fatigued legs and conservative defensive structures. The Lightning are expected to turn to backup goaltender Dennis Hildeby while missing core offensive drivers like Nikita Kucherov and Brandon Hagel due to injuries. Meanwhile, St. Louis just surrendered eight goals to Dallas yesterday and head coach Jim Montgomery will prioritize heavy defensive clamping and structural cleanup at Enterprise Center. With both teams missing key playmakers and dealing with heavy fatigue, scoring chances will be suppressed below this total number.",
-          "awayRecord": "17-10-4",
-          "homeRecord": "17-13-3",
-          "startTime": "2026-12-14T01:00Z",
+          "pick": "Under 6.5",
+          "odds": "-130",
+          "confidence": "high",
+          "rationale": "The Tampa Bay Lightning and Pittsburgh Penguins just played a tight checking duel on December 12 where Pittsburgh won 2-1 in a shootout under this exact total line. Tampa Bay is playing sound defensive structure on the road, while Pittsburgh continues to lean on low-scoring game scripts with Andrei Vasilevskiy anchoring the net. Head-to-head trends show recent meetings heavily favoring low scores or tight defensive battles. Expect another cautious playoff-style game where both teams prioritize limiting high-danger chances to cash the under.",
+          "awayRecord": "18-10-4",
+          "homeRecord": "13-18-2",
+          "startTime": "2026-12-16T00:00Z",
           "awayLast5": [
-            "W",
             "L",
             "L",
             "L",
-            "L"
+            "L",
+            "W"
           ],
           "homeLast5": [
-            "W",
-            "W",
-            "W",
             "L",
-            "L"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "NFL",
-      "picks": [
-        {
-          "game": "Buffalo Bills vs Green Bay Packers",
-          "betType": "total",
-          "pick": "Under 51.5",
-          "odds": "-111",
-          "confidence": "medium",
-          "rationale": "The Buffalo Bills visit the Green Bay Packers at Lambeau Field on Sunday Night Football with playoff implications mounting for both squads. Green Bay's home games have trended heavily toward low-scoring affairs, hitting the under in four straight home contests with an average of only 40.0 points. Furthermore, the Packers rank dead last in rushing EPA, relying heavily on a methodical passing game that chews clock rather than quick-strike scoring. The Bills enter this matchup looking to rebound offensively after a sluggish outing against New England. For this under to cash, both defenses must capitalize on situational advantages and keep explosive plays in check.",
-          "awayRecord": "10-2",
-          "homeRecord": "7-5",
-          "startTime": "2026-12-14T01:20Z",
-          "awayLast5": [
             "W",
             "W",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
             "L",
             "W"
           ]
         },
         {
-          "game": "Buffalo Bills vs Green Bay Packers",
+          "game": "Carolina Hurricanes vs Columbus Blue Jackets",
           "betType": "spread",
-          "pick": "Green Bay Packers +2.5",
-          "odds": "-102",
-          "confidence": "medium",
-          "rationale": "The Green Bay Packers host this primetime matchup as home underdogs against the 10-2 Buffalo Bills. Buffalo will be missing star edge rusher Greg Rousseau, who is officially out with a knee injury, robbing their defense of a premier pass-rushing threat. Green Bay holds strong against-the-spread momentum, covering in 7 of their last 9 games under similar conditions. With Josh Jacobs expected to play despite being questionable, the Packers' offense should maintain adequate balance. To cover this spread, Green Bay needs to exploit Rousseau's absence to protect Jordan Love and keep the game within a field goal.",
-          "awayRecord": "10-2",
-          "homeRecord": "7-5",
-          "startTime": "2026-12-14T01:20Z",
+          "pick": "Carolina Hurricanes -1.5",
+          "odds": "+105",
+          "confidence": "high",
+          "rationale": "The Carolina Hurricanes enter this matchup as the class of the Metropolitan Division holding a blistering 25-4-3 record while playing elite two-way hockey. Columbus has struggled to find consistency and recently dropped games to elite competition while getting outmatched in overall possession metrics. Carolina's potent offense should generate heavy zone time against a weaker Blue Jackets blue line that surrenders high shot volumes. Back the reigning champions to control the pace from puck drop and cover the 1.5-goal puck line at plus money.",
+          "awayRecord": "25-4-3",
+          "homeRecord": "14-16-1",
+          "startTime": "2026-12-16T00:00Z",
           "awayLast5": [
+            "L",
             "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "New York Rangers vs New Jersey Devils",
+          "betType": "total",
+          "pick": "Over 6.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The New Jersey Devils boast a high-octane offense led by Jack Hughes and Nico Hischier that routinely pushes totals high when facing rival defensive units. The New York Rangers have shown glaring defensive vulnerabilities lately, allowing massive goal totals during their recent stretch of games. Recent head-to-head matchups between these two rivals have frequently escalated into high-scoring shootouts with plenty of odd-man rushes. Look for both dynamic offenses to exploit structural lapses and push this game past the 6.5 goal threshold.",
+          "awayRecord": "17-14-2",
+          "homeRecord": "25-8-0",
+          "startTime": "2026-12-16T00:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Florida Panthers vs Boston Bruins",
+          "betType": "total",
+          "pick": "Under 6.5",
+          "odds": "-122",
+          "confidence": "medium",
+          "rationale": "The Florida Panthers and Boston Bruins feature fierce divisional familiarity that consistently produces physical, low-scoring playoff atmospheres. Both squads excel at clogging neutral ice and suppressing opponent rush attempts to protect their goaltenders. Line movement indicates sharp money backing the under as oddsmakers adjust for two defensively sound rival rosters. Expect a tightly contested grinder where scoring chances are at a premium, keeping the final tally safely below 6.5 goals.",
+          "awayRecord": "20-10-4",
+          "homeRecord": "18-13-1",
+          "startTime": "2026-12-16T00:00Z",
+          "awayLast5": [
+            "L",
             "W",
             "W",
             "W",
@@ -109,9 +204,34 @@
           ],
           "homeLast5": [
             "W",
+            "L",
             "W",
             "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Washington Capitals vs Dallas Stars",
+          "betType": "total",
+          "pick": "Under 6.5",
+          "odds": "-125",
+          "confidence": "medium",
+          "rationale": "The Dallas Stars play a disciplined, defense-first style at home that consistently suppresses opponent scoring opportunities. Washington brings a veteran structure that aims to slow the tempo down and avoid high-event trading against elite Western Conference foes. Both goalturing units have been sharp lately, mitigating high-danger chances and keeping games closely monitored. This tactical matchup favors a lower-scoring affair that clears the under comfortably.",
+          "awayRecord": "17-13-0",
+          "homeRecord": "20-9-2",
+          "startTime": "2026-12-16T02:30Z",
+          "awayLast5": [
             "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
             "W"
           ]
         }
@@ -122,11 +242,22 @@
       "picks": [
         {
           "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
+          "betType": "spread",
+          "pick": "Kennesaw State Owls +4.5",
+          "odds": "-110",
+          "confidence": "high",
+          "rationale": "Kennesaw State enters this matchup riding a strong five-game win streak to close out their regular season and secure a bowl bid. Tulsa, meanwhile, is heavily depleted by the transfer portal and injuries, most notably losing starting quarterback Baylor Hayes and both of their top starting cornerbacks. Backup quarterback Dexter Williams II is expected to start behind an offensive line missing key contributors. With Kennesaw State boasting good roster continuity and Tulsa facing massive structural changes, the Owls have a substantial value edge covering this inflated number.",
+          "awayRecord": "6-6",
+          "homeRecord": "7-5",
+          "startTime": "2026-12-15T22:30Z"
+        },
+        {
+          "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
           "betType": "total",
           "pick": "Under 53.5",
-          "odds": "-110",
+          "odds": "-114",
           "confidence": "medium",
-          "rationale": "Line sourced from web search — verify before betting at FanDuel Sportsbook. Both Kennesaw State and Tulsa enter this matchup with defensive-minded identities and low offensive ceilings that point squarely to a low-scoring game script. Recent form for the Owls showcases sputtering red-zone efficiency, while Tulsa's defense has consistently kept opposing offenses under wraps over their last several outings. Sharp money has shown support for the under as early bowl line movements shade towards a tighter defensive struggle. To cash this ticket, both units need to limit explosive plays and maintain long, methodical drives that chew up the game clock.",
+          "rationale": "The total in the Salute to Veterans Bowl sits at 53.5, but Tulsa's offense will look completely different without star passer Baylor Hayes orchestrating their scheme. Replacement quarterback Dexter Williams II has minimal live reps and will operate behind a compromised offensive line missing two injured tackles. Kennesaw State's defense has shown resilience down the stretch, keeping multiple opponents in check during their late-season surge. Expect a disjointed Tulsa attack and a conservative game script to keep this well below the closing total.",
           "awayRecord": "6-6",
           "homeRecord": "7-5",
           "startTime": "2026-12-15T22:30Z"
@@ -134,46 +265,13 @@
         {
           "game": "Buffalo Bulls vs North Texas Mean Green",
           "betType": "total",
-          "pick": "Over 57.5",
-          "odds": "-110",
+          "pick": "Under 56.5",
+          "odds": "-105",
           "confidence": "medium",
-          "rationale": "Line sourced from web search — verify before betting at FanDuel Sportsbook. Buffalo and North Texas feature high-octane offensive systems that thrive on tempo and big-play capabilities through the air. Recent team form demonstrates both defenses struggling to contain dual-threat quarterbacks and dynamic wide receiver corps down the stretch. Line movement has ticked upwards slightly since opening, reflecting sharp action backing an offensive shootout in this bowl environment. For the over to hit, both quarterbacks must exploit soft secondary coverages and convert regular trips into touchdowns rather than field goals.",
+          "rationale": "Both Buffalo and North Texas are reeling from heartbreaking, high-scoring conference championship game losses that went down to the wire. Buffalo's offense sputtered significantly at the end of the regular season, posting modest yardage totals against Akron and Toledo due to limitations in their passing game. Furthermore, star running back Messiah Burch is nursing an ankle injury sustained in the MAC title game, which heavily impacts Buffalo's primary offensive engine. These lingering offensive concerns combined with bowl game fatigue point toward a lower-scoring affair than the market anticipates.",
           "awayRecord": "9-4",
           "homeRecord": "8-5",
           "startTime": "2026-12-16T02:00Z"
-        },
-        {
-          "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
-          "betType": "spread",
-          "pick": "Kennesaw State Owls +6.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Line sourced from web search — verify before betting at FanDuel Sportsbook. Kennesaw State comes into this matchup catching nearly a full touchdown, a number that offers solid value given their resilient style of play. Tulsa has battled inconsistency during the second half of the season, struggling to pull away from disciplined opponents by comfortable margins. Historical bowl trends and early sharp action indicate that catching more than a field goal in a game with a low total is a sharp side to back. The Owls need to control time of possession on the ground and avoid costly turnovers to stay within the number.",
-          "awayRecord": "6-6",
-          "homeRecord": "7-5",
-          "startTime": "2026-12-15T22:30Z"
-        },
-        {
-          "game": "Buffalo Bulls vs North Texas Mean Green",
-          "betType": "spread",
-          "pick": "North Texas Mean Green -11.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Line sourced from web search — verify before betting at FanDuel Sportsbook. North Texas holds a distinct home-state and stylistic advantage heading into this Frisco Football Classic showdown. The Mean Green have played their best football in front of supportive crowds, boasting an explosive offensive attack that frequently blows opponents out when rhythm is established early. Line movement has remained firm around double digits, showing sustained confidence from respected bettors in North Texas's ability to cover. To secure the cover, the Mean Green must establish an early multi-score lead and force Buffalo into one-dimensional passing situations.",
-          "awayRecord": "9-4",
-          "homeRecord": "8-5",
-          "startTime": "2026-12-16T02:00Z"
-        },
-        {
-          "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
-          "betType": "moneyline",
-          "pick": "Kennesaw State Owls +210",
-          "odds": "+210",
-          "confidence": "medium",
-          "rationale": "Line sourced from web search — verify before betting at FanDuel Sportsbook. Kennesaw State enters as considerable underdogs, but the inflated price presents a calculated upset opportunity based on matchup grit. Tulsa has proven vulnerable in close games throughout the year, often letting inferior opponents hang around deep into the fourth quarter. Sharp money signals suggest small contrarian stabs on the plus-money underdog in lower-total bowl matchups where variance runs high. For this moneyline to hit, Kennesaw State must capitalize on short-field opportunities and execute timely defensive stops down the stretch.",
-          "awayRecord": "6-6",
-          "homeRecord": "7-5",
-          "startTime": "2026-12-15T22:30Z"
         }
       ]
     },
@@ -181,20 +279,71 @@
       "sport": "NCAAB",
       "picks": [
         {
-          "game": "UCLA Bruins vs Washington Huskies",
-          "betType": "spread",
-          "pick": "UCLA Bruins -9.5",
+          "game": "Campbell Fighting Camels vs Duke Blue Devils",
+          "betType": "total",
+          "pick": "Under 150.5",
           "odds": "-110",
-          "confidence": "high",
-          "rationale": "The UCLA Bruins enter this matchup with a stellar 9-1 record and boast an explosive offense averaging 89.1 points per game while shooting nearly 50% from the field. Meanwhile, Washington sits at 7-4 and has struggled mightily against superior competition, dropping games away from home and failing to match the high-end athleticism of top-tier conference opponents. UCLA's sharp execution and superior depth give them a distinct edge on both ends of the floor. To cover the 9.5-point spread, the Bruins simply need to maintain their offensive efficiency and control the tempo against a Huskies defense allowing nearly 70 points per contest.",
-          "awayRecord": "9-1",
-          "homeRecord": "7-4",
-          "startTime": "2026-12-14T01:00Z",
-          "awayLast5": [
+          "confidence": "medium",
+          "rationale": "Campbell comes into Cameron Indoor Stadium sitting at 5-6 facing a powerhouse No. 6 Duke squad boasting elite rim protection led by center Patrick Ngongba II. Duke's recent form features stingy defensive displays, such as holding Harvard to 46 points and limiting Florida and Georgia to 63 points apiece. Historically, meetings in this series feature physical, slower-paced defensive battles where Campbell struggles to find clean looks against length. For the under to hit, Duke's suffocating half-court defense needs to suppress Campbell's perimeter shooting while controlling the tempo on their home floor.",
+          "awayRecord": "5-6",
+          "homeRecord": "8-2",
+          "startTime": "2026-12-16T00:00Z",
+          "homeLast5": [
             "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Delaware State Hornets vs UConn Huskies",
+          "betType": "spread",
+          "pick": "Delaware State Hornets +42.5",
+          "odds": "-104",
+          "confidence": "medium",
+          "rationale": "Delaware State faces a daunting road test against No. 16 UConn at PeoplesBank Arena, but catching 42.5 points provides a massive margin in a game where a heavy favorite may empty the bench early. UConn holds a 7-3 record and plays a methodical, high-execution style under head coach Dan Hurley rather than running up frantic blowouts against overmatched opponents. Delaware State's recent form shows flashes of offensive capability that can occasionally string together scoring bursts against secondary units. To cash this spread, the Hornets simply need to avoid completely collapsing down the stretch and capitalize on garbage-time scoring opportunities.",
+          "awayRecord": "5-7",
+          "homeRecord": "7-3",
+          "startTime": "2026-12-16T00:00Z"
+        },
+        {
+          "game": "Youngstown State Penguins vs Ole Miss Rebels",
+          "betType": "total",
+          "pick": "Over 146.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Youngstown State travels to take on No. 20 Ole Miss at the SJB Pavilion playing their second consecutive SEC opponent after starting 6-5. Ole Miss features an explosive, up-tempo offensive scheme at home that pushes the pace and generates high-efficiency possessions. The Penguins enter this matchup looking to bounce back offensively, utilizing their perimeter-heavy attack to keep pace in hostile environments. Line movement indicates sharp interest in a high-scoring game script as both teams prefer transition opportunities over grind-it-out half-court sets. For the over to hit, both squads need to convert efficiently from deep and maintain a brisk tempo throughout all forty minutes.",
+          "awayRecord": "6-5",
+          "homeRecord": "9-1",
+          "startTime": "2026-12-16T00:00Z"
+        },
+        {
+          "game": "Incarnate Word Cardinals vs Texas Tech Red Raiders",
+          "betType": "spread",
+          "pick": "Incarnate Word Cardinals +35.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Incarnate Word hits the road to Lubbock to battle an 8-2 Texas Tech squad inside United Supermarkets Arena. While Texas Tech possesses an elite defensive unit and superior depth, a 35.5-point spread remains an enormous number in college basketball even against a struggling 1-10 Cardinals side. Texas Tech often prioritizes methodical control and defensive lockdown over risky full-court pressure, which can limit the absolute ceiling of blowout margins. For this ticket to cash, Incarnate Word must scrape together enough points through free throws and late-game execution to stay inside the massive four-touchdown cushion.",
+          "awayRecord": "1-10",
+          "homeRecord": "8-2",
+          "startTime": "2026-12-16T00:30Z"
+        },
+        {
+          "game": "Weber State Wildcats vs BYU Cougars",
+          "betType": "total",
+          "pick": "Over 170.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Weber State matches up against BYU at the Marriott Center in Provo with an inflated total of 170.5 points. BYU's high-octane offensive system routinely triggers fast-paced, high-possession shootouts on their home court, capitalizing on altitude and transition spacing. Weber State enters with a 4-7 record, struggling defensively on the perimeter which plays directly into the hands of BYU's sharp-shooting guards. Recent historical trends for BYU home games lean heavily into high-scoring affairs as opponents are forced to push their offensive tempo to keep pace. To cash the over, both teams must shoot efficiently from beyond the arc and trade quick baskets down the stretch.",
+          "awayRecord": "4-7",
+          "homeRecord": "9-2",
+          "startTime": "2026-12-16T02:00Z",
+          "homeLast5": [
             "L",
             "W",
             "W",
+            "L",
             "W"
           ]
         }

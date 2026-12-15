@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-13",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "New Orleans Pelicans vs Sacramento Kings",
+            "betType": "total",
+            "pick": "Over 230.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "New Orleans Pelicans 122, Sacramento Kings 110"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Tampa Bay Lightning vs St. Louis Blues",
+            "betType": "total",
+            "pick": "Under 5.5",
+            "odds": "+105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Tampa Bay Lightning 7, St. Louis Blues 2"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Buffalo Bills vs Green Bay Packers",
+            "betType": "total",
+            "pick": "Under 51.5",
+            "odds": "-111",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Buffalo Bills 40, Green Bay Packers 37"
+          },
+          {
+            "game": "Buffalo Bills vs Green Bay Packers",
+            "betType": "spread",
+            "pick": "Green Bay Packers +2.5",
+            "odds": "-102",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Buffalo Bills 40, Green Bay Packers 37"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
+            "betType": "total",
+            "pick": "Under 53.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "?",
+            "score": ""
+          },
+          {
+            "game": "Buffalo Bulls vs North Texas Mean Green",
+            "betType": "total",
+            "pick": "Over 57.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "?",
+            "score": ""
+          },
+          {
+            "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
+            "betType": "spread",
+            "pick": "Kennesaw State Owls +6.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "?",
+            "score": ""
+          },
+          {
+            "game": "Buffalo Bulls vs North Texas Mean Green",
+            "betType": "spread",
+            "pick": "North Texas Mean Green -11.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "?",
+            "score": ""
+          },
+          {
+            "game": "Kennesaw State Owls vs Tulsa Golden Hurricane",
+            "betType": "moneyline",
+            "pick": "Kennesaw State Owls +210",
+            "odds": "+210",
+            "confidence": "medium",
+            "result": "?",
+            "score": ""
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "UCLA Bruins vs Washington Huskies",
+            "betType": "spread",
+            "pick": "UCLA Bruins -9.5",
+            "odds": "-110",
+            "confidence": "high",
+            "result": "W",
+            "score": "UCLA Bruins 91, Washington Huskies 78"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-12-12",
     "sports": [
       {
@@ -5461,235 +5582,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Virginia Cavaliers 87, Maryland Terrapins 83"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-12",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Toronto Raptors vs Philadelphia 76ers",
-            "betType": "total",
-            "pick": "Under 223.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Toronto Raptors 112, Philadelphia 76ers 123"
-          },
-          {
-            "game": "Detroit Pistons vs Washington Wizards",
-            "betType": "total",
-            "pick": "Under 220.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Detroit Pistons 144, Washington Wizards 140"
-          },
-          {
-            "game": "Dallas Mavericks vs Minnesota Timberwolves",
-            "betType": "total",
-            "pick": "Under 226.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Dallas Mavericks 94, Minnesota Timberwolves 133"
-          },
-          {
-            "game": "Charlotte Hornets vs Phoenix Suns",
-            "betType": "total",
-            "pick": "Under 214.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Charlotte Hornets 96, Phoenix Suns 101"
-          },
-          {
-            "game": "Detroit Pistons vs Washington Wizards",
-            "betType": "prop",
-            "pick": "Ausar Thompson Over 8.5 rebounds",
-            "odds": "N/A",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Ausar Thompson: 11 rebounds (line 8.5)"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Colorado Avalanche @ Ottawa Senators",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+100",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Colorado Avalanche 3, Ottawa Senators 4"
-          },
-          {
-            "game": "Washington Capitals @ New Jersey Devils",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Washington Capitals 2, New Jersey Devils 5"
-          },
-          {
-            "game": "Winnipeg Jets @ Dallas Stars",
-            "betType": "total",
-            "pick": "Under 5.5",
-            "odds": "+100",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Winnipeg Jets 8, Dallas Stars 3"
-          },
-          {
-            "game": "St. Louis Blues @ Utah Mammoth",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-142",
-            "confidence": "medium",
-            "result": "L",
-            "score": "St. Louis Blues 1, Utah Mammoth 0"
-          },
-          {
-            "game": "Buffalo Sabres @ Chicago Blackhawks",
-            "betType": "moneyline",
-            "pick": "Buffalo Sabres",
-            "odds": "-154",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Buffalo Sabres 2, Chicago Blackhawks 3"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Washington Commanders @ New York Giants",
-            "betType": "total",
-            "pick": "Under 40.5",
-            "odds": "-102",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Washington Commanders 24, New York Giants 21"
-          },
-          {
-            "game": "Washington Commanders @ New York Giants",
-            "betType": "spread",
-            "pick": "Washington Commanders +2.5",
-            "odds": "-112",
-            "confidence": "high",
-            "result": "W",
-            "score": "Washington Commanders 24, New York Giants 21"
-          },
-          {
-            "game": "Washington Commanders @ New York Giants",
-            "betType": "prop",
-            "pick": "J.J. McCarthy Under 208.5 Passing Yards",
-            "odds": "-122",
-            "confidence": "high",
-            "result": "L",
-            "score": "J.J. McCarthy: 293 Passing Yards (line 208.5)"
-          },
-          {
-            "game": "Washington Commanders @ New York Giants",
-            "betType": "moneyline",
-            "pick": "New York Giants (-135)",
-            "odds": "-135",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Washington Commanders 24, New York Giants 21"
-          },
-          {
-            "game": "Washington Commanders @ New York Giants",
-            "betType": "prop",
-            "pick": "J.J. McCarthy Under 30.5 Passing Attempts",
-            "odds": "N/A",
-            "confidence": "medium",
-            "result": "L",
-            "score": "J.J. McCarthy: 36 of 23/36 Passing Attempts (line 30.5)"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Memphis Tigers @ South Florida Bulls",
-            "betType": "total",
-            "pick": "Over 49.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Memphis Tigers 52, South Florida Bulls 41"
-          },
-          {
-            "game": "Memphis Tigers @ South Florida Bulls",
-            "betType": "spread",
-            "pick": "South Florida Bulls +3.5",
-            "odds": "+100",
-            "confidence": "high",
-            "result": "L",
-            "score": "Memphis Tigers 52, South Florida Bulls 41"
-          },
-          {
-            "game": "Louisiana Ragin' Cajuns @ UL Monroe Warhawks",
-            "betType": "spread",
-            "pick": "Louisiana Ragin' Cajuns -10.5",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "W",
-            "score": "Louisiana Ragin' Cajuns 42, UL Monroe Warhawks 21"
-          },
-          {
-            "game": "Louisiana Ragin' Cajuns @ UL Monroe Warhawks",
-            "betType": "total",
-            "pick": "Under 47.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Louisiana Ragin' Cajuns 42, UL Monroe Warhawks 21"
-          },
-          {
-            "game": "Memphis Tigers @ South Florida Bulls",
-            "betType": "moneyline",
-            "pick": "Memphis Tigers (-188)",
-            "odds": "-188",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Memphis Tigers 52, South Florida Bulls 41"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Montana State Bobcats vs BYU Cougars",
-            "betType": "total",
-            "pick": "Over 163.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Montana State Bobcats 71, BYU Cougars 86"
-          },
-          {
-            "game": "Montana State Bobcats vs BYU Cougars",
-            "betType": "spread",
-            "pick": "Montana State Bobcats +22.5",
-            "odds": "-115",
-            "confidence": "high",
-            "result": "W",
-            "score": "Montana State Bobcats 71, BYU Cougars 86"
           }
         ]
       }
