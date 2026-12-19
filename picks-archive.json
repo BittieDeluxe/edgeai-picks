@@ -1,5 +1,236 @@
 [
   {
+    "date": "2026-12-18",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Utah Jazz vs Boston Celtics",
+            "betType": "total",
+            "pick": "Under 223.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Utah Jazz 129, Boston Celtics 144"
+          },
+          {
+            "game": "Chicago Bulls vs San Antonio Spurs",
+            "betType": "spread",
+            "pick": "San Antonio Spurs -12.5",
+            "odds": "-118",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Chicago Bulls 111, San Antonio Spurs 107"
+          },
+          {
+            "game": "Orlando Magic vs Brooklyn Nets",
+            "betType": "total",
+            "pick": "Under 213.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Orlando Magic 101, Brooklyn Nets 97"
+          },
+          {
+            "game": "Phoenix Suns vs Milwaukee Bucks",
+            "betType": "total",
+            "pick": "Over 227.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Phoenix Suns 119, Milwaukee Bucks 113"
+          },
+          {
+            "game": "Sacramento Kings vs New Orleans Pelicans",
+            "betType": "spread",
+            "pick": "New Orleans Pelicans -8.5",
+            "odds": "-104",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Sacramento Kings 123, New Orleans Pelicans 112"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Detroit Red Wings vs Philadelphia Flyers",
+            "betType": "total",
+            "pick": "Under 5.5",
+            "odds": "+110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Detroit Red Wings 2, Philadelphia Flyers 5"
+          },
+          {
+            "game": "Anaheim Ducks vs Minnesota Wild",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Anaheim Ducks 2, Minnesota Wild 3"
+          },
+          {
+            "game": "New York Islanders vs Vegas Golden Knights",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-130",
+            "confidence": "high",
+            "result": "W",
+            "score": "New York Islanders 3, Vegas Golden Knights 2"
+          },
+          {
+            "game": "Seattle Kraken vs Pittsburgh Penguins",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-125",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Seattle Kraken 4, Pittsburgh Penguins 5"
+          },
+          {
+            "game": "Chicago Blackhawks vs Ottawa Senators",
+            "betType": "spread",
+            "pick": "Ottawa Senators -1.5",
+            "odds": "-130",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Chicago Blackhawks 5, Ottawa Senators 1"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "UConn Huskies vs Florida Atlantic Owls",
+            "betType": "total",
+            "pick": "Over 68.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "UConn Huskies 42, Florida Atlantic Owls 17"
+          },
+          {
+            "game": "Cincinnati Bearcats vs Alabama Crimson Tide",
+            "betType": "spread",
+            "pick": "Cincinnati Bearcats +15.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Cincinnati Bearcats 27, Alabama Crimson Tide 37"
+          },
+          {
+            "game": "Indiana Hoosiers vs BYU Cougars",
+            "betType": "total",
+            "pick": "Under 44.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Indiana Hoosiers 21, BYU Cougars 31"
+          },
+          {
+            "game": "Indiana Hoosiers vs BYU Cougars",
+            "betType": "spread",
+            "pick": "BYU Cougars +1.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Indiana Hoosiers 21, BYU Cougars 31"
+          },
+          {
+            "game": "UConn Huskies vs Florida Atlantic Owls",
+            "betType": "spread",
+            "pick": "UConn Huskies -1.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "UConn Huskies 42, Florida Atlantic Owls 17"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Grand Canyon Lopes vs Florida Gators",
+            "betType": "total",
+            "pick": "Under 149.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Grand Canyon Lopes 88, Florida Gators 92"
+          },
+          {
+            "game": "High Point Panthers vs LSU Tigers",
+            "betType": "spread",
+            "pick": "High Point Panthers +7.5",
+            "odds": "-108",
+            "confidence": "high",
+            "result": "L",
+            "score": "High Point Panthers 74, LSU Tigers 113"
+          },
+          {
+            "game": "Missouri Tigers vs Indiana Hoosiers",
+            "betType": "total",
+            "pick": "Over 149.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Missouri Tigers 57, Indiana Hoosiers 92"
+          },
+          {
+            "game": "Southern Indiana Screaming Eagles vs Vanderbilt Commodores",
+            "betType": "total",
+            "pick": "Under 149.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Southern Indiana Screaming Eagles 66, Vanderbilt Commodores 93"
+          },
+          {
+            "game": "Missouri Tigers vs Indiana Hoosiers",
+            "betType": "spread",
+            "pick": "Indiana Hoosiers -8.5",
+            "odds": "-120",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Missouri Tigers 57, Indiana Hoosiers 92"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Ja'Kobe Walter",
+        "team": "Toronto Raptors",
+        "game": "Golden State Warriors vs Toronto Raptors",
+        "propType": "points",
+        "pick": "Ja'Kobe Walter Over 12.5 Points",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "With star forward Scottie Barnes ruled out due to a right knee bone bruise, the shorthanded Raptors will lean heavily on Ja'Kobe Walter for expanded minutes and usage on the perimeter. Walter enters this matchup against Golden State locked into a starting role where his prop line has not fully adjusted to account for the major offensive responsibility left in Barnes' absence. Expect him to easily clear this threshold with increased shot volume and heavy minutes.",
+        "result": "W",
+        "score": "Ja'Kobe Walter: 16 Points (line 12.5)"
+      },
+      {
+        "player": "Zion Williamson",
+        "team": "New Orleans Pelicans",
+        "game": "Sacramento Kings vs New Orleans Pelicans",
+        "propType": "points",
+        "pick": "Zion Williamson Over 23.5 Points",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "Zion Williamson has been on a dominant scoring tear lately, averaging 27.0 points over his last five games while consistently exceeding this line. He faces a highly favorable matchup tonight against a Sacramento Kings squad that plays at a fast pace and struggles defensively in the interior. Given his recent volume and efficiency close to the basket, this line remains slightly too low.",
+        "result": "L",
+        "score": "Zion Williamson: 20 Points (line 23.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "sports": [
       {
@@ -5102,185 +5333,6 @@
             "confidence": "medium",
             "result": "W",
             "score": "Rider Broncs 48, Miami Hurricanes 95"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-16",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Memphis Grizzlies vs Washington Wizards",
-            "betType": "total",
-            "pick": "Over 231.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Memphis Grizzlies 136, Washington Wizards 120"
-          },
-          {
-            "game": "Chicago Bulls vs Cleveland Cavaliers",
-            "betType": "total",
-            "pick": "Over 241.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Chicago Bulls 115, Cleveland Cavaliers 126"
-          },
-          {
-            "game": "Houston Rockets vs Miami Heat",
-            "betType": "total",
-            "pick": "Over 231.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Houston Rockets 110, Miami Heat 128"
-          },
-          {
-            "game": "Golden State Warriors vs New Orleans Pelicans",
-            "betType": "spread",
-            "pick": "Golden State Warriors -3.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Golden State Warriors 94, New Orleans Pelicans 115"
-          },
-          {
-            "game": "Orlando Magic vs Boston Celtics",
-            "betType": "total",
-            "pick": "Under 212.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Orlando Magic 115, Boston Celtics 105"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Montreal Canadiens vs New York Rangers",
-            "betType": "moneyline",
-            "pick": "New York Rangers (-106)",
-            "odds": "-106",
-            "confidence": "high",
-            "result": "W",
-            "score": "Montreal Canadiens 1, New York Rangers 3"
-          },
-          {
-            "game": "Montreal Canadiens vs New York Rangers",
-            "betType": "total",
-            "pick": "Under 6.5 (-140)",
-            "odds": "-140",
-            "confidence": "high",
-            "result": "W",
-            "score": "Montreal Canadiens 1, New York Rangers 3"
-          },
-          {
-            "game": "Vancouver Canucks vs Utah Mammoth",
-            "betType": "spread",
-            "pick": "Utah Mammoth -1.5 (-140)",
-            "odds": "-140",
-            "confidence": "high",
-            "result": "L",
-            "score": "Vancouver Canucks 3, Utah Mammoth 2"
-          },
-          {
-            "game": "Vancouver Canucks vs Utah Mammoth",
-            "betType": "total",
-            "pick": "Over 6.5 (-115)",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Vancouver Canucks 3, Utah Mammoth 2"
-          },
-          {
-            "game": "Vancouver Canucks vs Utah Mammoth",
-            "betType": "prop",
-            "pick": "Elias Pettersson Over 0.5 Assists",
-            "odds": "N/A",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Elias Pettersson: 0 Assists (line 0.5)"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Los Angeles Chargers vs Baltimore Ravens",
-            "betType": "total",
-            "pick": "Under 39.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Los Angeles Chargers 23, Baltimore Ravens 20"
-          },
-          {
-            "game": "Los Angeles Chargers vs Baltimore Ravens",
-            "betType": "spread",
-            "pick": "Baltimore Ravens -4.5",
-            "odds": "-112",
-            "confidence": "high",
-            "result": "L",
-            "score": "Los Angeles Chargers 23, Baltimore Ravens 20"
-          },
-          {
-            "game": "Los Angeles Chargers vs Baltimore Ravens",
-            "betType": "prop",
-            "pick": "Quentin Johnston Over 34.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "high",
-            "result": "L",
-            "score": "Quentin Johnston: 6 Receiving Yards (line 34.5)"
-          },
-          {
-            "game": "Los Angeles Chargers vs Baltimore Ravens",
-            "betType": "prop",
-            "pick": "Tre' Harris Over 42.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Tre' Harris: 86 Receiving Yards (line 42.5)"
-          },
-          {
-            "game": "Los Angeles Chargers vs Baltimore Ravens",
-            "betType": "moneyline",
-            "pick": "Baltimore Ravens (-230)",
-            "odds": "-230",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Los Angeles Chargers 23, Baltimore Ravens 20"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Long Beach State Beach vs UCLA Bruins",
-            "betType": "total",
-            "pick": "Over 145.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Long Beach State Beach 66, UCLA Bruins 105"
-          },
-          {
-            "game": "Long Beach State Beach vs UCLA Bruins",
-            "betType": "spread",
-            "pick": "Long Beach State Beach +30.5",
-            "odds": "-115",
-            "confidence": "high",
-            "result": "L",
-            "score": "Long Beach State Beach 66, UCLA Bruins 105"
           }
         ]
       }
