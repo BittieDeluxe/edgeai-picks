@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T15:11:01.423Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T18:49:35.339Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "Washington Wizards @ Brooklyn Nets",
+          "game": "Philadelphia 76ers vs Charlotte Hornets",
           "betType": "total",
-          "pick": "Under 223.5",
-          "odds": "-110",
+          "pick": "Under 214.5",
+          "odds": "-104",
           "confidence": "medium",
-          "rationale": "Both the Washington Wizards and Brooklyn Nets rank near the bottom tier of offensive efficiency and are severely shorthanded today. Washington enters without key contributors like Justin Champagnie and Tristan Vukcevic, while Brooklyn is missing Nolan Traore alongside several G-League assignments. The historical pace between these bottom-feeders tends to bog down into half-court isolation mistakes and poor shooting stretches. Expect a sluggish afternoon affair that falls comfortably short of the 223.5 total line.",
-          "awayRecord": "10-18",
+          "rationale": "The Philadelphia 76ers visit the Charlotte Hornets with both squads trending toward low-scoring defensive battles. Philadelphia plays at a controlled pace, relying heavily on its half-court execution and defensive length to stifle opponents. Charlotte struggles significantly with half-court offensive efficiency, often getting bogged down against disciplined defensive units. Historical trends between these teams at the Spectrum Center routinely feature sluggish shooting stretches and totals landing under the line. Expect both defenses to dictate the tempo, keeping the combined score well beneath 214.5 points.",
+          "awayRecord": "19-9",
           "homeRecord": "9-18",
-          "startTime": "2026-12-20T20:00Z",
+          "startTime": "2026-12-22T00:00Z",
           "awayLast5": [
-            "W",
+            "L",
             "L",
             "L",
             "L",
@@ -24,108 +24,108 @@
           ],
           "homeLast5": [
             "W",
-            "L",
             "W",
-            "L",
+            "W",
+            "W",
             "L"
           ]
         },
         {
-          "game": "Houston Rockets @ Toronto Raptors",
+          "game": "Chicago Bulls vs Miami Heat",
+          "betType": "total",
+          "pick": "Over 235.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The Miami Heat enter this matchup on the second night of a back-to-back after an explosive offensive display, while the Chicago Bulls bring a high-paced, defensively challenged profile. Chicago ranks near the bottom of the league in opponent scoring and allows abundant transition opportunities. Miami's offense, anchored by Giannis Antetokounmpo and Bam Adebayo, is operating at an elite efficiency level and capitalizing on weak perimeter defenses. Given the Bulls' propensity for high-scoring affairs and Miami's tired legs affecting defensive rotations, this game is primed to soar over the 235.5 total.",
+          "awayRecord": "12-16",
+          "homeRecord": "19-9",
+          "startTime": "2026-12-22T00:30Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "New York Knicks vs Cleveland Cavaliers",
           "betType": "spread",
-          "pick": "Houston Rockets -7.5",
+          "pick": "New York Knicks +1.5",
+          "odds": "-106",
+          "confidence": "medium",
+          "rationale": "The New York Knicks face the Cleveland Cavaliers in a hostile road environment at Rocket Arena. New York's gritty, physical style matches up well against Cleveland's core rotation, neutralizing their half-court advantages. The Knicks have demonstrated resilience in tight divisional games, regularly keeping margins within a single possession. Line movement has shown sharp money trickling in on the underdog as early points are collected. Expect New York's defensive intensity to keep this game tight down to the final possession, covering the +1.5 spread.",
+          "awayRecord": "15-13",
+          "homeRecord": "12-17",
+          "startTime": "2026-12-22T00:00Z",
+          "awayLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Portland Trail Blazers vs Brooklyn Nets",
+          "betType": "total",
+          "pick": "Under 218.5",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "The Houston Rockets boast an elite 21-7 record and lead the league in scoring margin, backed by Alperen Sengun and Kevin Durant. Meanwhile, the Toronto Raptors are decimated by injuries, missing cornerstone pieces Kawhi Leonard, Scottie Barnes, and Trayce Jackson-Davis. Houston's elite defensive length will stifle Toronto's makeshift rotation, which is already struggling with offensive depth. Laying the 7.5 points on a well-rested Rockets team is a high-confidence play given the massive talent disparity.",
-          "awayRecord": "21-7",
-          "homeRecord": "11-16",
-          "startTime": "2026-12-20T20:30Z",
+          "rationale": "The Portland Trail Blazers travel to face the Brooklyn Nets in a matchup featuring two teams capable of lengthy scoring droughts. Brooklyn has leaned heavily into a methodical half-court pace to hide its lack of consistent perimeter creation. Portland on the road often adopts a more deliberate defensive stance, grinding out possessions rather than running into a shootout. Recent head-to-head meetings in Brooklyn have historically stayed below inflated totals due to physical perimeter pressure. Expect a lower-scoring affair that comfortably hits the under.",
+          "awayRecord": "17-11",
+          "homeRecord": "10-18",
+          "startTime": "2026-12-22T00:30Z",
           "awayLast5": [
-            "W",
+            "L",
             "L",
             "L",
             "W",
             "W"
           ],
           "homeLast5": [
+            "L",
             "W",
             "L",
             "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Detroit Pistons @ Boston Celtics",
-          "betType": "total",
-          "pick": "Under 213.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "The Boston Celtics play a stifling brand of defense that routinely suppresses opponent scoring efficiency at home. Detroit arrives with a gritty identity, but injuries to depth pieces like Taurean Prince hinder their second-unit offensive firepower. Boston's recent form reflects a slow, deliberate pace designed to minimize transition opportunities for athletic opponents. With a low line of 213.5, both defensive schemes point directly toward a low-scoring defensive struggle.",
-          "awayRecord": "16-11",
-          "homeRecord": "20-8",
-          "startTime": "2026-12-21T01:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
             "W"
           ]
         },
         {
-          "game": "Utah Jazz @ Cleveland Cavaliers",
-          "betType": "total",
-          "pick": "Over 238.5",
-          "odds": "-108",
+          "game": "Phoenix Suns vs Minnesota Timberwolves",
+          "betType": "spread",
+          "pick": "Minnesota Timberwolves -8.5",
+          "odds": "-106",
           "confidence": "medium",
-          "rationale": "The Cleveland Cavaliers feature an explosive offense anchored by Donovan Mitchell and James Harden, putting up over 115 points per game. However, their defense ranks 26th in the league, frequently turning games into high-paced shootouts. The Utah Jazz lack the interior resistance to slow down Cleveland's perimeter-heavy attack, which should push possessions well above average. While 238.5 is a high total, both teams' defensive vulnerabilities make the over a strong look.",
-          "awayRecord": "7-22",
-          "homeRecord": "11-17",
-          "startTime": "2026-12-20T23:00Z",
+          "rationale": "The Minnesota Timberwolves host the Phoenix Suns riding a dominant home form and superior overall depth. Minnesota features an elite defensive rating that routinely suffocates visiting perimeter-heavy teams like the Suns. Phoenix faces an uphill battle dealing with the Timberwolves' size and defensive versatility on the glass. With the Timberwolves dictating the rhythm on their home floor, expect them to pull away in the second half and cover the -8.5 spread.",
+          "awayRecord": "14-14",
+          "homeRecord": "20-9",
+          "startTime": "2026-12-22T01:00Z",
           "awayLast5": [
+            "L",
             "W",
-            "L",
-            "L",
-            "L",
-            "L"
+            "W",
+            "W",
+            "W"
           ],
           "homeLast5": [
             "L",
-            "L",
-            "L",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Indiana Pacers @ LA Clippers",
-          "betType": "moneyline",
-          "pick": "Indiana Pacers",
-          "odds": "-200",
-          "confidence": "medium",
-          "rationale": "The Indiana Pacers face an LA Clippers squad that is spiraling at 5-21 and dealing with extreme roster disarray, including Aaron Gordon listed out for reconditioning following a trade. Indiana holds a clear structural advantage in ball movement and health despite missing Tyrese Haliburton earlier, relying on their deeper rotation. The Clippers struggle significantly to close out games or generate consistent offense against disciplined defensive schemes. Taking the Pacers on the moneyline provides a reliable anchor for the slate.",
-          "awayRecord": "11-16",
-          "homeRecord": "5-21",
-          "startTime": "2026-12-21T03:00Z",
-          "awayLast5": [
-            "W",
-            "L",
             "W",
             "W",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "L",
             "L",
             "L"
           ]
@@ -136,92 +136,17 @@
       "sport": "NHL",
       "picks": [
         {
-          "game": "Dallas Stars vs Winnipeg Jets",
-          "betType": "total",
-          "pick": "Under 5.5",
-          "odds": "+100",
-          "confidence": "medium",
-          "rationale": "These teams just squared off yesterday at Canada Life Centre where Winnipeg took a 4-2 victory, and back-to-back sets between the same opponents typically see tighter checking and fatigue-driven low scoring as coaches adjust. Dallas generated heavy shot volume yesterday but ran into a strong performance from Stuart Skinner and Nico Daws, while Winnipeg's defensive structure tightened after the first period. The total opened lower and sits at 5.5 with the under paying plus money at +100. Expect both clubs to lean into conservative tactics to preserve energy in the second half of this consecutive back-to-set series, keeping total markers below the threshold.",
-          "awayRecord": "20-12-2",
-          "homeRecord": "18-14-5",
-          "startTime": "2026-12-20T22:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Anaheim Ducks vs Edmonton Oilers",
-          "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "The high-octane Edmonton Oilers host an Anaheim Ducks squad that has struggled immensely defensively, yielding a 3.70 goals-against average and an .855 team save percentage. Edmonton boasts elite offensive talents like Connor McDavid and Leon Draisaitl who consistently exploit porous defensive structures and weak goaltending displays. Anaheim features dangerous young pieces like Cutter Gauthier and Beckett Sennecke who can contribute goals, but their backend remains vulnerable against top-tier attacks. With the total set at 6.5 with standard -110 juice on both sides, this matchup points toward a wide-open, high-scoring affair fitting both teams' recent structural profiles.",
-          "awayRecord": "17-17-3",
-          "homeRecord": "26-8-4",
-          "startTime": "2026-12-21T00:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Seattle Kraken vs Colorado Avalanche",
-          "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-135",
-          "confidence": "high",
-          "rationale": "Colorado plays host at Ball Arena possessing an explosive offensive engine that frequently pushes games past high goal totals against depth opponents like Seattle. The Kraken struggle with consistency on the road and often get dragged into high-tempo, high-scoring track meets when facing elite Western Conference powerhouses. Line movement has heavily favored the over, forcing juice up to -135 as sharp money anticipates an easy clearance of the 6.5 mark. Expect Colorado's top lines to dictate a fast pace, generating ample scoring chances against Seattle's secondary defensive pairings.",
-          "awayRecord": "15-13-6",
-          "homeRecord": "21-9-5",
-          "startTime": "2026-12-21T01:00Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "W",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "L",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Nashville Predators vs New Jersey Devils",
+          "game": "Carolina Hurricanes vs Vegas Golden Knights",
           "betType": "total",
           "pick": "Under 6.5",
-          "odds": "-125",
-          "confidence": "medium",
-          "rationale": "The New Jersey Devils enter this matchup playing formidable structural hockey with a blistering 27-9-0 record, heavily relying on structured defense and strong goaltending discipline. Nashville brings a solid 18-10-7 mark into the contest and tends to play tightly contested, low-margin games when matching up against elite Eastern Conference opponents. The under is juiced at -125, reflecting sharp action expecting a lower-scoring tactical battle rather than a loose offensive showcase. Both teams will likely prioritize defensive zone exits and neutral zone clogging to neutralize opposing transition threats.",
-          "awayRecord": "18-10-7",
-          "homeRecord": "27-9-0",
-          "startTime": "2026-12-21T00:00Z",
+          "odds": "-122",
+          "confidence": "high",
+          "rationale": "The Carolina Hurricanes visit the Vegas Golden Knights in a high-profile rematch of the 2026 Stanley Cup Final where defensive discipline and elite goaltending will take center stage. Vegas has seen tight, low-scoring games recently, including a 3-2 overtime loss to the Islanders, while piling up a league-high number of overtime/shootout decisions that reflect cautious hockey. Carolina paces the NHL with elite structure, and Pyotr Kochetkov enters in stellar form after stopping 32 shots in a 4-3 overtime win against Colorado. With both clubs playing their final game before the holiday break, expect a tactical, checking-heavy contest that stays under the 6.5 total.",
+          "awayRecord": "27-5-3",
+          "homeRecord": "19-8-9",
+          "startTime": "2026-12-22T03:00Z",
           "awayLast5": [
-            "L",
+            "W",
             "W",
             "W",
             "L",
@@ -229,22 +154,97 @@
           ],
           "homeLast5": [
             "W",
-            "W",
             "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Columbus Blue Jackets vs Philadelphia Flyers",
+          "betType": "total",
+          "pick": "Under 5.5",
+          "odds": "+110",
+          "confidence": "medium",
+          "rationale": "The Philadelphia Flyers host the Columbus Blue Jackets at Xfinity Mobile Arena with both teams caught in grueling 3-in-4 game scheduling stretches. Philadelphia is riding a five-game winning streak built on stellar defensive structure and strong goaltending from Aleksei Kolosov and Joseph Woll, but fatigue from a dense holiday slate typically stifles 5-on-5 offensive generation. Columbus enters under assistant coach Don Granato while Rick Bowness is sidelined by illness, and the Blue Jackets have historically struggled to generate high-scoring outputs in the third game of 3-in-4 sets. Expect a cautious, low-event matchup where scoring chances are at a premium, making the plus-money under an appealing look.",
+          "awayRecord": "16-17-1",
+          "homeRecord": "15-17-6",
+          "startTime": "2026-12-22T00:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
             "W",
             "W"
           ]
         },
         {
-          "game": "New York Rangers vs New York Islanders",
-          "betType": "moneyline",
-          "pick": "New York Islanders",
-          "odds": "-125",
+          "game": "Utah Mammoth vs Vancouver Canucks",
+          "betType": "total",
+          "pick": "Under 6.5",
+          "odds": "-115",
           "confidence": "medium",
-          "rationale": "The New York Islanders host their crosstown rivals at UBS Arena holding a slight edge in recent stability and home-ice situational comfort. Ilya Sorokin provides reliable goaltending stability for the Islanders, boasting a strong .917 save percentage that anchors their defensive approach. The Rangers have experienced turbulent form on the road recently, making them vulnerable in high-intensity rivalry environments. Backing the Islanders on the moneyline at -125 captures value on the home side in a tightly contested local derby where special teams and goaltending execution will likely decide the outcome.",
-          "awayRecord": "18-16-2",
-          "homeRecord": "16-12-7",
-          "startTime": "2026-12-21T00:00Z",
+          "rationale": "The Utah Mammoth travel to Rogers Arena to face a struggling Vancouver Canucks squad that is heavily outmatched and trying to stabilize its defensive zone coverage. Utah welcomes back forward Logan Cooley from injury to bolster their lineup, but their recent games have trended tightly, underscored by a 1-0 win over Carolina and a 3-2 overtime battle against Edmonton. Karel Vejmelka has stabilized significantly in net for Utah, posting strong December numbers and a .913 clip over his previous nine starts. Vancouver's offense remains near the bottom of the league, and their inability to sustain prolonged zone pressure against structured opponents points toward a low-scoring affair.",
+          "awayRecord": "20-13-5",
+          "homeRecord": "7-29-2",
+          "startTime": "2026-12-22T02:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "St. Louis Blues vs Florida Panthers",
+          "betType": "total",
+          "pick": "Over 6.5",
+          "odds": "-118",
+          "confidence": "medium",
+          "rationale": "The St. Louis Blues kick off a back-to-back set on the road against the Florida Panthers at Amerant Bank Arena following a 5-2 win over Washington. Florida's high-powered attack features Matthew Tkachuk, Sam Reinhart, and Aleksander Barkov clicking smoothly during a strong home point streak. St. Louis welcomes back Pavel Buchnevich to bolster an offense that has seen Robert Thomas and Jordan Kyrou orchestrate productive power plays. With both teams playing aggressive offensive styles and St. Louis turning to Jordan Binnington on the front end of a back-to-back, defensive lapses should open up plenty of high-danger scoring chances.",
+          "awayRecord": "19-14-4",
+          "homeRecord": "21-10-5",
+          "startTime": "2026-12-22T00:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Washington Capitals vs Toronto Maple Leafs",
+          "betType": "moneyline",
+          "pick": "Washington Capitals (-148)",
+          "odds": "-148",
+          "confidence": "medium",
+          "rationale": "The Washington Capitals travel to Scotiabank Arena to face a reeling Toronto Maple Leafs team mired in a four-game losing streak and dealing with significant defensive absences like Chris Tanev. Washington sits comfortably higher in the standings at 18-15-0 and features balanced forward depth with Alex Ovechkin, Dylan Strome, and Pierre-Luc Dubois. Toronto is struggling deeply across all phases, recently dropping a 5-1 decision to Tampa Bay and missing key pieces like Max Domi. The Capitals hold a clear structural and motivational advantage against a vulnerable Leafs side looking ahead to the holiday break.",
+          "awayRecord": "18-15-0",
+          "homeRecord": "12-19-6",
+          "startTime": "2026-12-21T19:00Z",
           "awayLast5": [
             "W",
             "W",
@@ -253,11 +253,11 @@
             "L"
           ],
           "homeLast5": [
-            "L",
-            "L",
             "W",
             "L",
-            "W"
+            "L",
+            "L",
+            "L"
           ]
         }
       ]
@@ -266,129 +266,81 @@
       "sport": "NFL",
       "picks": [
         {
-          "game": "Cincinnati Bengals vs Carolina Panthers",
+          "game": "New England Patriots vs Kansas City Chiefs",
           "betType": "total",
-          "pick": "Over 55.5",
-          "odds": "-119",
+          "pick": "Under 36.5",
+          "odds": "Under (-106)",
           "confidence": "high",
-          "rationale": "The Cincinnati Bengals and Carolina Panthers square off in what shapes up as a high-scoring shootout given their respective offensive forms and defensive vulnerabilities. Cincinnati boasts one of the league's top passing attacks led by Joe Burrow, while Carolina enters with a 7-6 record playing in several high-total affairs this season. The total of 55.5 is high, but sharp action respects both offenses' ability to exploit depleted secondary units. With multiple key defenders on the Panthers' injury report ruled out, including Jaycee Horn and Devin Lloyd, Burrow and the Bengals should easily move the ball. To cash this over, both teams need to maintain their offensive efficiency and capitalize on red-zone opportunities without stalling out.",
-          "awayRecord": "9-4",
-          "homeRecord": "7-6",
-          "startTime": "2026-12-20T18:00Z",
+          "rationale": "The New England Patriots are severely shorthanded on offense, playing without starting quarterback Drake Maye due to a fibula injury while backup Tommy DeVito enters questionable with a chest issue. Kansas City boasts one of the league's stingiest defenses, allowing just 16.6 points per game and ranking near the top in pressure rate with edge-rusher George Karlaftis leading the NFL. With New England's anemic offense averaging only 22.4 points and facing a hostile Arrowhead Stadium crowd on Monday night, scoring opportunities will be hard to come by. Expect a low-scoring, defensive-minded game that comfortably stays under the low total of 36.5 points.",
+          "awayRecord": "7-6",
+          "homeRecord": "9-4",
+          "startTime": "2026-12-22T01:15Z",
           "awayLast5": [
-            "W",
+            "L",
             "L",
             "W",
-            "L",
-            "W"
+            "W",
+            "L"
           ],
           "homeLast5": [
             "W",
             "W",
-            "W",
             "L",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
-          "game": "Miami Dolphins vs Green Bay Packers",
+          "game": "New England Patriots vs Kansas City Chiefs",
           "betType": "spread",
-          "pick": "Green Bay Packers -13.5",
-          "odds": "-112",
-          "confidence": "high",
-          "rationale": "The 1-12 Miami Dolphins visit Lambeau Field to face a desperate 7-6 Green Bay Packers team fully entrenched in the NFC playoff hunt. Miami will be heavily shorthanded offensively, with running back Ollie Gordon II expected to miss the contest due to an ankle injury. The Packers hold massive advantages across both lines of scrimmage and motivation levels as they push down the stretch of the regular season. Line movement has steadily favored Green Bay as sharp money fades the spiraling Dolphins roster. Green Bay needs to control the clock and lean on their defensive front to secure a comfortable multi-score victory.",
-          "awayRecord": "1-12",
-          "homeRecord": "7-6",
-          "startTime": "2026-12-20T18:00Z",
+          "pick": "Kansas City Chiefs -10.5",
+          "odds": "Kansas City Chiefs -110",
+          "confidence": "medium",
+          "rationale": "The Kansas City Chiefs return home to Arrowhead Stadium looking to bounce back under Patrick Mahomes, who is fully active despite a recent knee/hamstring scare. Meanwhile, the Patriots are trotting out a heavily compromised attack with multiple offensive linemen and skill players banged up or questionable alongside their backup quarterback situation. Kansas City's elite defense matches up perfectly against New England's limited offensive personnel, creating an environment ripe for a blowout. Laying the 10.5 points is steep, but the massive talent and situational disparity heavily favor a dominant Chiefs victory.",
+          "awayRecord": "7-6",
+          "homeRecord": "9-4",
+          "startTime": "2026-12-22T01:15Z",
           "awayLast5": [
             "L",
             "L",
-            "L",
-            "L",
+            "W",
+            "W",
             "L"
           ],
           "homeLast5": [
             "W",
-            "L",
+            "W",
             "L",
             "W",
             "L"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "sport": "NCAAF",
+      "picks": [
         {
-          "game": "Jacksonville Jaguars vs Houston Texans",
+          "game": "Western Michigan Broncos vs Texas State Bobcats",
           "betType": "total",
-          "pick": "Under 40.5",
+          "pick": "Over 58.5",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "The 9-4 Jacksonville Jaguars travel to take on the 5-8 Houston Texans in a divisional matchup where recent history and personnel point toward a lower-scoring defensive battle. Houston recently claimed defensive lineman Christian Barmore off waivers, bolstering a front seven that aims to stifle Jacksonville's attack. The earlier meeting this season saw a high-scoring affair won by Houston 34-31, but market correction and injuries have shifted expectations toward a tighter game. The total sits at 40.5, and both defenses are heavily motivated to clamp down after recent struggles. For the under to hit, both offenses must limit explosive plays and trade long, methodical drives that stall out inside the red zone.",
-          "awayRecord": "9-4",
-          "homeRecord": "5-8",
-          "startTime": "2026-12-20T18:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
+          "rationale": "Both Western Michigan and Texas State enter the Famous Idaho Potato Bowl with explosive offensive capabilities and shaky recent defensive form, as seen in Texas State's regular-season finale yielding 68 total points against Utah State and Western Michigan posting 411 yards against Miami (OH). Texas State quarterback Brad Jackson comes in hot after throwing for 394 yards and three touchdowns, while Western Michigan relies on a dynamic run-pass threat from Broc Lowry and star running back Jalen Buckley. The total has seen sharp upward pressure moving from an opener of 55.5 up to 58.5 as bettors lean into the fast track at Albertsons Stadium. To cash the over, both offenses need to maintain their high-octane regular-season pacing and exploit vulnerable secondaries early to push past this high total.",
+          "awayRecord": "8-4",
+          "homeRecord": "7-5",
+          "startTime": "2026-12-21T19:30Z"
         },
         {
-          "game": "Cleveland Browns vs New York Giants",
-          "betType": "total",
-          "pick": "Under 41.5",
-          "odds": "-113",
+          "game": "Western Michigan Broncos vs Texas State Bobcats",
+          "betType": "spread",
+          "pick": "Western Michigan Broncos +14.5",
+          "odds": "-105",
           "confidence": "medium",
-          "rationale": "The 8-5 Cleveland Browns take on the 7-5-1 New York Giants in a game carrying crucial inter-conference playoff implications. Cleveland's offense gets a boost with wide receiver Denzel Boston expected to play through his quad designation, but the overall identity of both squads relies on physical defense and ball control. Weather and situational factors in late December games at MetLife Stadium typically promote conservative playcalling and field-position battles. The low total of 41.5 reflects expectations of a gritty, low-scoring affair where possessions are at a premium. To secure the under, both defensive units must execute well on third downs and force field goals instead of allowing touchdowns in the red zone.",
-          "awayRecord": "8-5",
-          "homeRecord": "7-5-1",
-          "startTime": "2026-12-20T18:00Z",
-          "awayLast5": [
-            "L",
-            "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Detroit Lions vs Minnesota Vikings",
-          "betType": "total",
-          "pick": "Over 45.5",
-          "odds": "-117",
-          "confidence": "medium",
-          "rationale": "A marquee NFC North battle features the 10-3 Detroit Lions visiting the 10-3 Minnesota Vikings with division supremacy hanging in the balance. Minnesota tight end T.J. Hockenson is expected to play through his chest/illness tag, keeping the Vikings' high-powered passing game fully operational. Both teams possess explosive offensive weapons capable of exploiting any defensive lapse, leading sharp bettors to eye the over at 45.5. Recent head-to-head meetings in this fierce divisional rivalry regularly feature high offensive execution and lead changes. For the over to cash, both quarterbacks need to convert third-down opportunities and push the pace throughout all four quarters.",
-          "awayRecord": "10-3",
-          "homeRecord": "10-3",
-          "startTime": "2026-12-21T01:20Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "W"
-          ]
+          "rationale": "Western Michigan brings an 8-4 record into this matchup and has shown resilience all season, nearly pulling off a comeback win against Miami (OH) before dropping a narrow 28-24 decision. Texas State closed out their campaign at 7-5, and while their offense can rack up yardage, laying more than two touchdowns in a bowl game against a disciplined Group of Five opponent presents a inflated number. Sharp money has shown slight resistance to the opening lines that sat lower, driving the spread out to +14.5 in favor of the Broncos. For this pick to win, Western Michigan's strong ground game featuring Jalen Buckley and Broc Lowry must control the clock, keep the game within reach, and avoid letting Texas State pull away.",
+          "awayRecord": "8-4",
+          "homeRecord": "7-5",
+          "startTime": "2026-12-21T19:30Z"
         }
       ]
     },
@@ -396,51 +348,63 @@
       "sport": "NCAAB",
       "picks": [
         {
-          "game": "Houston Cougars vs Florida State Seminoles",
+          "game": "Milwaukee Panthers vs Vanderbilt Commodores",
+          "betType": "total",
+          "pick": "Over 152.5",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "Vanderbilt boasts a pristine 12-0 record and an elite offensive rhythm at Memorial Gymnasium, averaging close to 95 points against out-of-conference competition. Milwaukee enters with a dismal 2-11 record and significant defensive leakage on the road, where they surrender large margins regularly. Although Vanderbilt could do the heavy lifting here, the pace should remain elevated against a porous Panthers defense that struggles to secure defensive boards. To hit the over, Vanderbilt needs to maintain their standard shooting clips while Milwaukee hits a few late uncontested shots against deep bench units.",
+          "awayRecord": "2-11",
+          "homeRecord": "12-0",
+          "startTime": "2026-12-21T22:00Z"
+        },
+        {
+          "game": "Florida A&M Rattlers vs Florida Gators",
+          "betType": "spread",
+          "pick": "Florida Gators -46.5",
+          "odds": "-112",
+          "confidence": "high",
+          "rationale": "The 10-2 Florida Gators host an overwhelmed winless Florida A&M squad in what metrics project as the widest talent gap of the college basketball slate. Florida's frontcourt featuring Alex Condon and Rueben Chinyelu will dominate the glass completely against a Rattlers team yielding massive efficiency numbers. Florida A&M sits at 0-12 and has consistently struggled against high-major competition, showing very little resistance on either end of the floor. For this massive spread to cover, the Gators must sustain defensive intensity for forty minutes and avoid letting up large runs to second-half substitutes.",
+          "awayRecord": "0-12",
+          "homeRecord": "10-2",
+          "startTime": "2026-12-22T00:00Z"
+        },
+        {
+          "game": "Prairie View A&M Panthers vs Texas Longhorns",
           "betType": "total",
           "pick": "Under 149.5",
-          "odds": "-110",
+          "odds": "-115",
           "confidence": "medium",
-          "rationale": "Houston enters this neutral-site showdown boasting one of KenPom's elite defensive efficiencies, routinely shutting down opposing offenses. Florida State will be missing key backcourt presence Anthony Robinson II due to a dislocated shoulder, severely capping their playmaking depth and scoring output. Kelvin Sampson's squad plays at a measured, suffocating pace that suppresses high-scoring shootout dynamics. For this under to cash, Houston's lockdown perimeter defense must continue to restrict Florida State's transition looks and keep the total well beneath the 149.5 threshold.",
-          "awayRecord": "11-1",
-          "homeRecord": "9-3",
-          "startTime": "2026-12-20T18:00Z"
+          "rationale": "Texas features a suffocating defense at the Moody Center, holding opponents to just 38.9 percent shooting from the field overall while dictating a methodical half-court tempo. Prairie View A&M struggles immensely on the road with an 0-8 away record and historically low scoring outputs against elite defensive units. While Texas can score in bunches, the Panthers' inability to generate consistent offense outside of Michael Eley should keep the overall game flow somewhat controlled. For the under to hit, Texas needs to lock down the perimeter and limit Prairie View's second-chance opportunities.",
+          "awayRecord": "4-8",
+          "homeRecord": "12-0",
+          "startTime": "2026-12-22T01:00Z"
         },
         {
-          "game": "UConn Huskies vs Virginia Cavaliers",
-          "betType": "total",
-          "pick": "Under 143",
-          "odds": "-110",
+          "game": "Northern Illinois Huskies vs Arizona Wildcats",
+          "betType": "spread",
+          "pick": "Arizona Wildcats -25.5",
+          "odds": "-105",
           "confidence": "medium",
-          "rationale": "This high-profile matchup at Madison Square Garden features two historically disciplined programs that prioritize half-court execution and defensive grit. Virginia's trademark Pack Line defense forces extended possessions and limits clean perimeter looks, grinding the tempo down significantly. UConn brings a rugged defensive mindset of their own, making scoring runs hard to sustain on a neutral floor. To secure the under, both teams must maintain defensive intensity and prevent late-game fouling from inflating the final score.",
-          "awayRecord": "8-3",
-          "homeRecord": "11-1",
-          "startTime": "2026-12-20T20:00Z"
-        },
-        {
-          "game": "Marist Red Foxes vs Tennessee Volunteers",
-          "betType": "total",
-          "pick": "Under 131.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Tennessee returns home to Food City Center after a grueling stretch, facing a severely overmatched Marist squad ranked outside KenPom's top 300. The Volunteers feature an aggressive, suffocating defensive unit that recently held Morehead State to just 41 points. Marist's offense struggles significantly against major conference length and athleticism, pointing toward a low efficiency outing for the Red Foxes. Expect Tennessee to control the tempo thoroughly on defense and run clock late, keeping the combined score safely under 131.5 points.",
-          "awayRecord": "4-6",
-          "homeRecord": "9-3",
-          "startTime": "2026-12-20T21:00Z"
-        },
-        {
-          "game": "Illinois Fighting Illini vs Missouri Tigers",
-          "betType": "total",
-          "pick": "Over 170.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "The annual Braggin' Rights clash in St. Louis features an explosive Illinois offense averaging over 105 points per game under Brad Underwood. Missouri is dealing with the notable absence of star forward Mark Mitchell, which hurts their interior defense and forces them into a faster, more perimeter-oriented style. Illinois plays at a blistering pace and yields high-scoring environments, evidenced by their recent offensive outputs. For the over to hit, the top-ranked Illini must continue their hyper-efficient shooting while Missouri pushes the pace to keep up.",
-          "awayRecord": "10-1",
-          "homeRecord": "7-5",
-          "startTime": "2026-12-21T00:30Z"
+          "rationale": "Arizona returns home with a dominant 10-2 resume, showcasing superior athletes and elite ball movement that overwhelms mid-major visitors in McKale Center. Northern Illinois arrives at 9-4 but has not faced a defensive and offensive juggernaut of Arizona's caliber away from home. The Wildcats possess the depth and transition prowess to pull away methodically over the course of both halves. To cover the 25.5 points, Arizona must capitalize on Northern Illinois' turnover proneness and convert fast-break opportunities consistently.",
+          "awayRecord": "9-4",
+          "homeRecord": "10-2",
+          "startTime": "2026-12-22T02:00Z"
         }
       ]
     }
   ],
-  "playerProps": []
+  "playerProps": [
+    {
+      "player": "Dominick Barlow",
+      "team": "Philadelphia 76ers",
+      "game": "Philadelphia 76ers vs Charlotte Hornets",
+      "propType": "rebounds",
+      "pick": "Dominick Barlow Over 5.5 Rebounds",
+      "odds": "-110",
+      "confidence": "medium",
+      "rationale": "With Joel Embiid sidelined due to a left ankle sprain and bone bruise, Dominick Barlow steps into a major frontcourt usage and minute spike. Barlow is listed as probable and will see extended floor time against a Charlotte team lacking size. His rebounding prop has not fully accounted for the minutes vacuum left by Embiid, making the over a sharp target.",
+      "caution": null
+    }
+  ]
 }
