@@ -1,5 +1,212 @@
 [
   {
+    "date": "2026-12-21",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Philadelphia 76ers vs Charlotte Hornets",
+            "betType": "total",
+            "pick": "Under 214.5",
+            "odds": "-104",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Philadelphia 76ers 96, Charlotte Hornets 107"
+          },
+          {
+            "game": "Chicago Bulls vs Miami Heat",
+            "betType": "total",
+            "pick": "Over 235.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Chicago Bulls 122, Miami Heat 128"
+          },
+          {
+            "game": "New York Knicks vs Cleveland Cavaliers",
+            "betType": "spread",
+            "pick": "New York Knicks +1.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New York Knicks 100, Cleveland Cavaliers 107"
+          },
+          {
+            "game": "Portland Trail Blazers vs Brooklyn Nets",
+            "betType": "total",
+            "pick": "Under 218.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Portland Trail Blazers 95, Brooklyn Nets 112"
+          },
+          {
+            "game": "Phoenix Suns vs Minnesota Timberwolves",
+            "betType": "spread",
+            "pick": "Minnesota Timberwolves -8.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Phoenix Suns 119, Minnesota Timberwolves 113"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Carolina Hurricanes vs Vegas Golden Knights",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-122",
+            "confidence": "high",
+            "result": "W",
+            "score": "Carolina Hurricanes 1, Vegas Golden Knights 4"
+          },
+          {
+            "game": "Columbus Blue Jackets vs Philadelphia Flyers",
+            "betType": "total",
+            "pick": "Under 5.5",
+            "odds": "+110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Columbus Blue Jackets 4, Philadelphia Flyers 3"
+          },
+          {
+            "game": "Utah Mammoth vs Vancouver Canucks",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Utah Mammoth 1, Vancouver Canucks 5"
+          },
+          {
+            "game": "St. Louis Blues vs Florida Panthers",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-118",
+            "confidence": "medium",
+            "result": "W",
+            "score": "St. Louis Blues 7, Florida Panthers 5"
+          },
+          {
+            "game": "Washington Capitals vs Toronto Maple Leafs",
+            "betType": "moneyline",
+            "pick": "Washington Capitals (-148)",
+            "odds": "-148",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Washington Capitals 3, Toronto Maple Leafs 0"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "New England Patriots vs Kansas City Chiefs",
+            "betType": "total",
+            "pick": "Under 36.5",
+            "odds": "Under (-106)",
+            "confidence": "high",
+            "result": "L",
+            "score": "New England Patriots 23, Kansas City Chiefs 20"
+          },
+          {
+            "game": "New England Patriots vs Kansas City Chiefs",
+            "betType": "spread",
+            "pick": "Kansas City Chiefs -10.5",
+            "odds": "Kansas City Chiefs -110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New England Patriots 23, Kansas City Chiefs 20"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Western Michigan Broncos vs Texas State Bobcats",
+            "betType": "total",
+            "pick": "Over 58.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Western Michigan Broncos 17, Texas State Bobcats 65"
+          },
+          {
+            "game": "Western Michigan Broncos vs Texas State Bobcats",
+            "betType": "spread",
+            "pick": "Western Michigan Broncos +14.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Western Michigan Broncos 17, Texas State Bobcats 65"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Milwaukee Panthers vs Vanderbilt Commodores",
+            "betType": "total",
+            "pick": "Over 152.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Milwaukee Panthers 62, Vanderbilt Commodores 93"
+          },
+          {
+            "game": "Florida A&M Rattlers vs Florida Gators",
+            "betType": "spread",
+            "pick": "Florida Gators -46.5",
+            "odds": "-112",
+            "confidence": "high",
+            "result": "W",
+            "score": "Florida A&M Rattlers 48, Florida Gators 109"
+          },
+          {
+            "game": "Prairie View A&M Panthers vs Texas Longhorns",
+            "betType": "total",
+            "pick": "Under 149.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Prairie View A&M Panthers 55, Texas Longhorns 117"
+          },
+          {
+            "game": "Northern Illinois Huskies vs Arizona Wildcats",
+            "betType": "spread",
+            "pick": "Arizona Wildcats -25.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Northern Illinois Huskies 60, Arizona Wildcats 91"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Dominick Barlow",
+        "team": "Philadelphia 76ers",
+        "game": "Philadelphia 76ers vs Charlotte Hornets",
+        "propType": "rebounds",
+        "pick": "Dominick Barlow Over 5.5 Rebounds",
+        "odds": "-110",
+        "confidence": "medium",
+        "rationale": "With Joel Embiid sidelined due to a left ankle sprain and bone bruise, Dominick Barlow steps into a major frontcourt usage and minute spike. Barlow is listed as probable and will see extended floor time against a Charlotte team lacking size. His rebounding prop has not fully accounted for the minutes vacuum left by Embiid, making the over a sharp target.",
+        "caution": null,
+        "result": "L",
+        "score": "Dominick Barlow: 2 Rebounds (line 5.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "sports": [
       {
@@ -5068,285 +5275,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Eastern Illinois Panthers 52, Illinois Fighting Illini 114"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-19",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "New York Knicks vs Minnesota Timberwolves",
-            "betType": "total",
-            "pick": "Under 215.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "New York Knicks 102, Minnesota Timberwolves 99"
-          },
-          {
-            "game": "LA Clippers vs San Antonio Spurs",
-            "betType": "total",
-            "pick": "Over 225.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "LA Clippers 112, San Antonio Spurs 124"
-          },
-          {
-            "game": "Portland Trail Blazers vs Milwaukee Bucks",
-            "betType": "spread",
-            "pick": "Portland Trail Blazers -10.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Portland Trail Blazers 124, Milwaukee Bucks 114"
-          },
-          {
-            "game": "Golden State Warriors vs Memphis Grizzlies",
-            "betType": "spread",
-            "pick": "Memphis Grizzlies -6.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Golden State Warriors 98, Memphis Grizzlies 126"
-          },
-          {
-            "game": "Golden State Warriors vs Memphis Grizzlies",
-            "betType": "total",
-            "pick": "Over 225.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Golden State Warriors 98, Memphis Grizzlies 126"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Buffalo Sabres @ Washington Capitals",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-125",
-            "confidence": "high",
-            "result": "W",
-            "score": "Buffalo Sabres 6, Washington Capitals 3"
-          },
-          {
-            "game": "Dallas Stars @ Vegas Golden Knights",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Dallas Stars 4, Vegas Golden Knights 3"
-          },
-          {
-            "game": "Anaheim Ducks @ Colorado Avalanche",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-125",
-            "confidence": "high",
-            "result": "L",
-            "score": "Anaheim Ducks 0, Colorado Avalanche 4"
-          },
-          {
-            "game": "Philadelphia Flyers @ Ottawa Senators",
-            "betType": "spread",
-            "pick": "Ottawa Senators -1.5",
-            "odds": "+154",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Philadelphia Flyers 6, Ottawa Senators 5"
-          },
-          {
-            "game": "New York Islanders @ Winnipeg Jets",
-            "betType": "moneyline",
-            "pick": "New York Islanders",
-            "odds": "-102",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New York Islanders 3, Winnipeg Jets 4"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Indianapolis Colts vs Houston Texans",
-            "betType": "total",
-            "pick": "Under 44.5",
-            "odds": "-116",
-            "confidence": "high",
-            "result": "W",
-            "score": "Indianapolis Colts 3, Houston Texans 26"
-          },
-          {
-            "game": "Indianapolis Colts vs Houston Texans",
-            "betType": "spread",
-            "pick": "Indianapolis Colts +12.5",
-            "odds": "-111",
-            "confidence": "high",
-            "result": "L",
-            "score": "Indianapolis Colts 3, Houston Texans 26"
-          },
-          {
-            "game": "Indianapolis Colts vs Houston Texans",
-            "betType": "prop",
-            "pick": "Nico Collins Over 69.5 Receiving Yards",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "L",
-            "score": "Nico Collins: 58 Receiving Yards (line 69.5)"
-          },
-          {
-            "game": "Indianapolis Colts vs Houston Texans",
-            "betType": "prop",
-            "pick": "C.J. Stroud Over 261.5 Passing Yards",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "C.J. Stroud: 194 Passing Yards (line 261.5)"
-          },
-          {
-            "game": "Indianapolis Colts vs Houston Texans",
-            "betType": "prop",
-            "pick": "Jonathan Taylor Under 49.5 Rushing Yards",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Jonathan Taylor: 21 Rushing Yards (line 49.5)"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Rice Owls @ Temple Owls",
-            "betType": "total",
-            "pick": "Over 51.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Rice Owls 31, Temple Owls 27"
-          },
-          {
-            "game": "Rice Owls @ Temple Owls",
-            "betType": "spread",
-            "pick": "Rice Owls +2.5",
-            "odds": "-105",
-            "confidence": "high",
-            "result": "L",
-            "score": "Rice Owls 31, Temple Owls 27"
-          },
-          {
-            "game": "Rice Owls @ Temple Owls",
-            "betType": "spread",
-            "pick": "Temple Owls -2.5",
-            "odds": "-115",
-            "confidence": "high",
-            "result": "L",
-            "score": "Rice Owls 31, Temple Owls 27"
-          },
-          {
-            "game": "Rice Owls @ Temple Owls",
-            "betType": "moneyline",
-            "pick": "Temple Owls (-142)",
-            "odds": "-142",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Rice Owls 31, Temple Owls 27"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Florida Gators vs West Virginia Mountaineers",
-            "betType": "total",
-            "pick": "Under 147.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Florida Gators 85, West Virginia Mountaineers 72"
-          },
-          {
-            "game": "Southern Utah Thunderbirds vs Texas Longhorns",
-            "betType": "spread",
-            "pick": "Southern Utah Thunderbirds +36.5",
-            "odds": "-104",
-            "confidence": "high",
-            "result": "W",
-            "score": "Southern Utah Thunderbirds 68, Texas Longhorns 92"
-          },
-          {
-            "game": "Stetson Hatters vs Louisville Cardinals",
-            "betType": "total",
-            "pick": "Under 154.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Stetson Hatters 69, Louisville Cardinals 83"
-          },
-          {
-            "game": "Houston Cougars vs Kansas Jayhawks",
-            "betType": "total",
-            "pick": "Under 150.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Houston Cougars 92, Kansas Jayhawks 83"
-          },
-          {
-            "game": "Tarleton State Texans vs USC Trojans",
-            "betType": "spread",
-            "pick": "Tarleton State Texans +27.5",
-            "odds": "-102",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Tarleton State Texans 51, USC Trojans 96"
-          }
-        ]
-      },
-      {
-        "sport": "MLS",
-        "picks": [
-          {
-            "game": "FC Cincinnati @ Orlando City SC",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "-145",
-            "confidence": "high",
-            "result": "W",
-            "score": "FC Cincinnati 3, Orlando City SC 1"
-          },
-          {
-            "game": "Real Salt Lake @ Seattle Sounders FC",
-            "betType": "total",
-            "pick": "Under 2.5",
-            "odds": "+125",
-            "confidence": "high",
-            "result": "W",
-            "score": "Real Salt Lake 1, Seattle Sounders FC 1"
-          },
-          {
-            "game": "Real Salt Lake @ Seattle Sounders FC",
-            "betType": "moneyline",
-            "pick": "Real Salt Lake (+270)",
-            "odds": "+270",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Real Salt Lake 1, Seattle Sounders FC 1"
           }
         ]
       }
