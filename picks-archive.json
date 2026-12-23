@@ -1,5 +1,184 @@
 [
   {
+    "date": "2026-12-22",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Toronto Raptors vs Washington Wizards",
+            "betType": "total",
+            "pick": "Under 222.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Toronto Raptors 102, Washington Wizards 109"
+          },
+          {
+            "game": "Detroit Pistons vs Oklahoma City Thunder",
+            "betType": "spread",
+            "pick": "Detroit Pistons +1.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Detroit Pistons 127, Oklahoma City Thunder 117"
+          },
+          {
+            "game": "Dallas Mavericks vs Golden State Warriors",
+            "betType": "total",
+            "pick": "Over 227.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Dallas Mavericks 128, Golden State Warriors 118"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "St. Louis Blues vs Tampa Bay Lightning",
+            "betType": "total",
+            "pick": "Over 5.5",
+            "odds": "-120",
+            "confidence": "high",
+            "result": "L",
+            "score": "St. Louis Blues 2, Tampa Bay Lightning 1"
+          },
+          {
+            "game": "Boston Bruins vs New York Islanders",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-122",
+            "confidence": "high",
+            "result": "L",
+            "score": "Boston Bruins 2, New York Islanders 5"
+          },
+          {
+            "game": "Buffalo Sabres vs Pittsburgh Penguins",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-122",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Buffalo Sabres 4, Pittsburgh Penguins 3"
+          },
+          {
+            "game": "Montreal Canadiens vs Columbus Blue Jackets",
+            "betType": "total",
+            "pick": "Under 5.5",
+            "odds": "+114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Montreal Canadiens 3, Columbus Blue Jackets 4"
+          },
+          {
+            "game": "Calgary Flames vs Dallas Stars",
+            "betType": "moneyline",
+            "pick": "Dallas Stars (-230)",
+            "odds": "-230",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Calgary Flames 2, Dallas Stars 5"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Toledo Rockets vs Georgia Southern Eagles",
+            "betType": "total",
+            "pick": "Under 51.5",
+            "odds": "-120",
+            "confidence": "high",
+            "result": "W",
+            "score": "Toledo Rockets 13, Georgia Southern Eagles 21"
+          },
+          {
+            "game": "Arizona State Sun Devils vs Washington Huskies",
+            "betType": "total",
+            "pick": "Under 48.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Arizona State Sun Devils 23, Washington Huskies 41"
+          },
+          {
+            "game": "Delaware Blue Hens vs Miami (OH) RedHawks",
+            "betType": "spread",
+            "pick": "Miami (OH) RedHawks +3.5",
+            "odds": "-120",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Delaware Blue Hens 9, Miami (OH) RedHawks 28"
+          },
+          {
+            "game": "Arizona State Sun Devils vs Washington Huskies",
+            "betType": "spread",
+            "pick": "Arizona State Sun Devils +9.5",
+            "odds": "+100",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Arizona State Sun Devils 23, Washington Huskies 41"
+          },
+          {
+            "game": "Toledo Rockets vs Georgia Southern Eagles",
+            "betType": "spread",
+            "pick": "Toledo Rockets +10.5",
+            "odds": "-104",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Toledo Rockets 13, Georgia Southern Eagles 21"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Louisiana Ragin' Cajuns vs LSU Tigers",
+            "betType": "spread",
+            "pick": "Louisiana Ragin' Cajuns +27.5 (-115)",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Louisiana Ragin' Cajuns 66, LSU Tigers 83"
+          },
+          {
+            "game": "Southern Miss Golden Eagles vs Ole Miss Rebels",
+            "betType": "total",
+            "pick": "Under 148.5 (-115)",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Southern Miss Golden Eagles 56, Ole Miss Rebels 85"
+          },
+          {
+            "game": "Sacred Heart Pioneers vs Kentucky Wildcats",
+            "betType": "total",
+            "pick": "Over 162.5 (-110)",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Sacred Heart Pioneers 66, Kentucky Wildcats 91"
+          },
+          {
+            "game": "Oakland Golden Grizzlies vs Michigan State Spartans",
+            "betType": "spread",
+            "pick": "Oakland Golden Grizzlies +25.5 (-104)",
+            "odds": "-104",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Oakland Golden Grizzlies 57, Michigan State Spartans 100"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-12-21",
     "sports": [
       {
@@ -5119,162 +5298,6 @@
             "confidence": "medium",
             "result": "W",
             "score": "Philadelphia Union 0, New England Revolution 2"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-20",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Charlotte Hornets vs Atlanta Hawks",
-            "betType": "spread",
-            "pick": "Atlanta Hawks -6.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Charlotte Hornets 97, Atlanta Hawks 111"
-          },
-          {
-            "game": "Orlando Magic vs Brooklyn Nets",
-            "betType": "spread",
-            "pick": "Orlando Magic -6.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Orlando Magic 113, Brooklyn Nets 111"
-          },
-          {
-            "game": "Indiana Pacers vs Cleveland Cavaliers",
-            "betType": "total",
-            "pick": "Under 233.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Indiana Pacers 119, Cleveland Cavaliers 128"
-          },
-          {
-            "game": "Washington Wizards vs Chicago Bulls",
-            "betType": "total",
-            "pick": "Over 238.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Washington Wizards 98, Chicago Bulls 94"
-          },
-          {
-            "game": "Phoenix Suns vs Utah Jazz",
-            "betType": "total",
-            "pick": "Under 225.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Phoenix Suns 111, Utah Jazz 101"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Clemson Tigers @ Duke Blue Devils",
-            "betType": "total",
-            "pick": "Under 41.5",
-            "odds": "-116",
-            "confidence": "high",
-            "result": "W",
-            "score": "Clemson Tigers 20, Duke Blue Devils 10"
-          },
-          {
-            "game": "Oregon Ducks @ Michigan State Spartans",
-            "betType": "spread",
-            "pick": "Oregon Ducks -17.5",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "W",
-            "score": "Oregon Ducks 45, Michigan State Spartans 7"
-          },
-          {
-            "game": "UTEP Miners @ Air Force Falcons",
-            "betType": "total",
-            "pick": "Over 47.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "UTEP Miners 3, Air Force Falcons 52"
-          },
-          {
-            "game": "New Mexico Lobos @ Wyoming Cowboys",
-            "betType": "total",
-            "pick": "Over 37.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "New Mexico Lobos 24, Wyoming Cowboys 17"
-          },
-          {
-            "game": "Bowling Green Falcons @ Toledo Rockets",
-            "betType": "total",
-            "pick": "Over 46.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Bowling Green Falcons 0, Toledo Rockets 19"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Manhattan Jaspers vs Miami Hurricanes",
-            "betType": "total",
-            "pick": "Under 150.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Manhattan Jaspers 54, Miami Hurricanes 106"
-          },
-          {
-            "game": "Loyola Maryland Greyhounds vs Virginia Cavaliers",
-            "betType": "spread",
-            "pick": "Loyola Maryland Greyhounds +41.5",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "L",
-            "score": "Loyola Maryland Greyhounds 61, Virginia Cavaliers 103"
-          },
-          {
-            "game": "Coastal Carolina Chanticleers vs Tennessee Volunteers",
-            "betType": "total",
-            "pick": "Under 146.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Coastal Carolina Chanticleers 51, Tennessee Volunteers 78"
-          },
-          {
-            "game": "UCF Knights vs Vanderbilt Commodores",
-            "betType": "total",
-            "pick": "Over 156.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "UCF Knights 74, Vanderbilt Commodores 82"
-          },
-          {
-            "game": "Eastern Illinois Panthers vs Illinois Fighting Illini",
-            "betType": "spread",
-            "pick": "Eastern Illinois Panthers +48.5",
-            "odds": "-104",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Eastern Illinois Panthers 52, Illinois Fighting Illini 114"
           }
         ]
       }
