@@ -6,16 +6,20 @@ const ODDS_API_KEY   = process.env.ODDS_API_KEY;
 // Name a current model explicitly, and check the reply came from it.
 //
 // Google retires models by silently re-routing them rather than failing. On
-// 2026-12-01 `gemini-2.5-flash` began resolving to `gemini-3.5-flash-lite`,
-// which answers this prompt WITHOUT running a search: every board from Dec 2 to
-// Dec 23 cited injuries and form it had never looked up, and the Action stayed
-// green throughout. Check https://ai.google.dev/gemini-api/docs/deprecations
-// when the "[model]" warning below appears.
+// 2026-12-01 `gemini-2.5-flash` began resolving to `gemini-3.5-flash-lite`, a
+// smaller and faster model, and nothing here noticed for three weeks. Check
+// https://ai.google.dev/gemini-api/docs/deprecations when the "[model]" warning
+// below appears.
+//
+// Do NOT treat missing groundingMetadata as "it didn't search". Gemini 3 often
+// omits it on JSON answers even when it searched: tested 2026-12-23, answers
+// reporting 0 sources still named that day's injuries correctly, and the same
+// prompt with the search tool removed named none.
 const GEMINI_MODEL = 'gemini-3.8-flash';
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
 const GEMINI_TIMEOUT_MS = 180_000;
 
-/** Pull the answer text and evidence of searching out of a Gemini response. */
+/** Pull the answer text and usage out of a Gemini response. */
 function readGemini(json) {
   const cand = json.candidates?.[0];
   // Gemini 3 can split an answer over several parts and mark thinking ones.
@@ -541,15 +545,7 @@ If ${sport} has no games today, return {"picks": []}.`;
 
     // Strip markdown code fences if Gemini wraps the JSON anyway
     const raw = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/i, '').trim();
-    console.log(`  Attempt ${attempt}/${MAX_ATTEMPTS} — Search sources: ${sources}, queries: ${queries}, tokens: ${usage.promptTokenCount}+${(usage.candidatesTokenCount ?? 0) + (usage.thoughtsTokenCount ?? 0)} | Raw (first 300): ${raw.slice(0, 300)}`);
-
-    // The rationales claim to cite searched injuries, form and line movement. If
-    // nothing was searched they are invented, so an unsearched answer is a failed
-    // attempt — and if no attempt searches, the sport is left off the board.
-    if (sources === 0 && queries === 0) {
-      console.error(`  ${sport} answer was not searched (attempt ${attempt}/${MAX_ATTEMPTS}) — rejecting`);
-      continue;
-    }
+    console.log(`  Attempt ${attempt}/${MAX_ATTEMPTS} — Reported sources: ${sources}, queries: ${queries}, tokens: ${usage.promptTokenCount}+${(usage.candidatesTokenCount ?? 0) + (usage.thoughtsTokenCount ?? 0)} | Raw (first 300): ${raw.slice(0, 300)}`);
 
     const candidate = tryParsePicks(raw);
 
@@ -575,7 +571,7 @@ If ${sport} has no games today, return {"picks": []}.`;
   }
 
   if (!parsed) {
-    console.error(`No usable, searched picks for ${sport} after ${MAX_ATTEMPTS} attempts — skipping`);
+    console.error(`No usable picks for ${sport} after ${MAX_ATTEMPTS} attempts — skipping`);
     return { picks: [], games };
   }
 
@@ -1273,11 +1269,7 @@ If fewer than 2 clear edges exist today, return {"playerProps":[]}.`;
   }
 
   const { text, sources, queries } = readGemini(await res.json());
-  console.log(`  Player props — Search sources: ${sources}, queries: ${queries}`);
-  if (sources === 0 && queries === 0) {
-    console.error('  Player props answer was not searched — rejecting');
-    return [];
-  }
+  console.log(`  Player props — Reported sources: ${sources}, queries: ${queries}`);
 
   let parsed;
   try {
