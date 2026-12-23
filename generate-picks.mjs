@@ -3,6 +3,55 @@ import { writeFileSync, readFileSync } from 'fs';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const ODDS_API_KEY   = process.env.ODDS_API_KEY;
 
+// Name a current model explicitly, and check the reply came from it.
+//
+// Google retires models by silently re-routing them rather than failing. On
+// 2026-12-01 `gemini-2.5-flash` began resolving to `gemini-3.5-flash-lite`,
+// which answers this prompt WITHOUT running a search: every board from Dec 2 to
+// Dec 23 cited injuries and form it had never looked up, and the Action stayed
+// green throughout. Check https://ai.google.dev/gemini-api/docs/deprecations
+// when the "[model]" warning below appears.
+const GEMINI_MODEL = 'gemini-3.8-flash';
+const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
+const GEMINI_TIMEOUT_MS = 180_000;
+
+/** Pull the answer text and evidence of searching out of a Gemini response. */
+function readGemini(json) {
+  const cand = json.candidates?.[0];
+  // Gemini 3 can split an answer over several parts and mark thinking ones.
+  const parts = (cand?.content?.parts ?? []).filter((p) => !p.thought && p.text);
+  if (json.modelVersion && !json.modelVersion.startsWith(GEMINI_MODEL)) {
+    console.error(`  [model] asked for ${GEMINI_MODEL} but ${json.modelVersion} answered  <-- RE-ROUTED`);
+  }
+  return {
+    text: parts.map((p) => p.text).join(''),
+    sources: cand?.groundingMetadata?.groundingChunks?.length ?? 0,
+    queries: cand?.groundingMetadata?.webSearchQueries?.length ?? 0,
+    finishReason: cand?.finishReason,
+    usage: json.usageMetadata ?? {},
+  };
+}
+
+// Earliest ET hour a board may be built. Before this, injury reports and lines
+// for the day are too thin to be worth publishing.
+const EARLIEST_ET_HOUR = 6;
+
+/**
+ * Why this run should do nothing, or null if it should generate.
+ *
+ * The workflow fires hourly because GitHub starts scheduled jobs hours late
+ * (6-15h in December 2026), so most runs find the work already done. Decided
+ * before any API is called, so a skipped run costs nothing.
+ */
+function skipReason(now, dateStr, current) {
+  if (process.env.PICKS_FORCE === 'true' || process.env.PICKS_DRY_RUN) return null;
+  const hour = Number(now.toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }));
+  if (hour < EARLIEST_ET_HOUR) return `it is before ${EARLIEST_ET_HOUR} AM ET`;
+  const published = current?.date === dateStr
+    && (current.sports ?? []).some((s) => (s.picks?.length ?? 0) > 0);
+  return published ? `picks for ${dateStr} are already published` : null;
+}
+
 // ─── Season calendar ───────────────────────────────────────────────────────
 const SEASON_MONTHS = {
   NBA:      [10, 11, 12, 1, 2, 3, 4, 5, 6],
@@ -437,14 +486,9 @@ If ${sport} has no games today, return {"picks": []}.`;
     },
     contents: [{ role: 'user', parts: [{ text: prompt }] }],
     tools: [{ googleSearch: {} }],
-    generationConfig: {
-      temperature: 0.4,
-    },
   };
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
-
-  // Gemini 2.5-flash is a thinking model and occasionally emits a reasoning
+  // Gemini Flash is a thinking model and occasionally emits a reasoning
   // narrative instead of (or wrapped around) the JSON. Retry a few times —
   // this only re-calls Gemini, so it costs no extra Odds API quota.
   //
@@ -453,15 +497,30 @@ If ${sport} has no games today, return {"picks": []}.`;
   const MAX_ATTEMPTS = 4;
   let parsed = null;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-    const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    let res;
+    try {
+      res = await fetch(GEMINI_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS),
+      });
+    } catch (e) {
+      console.error(`  Gemini request failed for ${sport} (attempt ${attempt}/${MAX_ATTEMPTS}): ${e.message}`);
+      continue;
+    }
     if (!res.ok) {
       const text = await res.text();
+      // Overload and rate limits pass; anything else (bad key, no credit) won't.
+      if (res.status === 429 || res.status >= 500) {
+        console.error(`  Gemini ${res.status} for ${sport} (attempt ${attempt}/${MAX_ATTEMPTS}) — retrying`);
+        await new Promise((r) => setTimeout(r, 5000 * attempt));
+        continue;
+      }
       throw new Error(`Gemini error for ${sport}: ${res.status} ${text}`);
     }
 
-    const json = await res.json();
-    const cand = json.candidates?.[0];
-    const parts = cand?.content?.parts?.length ?? 0;
+    const { text: rawText, sources, queries, finishReason, usage } = readGemini(await res.json());
 
     // A candidate with NO content parts means the model produced nothing at all
     // — not that it considered the slate and found no bets.
@@ -475,16 +534,22 @@ If ${sport} has no games today, return {"picks": []}.`;
     // published zero picks two days running.
     //
     // Never substitute a default for a missing response. Retry instead.
-    if (parts === 0) {
-      console.error(`  Empty Gemini response for ${sport} (attempt ${attempt}/${MAX_ATTEMPTS}, finishReason=${cand?.finishReason}) — retrying`);
+    if (!rawText.trim()) {
+      console.error(`  Empty Gemini response for ${sport} (attempt ${attempt}/${MAX_ATTEMPTS}, finishReason=${finishReason}) — retrying`);
       continue;
     }
 
-    const rawText = cand?.content?.parts?.[0]?.text ?? '';
-    const sources = cand?.groundingMetadata?.groundingChunks?.length ?? 0;
     // Strip markdown code fences if Gemini wraps the JSON anyway
     const raw = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/i, '').trim();
-    console.log(`  Attempt ${attempt}/${MAX_ATTEMPTS} — Search sources: ${sources} | Raw (first 300): ${raw.slice(0, 300)}`);
+    console.log(`  Attempt ${attempt}/${MAX_ATTEMPTS} — Search sources: ${sources}, queries: ${queries}, tokens: ${usage.promptTokenCount}+${(usage.candidatesTokenCount ?? 0) + (usage.thoughtsTokenCount ?? 0)} | Raw (first 300): ${raw.slice(0, 300)}`);
+
+    // The rationales claim to cite searched injuries, form and line movement. If
+    // nothing was searched they are invented, so an unsearched answer is a failed
+    // attempt — and if no attempt searches, the sport is left off the board.
+    if (sources === 0 && queries === 0) {
+      console.error(`  ${sport} answer was not searched (attempt ${attempt}/${MAX_ATTEMPTS}) — rejecting`);
+      continue;
+    }
 
     const candidate = tryParsePicks(raw);
 
@@ -510,7 +575,7 @@ If ${sport} has no games today, return {"picks": []}.`;
   }
 
   if (!parsed) {
-    console.error(`Failed to parse picks JSON for ${sport} after ${MAX_ATTEMPTS} attempts — skipping`);
+    console.error(`No usable, searched picks for ${sport} after ${MAX_ATTEMPTS} attempts — skipping`);
     return { picks: [], games };
   }
 
@@ -1188,15 +1253,17 @@ Respond with raw JSON only — no markdown, no code fences:
 If fewer than 2 clear edges exist today, return {"playerProps":[]}.`;
 
   const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`,
+    GEMINI_URL,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         tools: [{ googleSearch: {} }],
-        generationConfig: { maxOutputTokens: 2048, temperature: 0.3 },
+        // No maxOutputTokens: thinking counts against it, and the old 2048 cap
+        // could cut the JSON off mid-answer, which read as "no props today".
       }),
+      signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS),
     }
   );
 
@@ -1205,12 +1272,20 @@ If fewer than 2 clear edges exist today, return {"playerProps":[]}.`;
     return [];
   }
 
-  const data = await res.json();
-  const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
-  const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/, '').trim();
+  const { text, sources, queries } = readGemini(await res.json());
+  console.log(`  Player props — Search sources: ${sources}, queries: ${queries}`);
+  if (sources === 0 && queries === 0) {
+    console.error('  Player props answer was not searched — rejecting');
+    return [];
+  }
 
   let parsed;
-  try { parsed = JSON.parse(cleaned); } catch { return []; }
+  try {
+    parsed = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
+  } catch {
+    console.error('  Player props JSON could not be parsed');
+    return [];
+  }
 
   const props = parsed?.playerProps ?? [];
 
@@ -1236,6 +1311,14 @@ async function main() {
   // picks-archive.json. Used to smoke-test a sport without polluting the archive.
   const DRY_RUN = !!process.env.PICKS_DRY_RUN;
   if (DRY_RUN) console.log('DRY RUN — no files will be written, grading skipped\n');
+
+  let current = null;
+  try { current = JSON.parse(readFileSync('daily-picks.json', 'utf8')); } catch { }
+  const skip = skipReason(now, dateStr, current);
+  if (skip) {
+    console.log(`Nothing to do: ${skip}.`);
+    return;
+  }
 
   // ─── Grade yesterday's picks ────────────────────────────────────────────
   let archive = [];
@@ -1319,10 +1402,12 @@ async function main() {
   console.log(`Date: ${dateStr}, In-season sports:`, inSeasonSports);
 
   const sports = [];
+  let gamesSeen = 0;
   for (const sport of inSeasonSports) {
     console.log(`\nFetching picks for ${sport}…`);
     try {
       const { picks, games } = await getPicksForSport(sport, dateStr);
+      gamesSeen += games.length;
       if (picks.length > 0) {
         // Attach records and last5 from ESPN game data
         for (const pick of picks) {
@@ -1406,6 +1491,12 @@ async function main() {
   // an empty app just looks broken. Exiting non-zero turns the Action red,
   // which is the only part of this that actually tells anyone.
   const totalPicks = sports.reduce((n, s) => n + (s.picks?.length ?? 0), 0) + playerProps.length;
+  if (totalPicks === 0 && gamesSeen === 0 && !oddsUnavailable) {
+    // A real day off (Christmas Eve, the All-Star break). Not a failure, and
+    // with hourly runs, calling it one would send a failure email every hour.
+    console.log('\nNo games in any in-season sport today — nothing to publish.');
+    return;
+  }
   if (totalPicks === 0) {
     console.error(
       '\nFATAL: generated 0 picks across all sports — refusing to publish an empty board.\n' +
@@ -1433,4 +1524,4 @@ if (isEntryPoint) {
   main().catch(err => { console.error(err); process.exit(1); });
 }
 
-export { gradePicksForDate };
+export { gradePicksForDate, skipReason, readGemini };

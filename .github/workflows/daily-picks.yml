@@ -2,33 +2,41 @@ name: Generate Daily Picks
 
 on:
   schedule:
-    # 09:07 UTC every day = 5:07 AM ET (EDT). Deliberately :07 and not :00 —
-    # GitHub deprioritises schedules on the hour when everyone else's crons fire.
+    # Hourly, but it publishes once a day. generate-picks.mjs exits straight away
+    # if it is before 6 AM ET or today's picks are already up, so extra runs cost
+    # no API credit, and a failed run is retried by the next one.
     #
-    # This fires MUCH earlier than the target publish time on purpose. GitHub's
-    # scheduler does not run these when asked: measured delay from the cron time
-    # to the actual commit, Aug 29 - Sep 4 2026, was
-    #     2h24m, 2h38m, 2h40m, 2h48m, 4h18m, 4h47m
-    # so the realistic landing window is 07:30-10:00 ET. That clears college
-    # football's noon ET kickoffs and the NFL's 1 PM ET main slate with hours to
-    # spare, and gets MLB day games too.
+    # A single daily cron is not workable: GitHub starts scheduled jobs late, and
+    # how late drifts. One job at 09:07 UTC landed 2-5h late in September 2026
+    # and 6-15h late in December, often after the day's games had begun. Spreading
+    # starts round the clock means one should land soon after 6 AM ET however late
+    # each of them runs.
     #
-    # NEVER quote the cron time in UI copy — it is not when picks appear.
-    #
-    # Known edge: NFL London games kick at 9:30 AM ET a few Sundays a season and
-    # can still land inside a worst-case delay.
-    - cron: '7 9 * * *'
+    # NEVER quote a cron time in UI copy — it is not when picks appear.
+    - cron: '23 * * * *'
   workflow_dispatch: # Allow manual runs from the Actions tab
+    inputs:
+      force:
+        description: Rebuild even if today's picks are already published
+        type: boolean
+        default: false
+
+# Two late starts can land together; never let them both publish.
+concurrency:
+  group: daily-picks
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     permissions:
       contents: write # Required to commit daily-picks.json back to the repo
 
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          ref: main # the tip, not the commit from when this run was queued
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -39,6 +47,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          PICKS_FORCE: ${{ inputs.force }}
         run: node generate-picks.mjs
 
       - name: Commit and push daily-picks.json
