@@ -1,5 +1,143 @@
 [
   {
+    "date": "2026-12-23",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Charlotte Hornets vs Orlando Magic",
+            "betType": "total",
+            "pick": "Under 206.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Charlotte Hornets 129, Orlando Magic 114"
+          },
+          {
+            "game": "Cleveland Cavaliers vs Washington Wizards",
+            "betType": "total",
+            "pick": "Over 227.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Cleveland Cavaliers 125, Washington Wizards 112"
+          },
+          {
+            "game": "Portland Trail Blazers vs Boston Celtics",
+            "betType": "total",
+            "pick": "Under 216.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Portland Trail Blazers 104, Boston Celtics 107"
+          },
+          {
+            "game": "San Antonio Spurs vs Brooklyn Nets",
+            "betType": "spread",
+            "pick": "San Antonio Spurs -11.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "L",
+            "score": "San Antonio Spurs 94, Brooklyn Nets 90"
+          },
+          {
+            "game": "Indiana Pacers vs Phoenix Suns",
+            "betType": "total",
+            "pick": "Under 225.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Indiana Pacers 111, Phoenix Suns 82"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Louisiana Ragin' Cajuns vs Jacksonville State Gamecocks",
+            "betType": "total",
+            "pick": "Under 48.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Louisiana Ragin' Cajuns 31, Jacksonville State Gamecocks 25"
+          },
+          {
+            "game": "UTSA Roadrunners vs Air Force Falcons",
+            "betType": "spread",
+            "pick": "Air Force Falcons -9.5",
+            "odds": "-124",
+            "confidence": "high",
+            "result": "W",
+            "score": "UTSA Roadrunners 7, Air Force Falcons 31"
+          },
+          {
+            "game": "Stanford Cardinal vs Oregon State Beavers",
+            "betType": "total",
+            "pick": "Over 64.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Stanford Cardinal 50, Oregon State Beavers 35"
+          },
+          {
+            "game": "Liberty Flames vs New Mexico Lobos",
+            "betType": "total",
+            "pick": "Under 45.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Liberty Flames 20, New Mexico Lobos 34"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Georgetown Hoyas vs UConn Huskies",
+            "betType": "total",
+            "pick": "Under 145.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Georgetown Hoyas 63, UConn Huskies 87"
+          },
+          {
+            "game": "Georgetown Hoyas vs UConn Huskies",
+            "betType": "spread",
+            "pick": "Georgetown Hoyas +12.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Georgetown Hoyas 63, UConn Huskies 87"
+          },
+          {
+            "game": "St. John's Red Storm vs Seton Hall Pirates",
+            "betType": "total",
+            "pick": "Under 141.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "St. John's Red Storm 75, Seton Hall Pirates 68"
+          },
+          {
+            "game": "St. John's Red Storm vs Seton Hall Pirates",
+            "betType": "spread",
+            "pick": "Seton Hall Pirates +7.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "St. John's Red Storm 75, Seton Hall Pirates 68"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-12-22",
     "sports": [
       {
@@ -5051,253 +5189,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Real Salt Lake 0, Vancouver Whitecaps 2"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-21",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Memphis Grizzlies vs Minnesota Timberwolves",
-            "betType": "total",
-            "pick": "Over 229.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Memphis Grizzlies 95, Minnesota Timberwolves 104"
-          },
-          {
-            "game": "New Orleans Pelicans vs San Antonio Spurs",
-            "betType": "total",
-            "pick": "Over 228.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New Orleans Pelicans 91, San Antonio Spurs 114"
-          },
-          {
-            "game": "Boston Celtics vs Sacramento Kings",
-            "betType": "total",
-            "pick": "Over 217.5",
-            "odds": "-104",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Boston Celtics 96, Sacramento Kings 97"
-          },
-          {
-            "game": "LA Clippers vs Dallas Mavericks",
-            "betType": "spread",
-            "pick": "Dallas Mavericks -5.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "LA Clippers 100, Dallas Mavericks 110"
-          },
-          {
-            "game": "Portland Trail Blazers vs New York Knicks",
-            "betType": "spread",
-            "pick": "Portland Trail Blazers +3.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Portland Trail Blazers 96, New York Knicks 97"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Los Angeles Kings vs Ottawa Senators",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-120",
-            "confidence": "high",
-            "result": "W",
-            "score": "Los Angeles Kings 2, Ottawa Senators 4"
-          },
-          {
-            "game": "Philadelphia Flyers vs Montreal Canadiens",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-130",
-            "confidence": "high",
-            "result": "W",
-            "score": "Philadelphia Flyers 4, Montreal Canadiens 3"
-          },
-          {
-            "game": "Chicago Blackhawks vs Calgary Flames",
-            "betType": "total",
-            "pick": "Under 5.5",
-            "odds": "+105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Chicago Blackhawks 4, Calgary Flames 3"
-          },
-          {
-            "game": "New York Islanders vs Detroit Red Wings",
-            "betType": "moneyline",
-            "pick": "New York Islanders",
-            "odds": "-125",
-            "confidence": "medium",
-            "result": "W",
-            "score": "New York Islanders 3, Detroit Red Wings 2"
-          },
-          {
-            "game": "Minnesota Wild vs Vancouver Canucks",
-            "betType": "spread",
-            "pick": "Minnesota Wild -1.5",
-            "odds": "-120",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Minnesota Wild 3, Vancouver Canucks 4"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Texas Tech Red Raiders @ Baylor Bears",
-            "betType": "total",
-            "pick": "Over 57.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Texas Tech Red Raiders 20, Baylor Bears 10"
-          },
-          {
-            "game": "Houston Cougars @ West Virginia Mountaineers",
-            "betType": "total",
-            "pick": "Over 72.5",
-            "odds": "-120",
-            "confidence": "high",
-            "result": "L",
-            "score": "Houston Cougars 34, West Virginia Mountaineers 31"
-          },
-          {
-            "game": "Florida International Panthers @ Kennesaw State Owls",
-            "betType": "spread",
-            "pick": "Florida International Panthers +2.5",
-            "odds": "-105",
-            "confidence": "high",
-            "result": "L",
-            "score": "Florida International Panthers 24, Kennesaw State Owls 35"
-          },
-          {
-            "game": "Delaware Blue Hens @ New Mexico State Aggies",
-            "betType": "spread",
-            "pick": "New Mexico State Aggies +3",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Delaware Blue Hens 42, New Mexico State Aggies 30"
-          },
-          {
-            "game": "Oklahoma State Cowboys @ Arizona State Sun Devils",
-            "betType": "total",
-            "pick": "Over 59.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Oklahoma State Cowboys 30, Arizona State Sun Devils 27"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Detroit Mercy Titans vs Michigan State Spartans",
-            "betType": "total",
-            "pick": "Under 150.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Detroit Mercy Titans 70, Michigan State Spartans 91"
-          },
-          {
-            "game": "Queens University Royals vs LSU Tigers",
-            "betType": "total",
-            "pick": "Under 172.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Queens University Royals 75, LSU Tigers 106"
-          },
-          {
-            "game": "Michigan Wolverines vs Villanova Wildcats",
-            "betType": "total",
-            "pick": "Under 160.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Michigan Wolverines 73, Villanova Wildcats 79"
-          },
-          {
-            "game": "Washington State Cougars vs Duke Blue Devils",
-            "betType": "spread",
-            "pick": "Duke Blue Devils -25.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Washington State Cougars 74, Duke Blue Devils 78"
-          },
-          {
-            "game": "Detroit Mercy Titans vs Michigan State Spartans",
-            "betType": "spread",
-            "pick": "Michigan State Spartans -40.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Detroit Mercy Titans 70, Michigan State Spartans 91"
-          }
-        ]
-      },
-      {
-        "sport": "MLS",
-        "picks": [
-          {
-            "game": "Philadelphia Union @ New England Revolution",
-            "betType": "total",
-            "pick": "Over 2.5",
-            "odds": "-160",
-            "confidence": "high",
-            "result": "L",
-            "score": "Philadelphia Union 0, New England Revolution 2"
-          },
-          {
-            "game": "Portland Timbers @ FC Dallas",
-            "betType": "total",
-            "pick": "Under 3.5",
-            "odds": "-160",
-            "confidence": "high",
-            "result": "W",
-            "score": "Portland Timbers 0, FC Dallas 3"
-          },
-          {
-            "game": "Columbus Crew @ Inter Miami CF",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Columbus Crew 3, Inter Miami CF 0"
-          },
-          {
-            "game": "Philadelphia Union @ New England Revolution",
-            "betType": "moneyline",
-            "pick": "New England Revolution",
-            "odds": "+200",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Philadelphia Union 0, New England Revolution 2"
           }
         ]
       }
