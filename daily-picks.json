@@ -1,137 +1,131 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T17:50:42.951Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T17:52:16.948Z",
   "sports": [
     {
-      "sport": "NFL",
+      "sport": "NBA",
       "picks": [
         {
-          "game": "Houston Texans vs Philadelphia Eagles",
-          "betType": "total",
-          "pick": "Under 35.5",
-          "odds": "-109",
-          "confidence": "medium",
-          "rationale": "The betting market total opened at 38.5 and has plunged to 35.5 as sharp money accounts for severe Christmas Eve weather featuring steady rain and 16 mph winds. Philadelphia's offensive lineup is decimated by injuries, with quarterbacks Jalen Hurts and Joe Milton III both sidelined, forcing third-string passer Tanner McKee to start behind a compromised offensive line without star running back Saquon Barkley. Meanwhile, Houston's offense has regressed sharply during its current three-game losing slump, generating a meager 39 combined points across those contests. DeMeco Ryans' defense has remained resilient despite the slide, yielding just 17 points per game over their last three outings. For this pick to hit, both clubs must lean on methodical ground games in adverse conditions and combine for 35 or fewer total points.",
-          "awayRecord": "5-9",
-          "homeRecord": "4-10",
-          "startTime": "2026-12-25T01:15Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Houston Texans vs Philadelphia Eagles",
+          "game": "Philadelphia 76ers vs Los Angeles Lakers",
           "betType": "spread",
-          "pick": "Houston Texans -6.5",
-          "odds": "-108",
+          "pick": "Philadelphia 76ers -1.5",
+          "odds": "+100",
+          "confidence": "medium",
+          "rationale": "The Lakers suffered a massive blow with superstar Luka Doncic officially ruled out due to a right quadriceps contusion sustained in Wednesday's blowout loss to Denver. Doncic accounts for a league-leading 36.0 points and nearly eight assists per game, leaving Los Angeles without its primary creator and half-court engine. Meanwhile, Philadelphia features LeBron James returning to Los Angeles in a marquee Christmas showdown with added personal motivation. Even with Joel Embiid sidelined by an ankle ailment, the Sixers possess superior offensive structure and perimeter playmaking through James and Tyrese Maxey against a Lakers lineup forced to turn to Quentin Grimes. Back Philadelphia to take control of the tempo and cover the short 1.5-point spread at even money.",
+          "awayRecord": "19-11",
+          "homeRecord": "23-7",
+          "startTime": "2026-12-25T22:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+          "betType": "total",
+          "pick": "Under 223.5",
+          "odds": "-118",
           "confidence": "high",
-          "rationale": "Houston enters Lincoln Financial Field laying under a full touchdown at -6.5, creating significant closing line value as consensus market numbers have shifted to -7.0. The Eagles enter Thursday night severely shorthanded with six players ruled out—including Saquon Barkley, Joe Milton III, Will Shipley, and Byron Young—while defensive anchor Jalen Carter remains questionable. Although Houston (5-9) has also dropped three consecutive contests, C.J. Stroud offers a massive talent gap over third-string quarterback Tanner McKee, who has yet to win an NFL start. Houston's fierce defensive front featuring Danielle Hunter and Will Anderson Jr. should dominate Philadelphia's depleted pass protection to generate short fields. To cover this spread, the Texans need to control the line of scrimmage and secure a victory by seven points or more.",
-          "awayRecord": "5-9",
-          "homeRecord": "4-10",
-          "startTime": "2026-12-25T01:15Z",
+          "rationale": "Minnesota enters Christmas Day boasting one of the league's top defenses, ranking third overall in defensive rating at 108.7 behind Rudy Gobert's interior rim protection. The Thunder arrive severely depleted without Chet Holmgren, Jalen Williams, and Cason Wallace, significantly reducing their half-court creation and offensive versatility. In their previous meeting on November 25, these Northwest division rivals combined for just 219 total points in a 113-106 Minnesota victory, staying well beneath this line. Four of the last five head-to-head meetings between Oklahoma City and Minnesota have gone under the total, reflecting their physical, half-court stylistic clashes. With bookmakers juicing the Under to -118, sharp money is heavily aligned with another low-scoring grind.",
+          "awayRecord": "16-14",
+          "homeRecord": "21-10",
+          "startTime": "2026-12-26T01:00Z",
           "awayLast5": [
             "W",
+            "L",
             "W",
             "L",
-            "L",
-            "L"
+            "W"
           ],
           "homeLast5": [
             "W",
+            "L",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "game": "Denver Nuggets vs Golden State Warriors",
+          "betType": "spread",
+          "pick": "Denver Nuggets -4.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Denver enters Chase Center riding peak form, having dismantled the Clippers and Lakers by a combined 60 points across back-to-back road victories. The Nuggets' offense erupted for 132 points and 22 three-pointers on Wednesday behind Jamal Murray's 39 points and Nikola Jokic's orchestration. In contrast, Golden State has dropped five of its last six contests, struggling for rhythm while ranking a mediocre 19th in defensive efficiency. The Warriors' depth is heavily compromised with Jimmy Butler, Kristaps Porzingis, Moses Moody, and De'Anthony Melton ruled out, while Stephen Curry remains questionable with an elbow injury. Denver's frontcourt size and superior recent cohesion position them perfectly to cover the 4.5 points on the road.",
+          "awayRecord": "16-12",
+          "homeRecord": "15-15",
+          "startTime": "2026-12-26T03:30Z",
+          "awayLast5": [
             "W",
             "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "L",
+            "L",
+            "W",
             "L",
             "L"
           ]
         },
         {
-          "game": "Houston Texans vs Philadelphia Eagles",
-          "betType": "prop",
-          "pick": "C.J. Stroud Under 216.5 Passing Yards",
+          "game": "Miami Heat vs Boston Celtics",
+          "betType": "total",
+          "pick": "Under 227.5",
           "odds": "-115",
           "confidence": "medium",
-          "rationale": "Inclement weather on Christmas Eve in Philadelphia with heavy precipitation and sustained winds will severely inhibit downfield passing efficiency. C.J. Stroud's production has cooled noticeably during Houston's three-game losing skid, dropping down to just 5.4 yards per attempt while facing pressure on roughly 40% of dropbacks. With starting guard Ed Ingram ruled out and wide receiver Tank Dell nursing an abdominal issue, Houston's passing rhythm faces significant structural headwinds. Furthermore, as 6.5-point favorites against a third-string quarterback, the Texans' game script strongly favors milking the clock on the ground once they build a lead. For this wager to cash, Stroud must be held to 216 or fewer passing yards.",
-          "propPlayer": "C.J. Stroud",
-          "propTeam": "Houston Texans",
-          "awayRecord": "5-9",
-          "homeRecord": "4-10",
-          "startTime": "2026-12-25T01:15Z",
+          "rationale": "This holiday clash features one of the Eastern Conference's fiercest rivalries, where playoff-level defensive intensity typically suppresses transition chances. Boston's offense ranks near the bottom of the NBA at 29th in paint scoring, playing directly into Miami's primary defensive strength anchored by Bam Adebayo and Giannis Antetokounmpo. Miami's games have been split evenly on the total at 15-15 this season, largely because Erik Spoelstra's switch-heavy scheme successfully forces opponents into methodical, late-clock possessions. The betting market indicates clear sharp respect for defense, shading the Under down to -115 juice. Expect half-court execution and heightened defensive focus on the national stage to keep scoring below 227.5.",
+          "awayRecord": "20-10",
+          "homeRecord": "22-8",
+          "startTime": "2026-12-25T19:30Z",
           "awayLast5": [
+            "L",
             "W",
             "W",
-            "L",
-            "L",
+            "W",
             "L"
           ],
           "homeLast5": [
             "W",
             "W",
-            "L",
-            "L",
-            "L"
+            "W",
+            "W",
+            "W"
           ]
         },
         {
-          "game": "Houston Texans vs Philadelphia Eagles",
-          "betType": "prop",
-          "pick": "Tank Bigsby Over 55.5 Rushing Yards",
+          "game": "Denver Nuggets vs Golden State Warriors",
+          "betType": "total",
+          "pick": "Over 235.5",
           "odds": "-115",
           "confidence": "medium",
-          "rationale": "Tank Bigsby is positioned for an uncontested bellcow workload with the Eagles ruling out both starting running back Saquon Barkley and change-of-pace back Will Shipley. Philadelphia will start third-stringer Tanner McKee under center in wet, slick conditions, almost certainly forcing Nick Sirianni to establish the run early and often. Houston's defensive interior will be significantly shorthanded without starting defensive tackle Tommy Togiai and middle linebacker Henry To'oTo'o. Projection models anticipate 15 to 18 carries for Bigsby against a thinned-out second-level defense. Bigsby needs to record at least 56 rushing yards to clear this total.",
-          "propPlayer": "Tank Bigsby",
-          "propTeam": "Philadelphia Eagles",
-          "awayRecord": "5-9",
-          "homeRecord": "4-10",
-          "startTime": "2026-12-25T01:15Z",
+          "rationale": "Head-to-head meetings between Denver and Golden State have consistently developed into high-octane offensive showcases, with their previous two games this season totaling 259 and 248 points. Across their last five encounters, these squads have repeatedly cleared 235 points due to Golden State's rapid tempo and Denver's clinical shotmaking. Denver is fresh off hungering for 132 points against the Lakers, while Golden State's defense sits 19th in efficiency and concedes abundant open looks from the perimeter. Even with Stephen Curry managing an elbow issue, both squads maintain deep transition threats capable of driving efficient pace. The total being juiced to -115 on the Over indicates respected market support for another explosive, fast-paced shootout.",
+          "awayRecord": "16-12",
+          "homeRecord": "15-15",
+          "startTime": "2026-12-26T03:30Z",
           "awayLast5": [
             "W",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "L"
+            "W"
           ],
           "homeLast5": [
-            "W",
-            "W",
             "L",
             "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Houston Texans vs Philadelphia Eagles",
-          "betType": "prop",
-          "pick": "Woody Marks Over 37.5 Rushing Yards",
-          "odds": "-120",
-          "confidence": "medium",
-          "rationale": "Houston's primary running back Woody Marks draws a favorable matchup against an Eagles interior that has conceded an average of 109.2 rushing yards per game to opposing backs. Philadelphia will be without defensive tackle Byron Young and may be further compromised if fellow defensive tackle Jalen Carter is limited or held out. Unfavorable passing weather will encourage Texans offensive coordinator Bobby Slowik to prioritize the ground attack over aerial risk. Operating as 6.5-point favorites, Houston should find plenty of second-half rushing opportunities to grind down the clock. Marks needs to achieve 38 or more rushing yards on Thursday night for this prop to hit.",
-          "propPlayer": "Woody Marks",
-          "propTeam": "Houston Texans",
-          "awayRecord": "5-9",
-          "homeRecord": "4-10",
-          "startTime": "2026-12-25T01:15Z",
-          "awayLast5": [
             "W",
-            "W",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
             "L",
             "L"
           ]
@@ -139,65 +133,191 @@
       ]
     },
     {
-      "sport": "NCAAF",
+      "sport": "NFL",
       "picks": [
         {
-          "game": "San Diego State Aztecs vs UNLV Rebels",
+          "game": "Green Bay Packers vs Chicago Bears",
+          "betType": "total",
+          "pick": "Under 47.5",
+          "odds": "-105",
+          "confidence": "medium",
+          "rationale": "Soldier Field features harsh winter playing conditions with kickoff temperatures near 29 degrees and sustained winds of 20 mph with gusts reaching 30 mph, severely dampening downfield passing and kicking accuracy. Chicago's defense allows just 21.3 points per game and recently reinforced its front by acquiring Jeffery Simmons, while Green Bay's unit surrenders only 22.4 points and features Micah Parsons with three sacks in his four games back from an ACL injury. Market data shows consistent sharp money pressing this total down from an opening line of 48 toward 47.5 as weather reports solidified. With Green Bay missing guard Aaron Banks and Chicago leaning heavily on D'Andre Swift to manage the blustery elements, extended rushing possessions will burn considerable game clock. For this under to cash, both coaching staffs must stick to conservative run-first plans and limit sudden-change scoring from special teams wind miscues.",
+          "awayRecord": "8-6",
+          "homeRecord": "11-3",
+          "startTime": "2026-12-25T18:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Buffalo Bills vs Denver Broncos",
+          "betType": "total",
+          "pick": "Under 53.5",
+          "odds": "-114",
+          "confidence": "medium",
+          "rationale": "At 53.5 points, this total sits as the highest number on the Christmas slate and presents substantial line value against two disciplined defenses competing for the AFC's No. 1 overall seed. Denver has been dominant at Empower Field at Mile High, entering Week 16 with a 6-0 straight-up and 6-0 against-the-spread home record while suffocating opposing rhythm in the thin mountain air. Buffalo enters with attrition along its interior defensive line as Zane Durant, Landon Jackson, and Greg Gaines are all sidelined, which will incentivize Sean Payton and the Broncos to execute a clock-draining ground game. Concurrently, Bills play-caller Joe Brady has leaned on James Cook III (102.9 rushing yards per game) to dictate tempo and prevent Josh Allen from entering volatile shootouts in hostile road environments. This under hits if both offenses sustain methodical, multi-play drives that minimize total possessions and prevent explosive quick-strike scores.",
+          "awayRecord": "12-2",
+          "homeRecord": "11-3",
+          "startTime": "2026-12-25T21:30Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Buffalo Bills vs Denver Broncos",
           "betType": "spread",
-          "pick": "UNLV Rebels -5.5",
-          "odds": "-110",
+          "pick": "Denver Broncos +3",
+          "odds": "-107",
           "confidence": "high",
-          "rationale": "UNLV arrives at the Hawaii Bowl in peak form on a three-game winning streak and retains full offensive firepower with dual-threat quarterback Jackson Arnold (29 total touchdowns) and running back Jai'Den Thomas confirmed to play. In contrast, San Diego State enters at 6-7 after dropping consecutive contests, including a grueling 28-17 Pac-12 championship loss to Boise State where their defense logged its 970th snap of the season (most in FBS). The Aztecs are missing key starters across multiple units due to portal entries and injuries, including All-American return man Jaylon Hawkins, slot receiver Jordan Napier, and secondary regulars. Sharp money has driven UNLV upward from an opening spread of -1.5 all the way to -5.5, demonstrating significant market confidence in Dan Mullen's squad. UNLV covers the number if Arnold establishes early balance with his legs and capitalizes on SDSU's depleted coverage unit.",
-          "awayRecord": "6-7",
-          "homeRecord": "8-4",
-          "startTime": "2026-12-25T00:00Z"
+          "rationale": "The Broncos enter this premier matchup boasting a flawless 6-0 straight-up and 6-0 against-the-spread home mark at Empower Field at Mile High, making them exceptionally live home underdogs receiving a full field goal. Buffalo faces a demanding short-week travel turnaround to altitude and will be missing key rotational depth, with tight end Keleki Latu and defensive linemen Landon Jackson, Zane Durant, and Greg Gaines ruled out, plus pass rusher Greg Rousseau hobbled. Denver rides a three-game winning streak and head coach Sean Payton has tailored quick-distribution schemes for Bo Nix that neutralize pass rush pressure. Sharp market action has respected Denver's home splits, holding this line firmly on the key number of +3 despite public betting volume naturally leaning toward Buffalo's 12-2 record. For Denver to cover, their offensive line must exploit Buffalo's thinned defensive tackle rotation to keep the game within a single possession throughout.",
+          "awayRecord": "12-2",
+          "homeRecord": "11-3",
+          "startTime": "2026-12-25T21:30Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
         },
         {
-          "game": "San Diego State Aztecs vs UNLV Rebels",
-          "betType": "total",
-          "pick": "Under 51.5",
-          "odds": "-114",
-          "confidence": "medium",
-          "rationale": "San Diego State's passing attack is severely depleted heading into Honolulu after wideout Jaylon Hawkins, slot receiver Jordan Napier, and tight end Jackson Ford all entered the transfer portal, removing over 110 targets of production. Aztecs freshman quarterback Stone Saunders has thrown seven interceptions against just four touchdowns in six starts and now lacks his top perimeter playmakers. San Diego State will consequently be forced to lean almost exclusively on running back Javion Kinnard between the tackles, chewing up game clock on extended possessions. Weather conditions at the outdoor Clarence T.C. Ching Athletics Complex often introduce trademark island crosswinds that hinder deep passing efficiency. This under hits if UNLV limits explosive plays and SDSU keeps the ball moving slowly on the ground to shorten the game.",
-          "awayRecord": "6-7",
-          "homeRecord": "8-4",
-          "startTime": "2026-12-25T00:00Z"
-        },
-        {
-          "game": "Wyoming Cowboys vs Tulane Green Wave",
-          "betType": "total",
-          "pick": "Under 46.5",
-          "odds": "-114",
-          "confidence": "medium",
-          "rationale": "Both offenses have struggled to produce high-scoring outputs this season, with Wyoming averaging 20.9 points per game and Tulane generating 21.8 points per contest. The Cowboys enter Albuquerque severely shorthanded in the backfield with second-leading rusher Samuel Harris in the transfer portal and Markell Holman away dealing with a personal loss, leaving them without proven tailbacks. Furthermore, Wyoming quarterback Tyler Hughes is returning from a fractured forearm behind an offensive line missing starting tackle Braylon Jenkins and guard Kalvin Janssen. Market action has consistently favored the under, driven by both coaching staffs relying heavily on conservative, clock-draining ground schemes. For this under to cash, both teams must sustain long drives between the 20-yard lines and settle for field goals rather than trading quick scores.",
-          "awayRecord": "7-5",
-          "homeRecord": "6-6",
-          "startTime": "2026-12-24T19:30Z"
-        },
-        {
-          "game": "Wyoming Cowboys vs Tulane Green Wave",
+          "game": "Los Angeles Rams vs Seattle Seahawks",
           "betType": "spread",
-          "pick": "Tulane Green Wave -1.5",
-          "odds": "-104",
+          "pick": "Seattle Seahawks -3.5",
+          "odds": "-110",
           "confidence": "medium",
-          "rationale": "Tulane enters the New Mexico Bowl with an enormous roster stability advantage after losing only wide receiver Anthony Brown-Stephens to the transfer portal among key starters. Conversely, Wyoming head coach Jay Sawvel is holding out 15 portal-bound players, stripping the defense of top pass rusher Esaia Bogar (5.5 sacks) and leading tackler Gary Rutherford. While Cowboys quarterback Tyler Hughes is cleared to play, he has not taken a live snap since early November and must navigate a depleted offensive front. The betting market has swung significantly toward Tulane from early pick'em numbers to a 1.5-point favorite as sharp action reacted to Wyoming's personnel exodus. Tulane covers this short spread by having quarterback Trace Johnson and running back Johnnie Daniels control time of possession against a depleted Cowboys front seven.",
-          "awayRecord": "7-5",
-          "homeRecord": "6-6",
-          "startTime": "2026-12-24T19:30Z"
+          "rationale": "Seattle enters this primetime divisional battle in top form, having won three straight games while surrendering an elite 16.6 points per game this season. The Rams suffered a critical lineup blow with superstar wide receiver Davante Adams officially ruled out due to a hamstring injury, stripping Matthew Stafford of his top perimeter target against Mike Macdonald's stingy secondary. Seattle's defense also receives a substantial personnel boost with pass rusher DeMarcus Lawrence, safety Ty Okada, and cornerback Nehemiah Pritchett all returning from injury. Analytical tracking indicates that 37 of 47 verified matchup advantages favor the Seahawks, reflecting a pronounced edge at the line of scrimmage. Seattle covers this spread by using its hostile Lumen Field home crowd to pressure Stafford into third-and-long errors and creating multiple-score separation in the second half.",
+          "awayRecord": "8-6",
+          "homeRecord": "9-5",
+          "startTime": "2026-12-26T01:15Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
         },
         {
-          "game": "San Diego State Aztecs vs UNLV Rebels",
-          "betType": "moneyline",
-          "pick": "UNLV Rebels",
-          "odds": "-210",
+          "game": "Los Angeles Rams vs Seattle Seahawks",
+          "betType": "total",
+          "pick": "Under 38.5",
+          "odds": "-109",
           "confidence": "medium",
-          "rationale": "UNLV boasts a distinct talent and continuity edge under Dan Mullen, led by dual-threat quarterback Jackson Arnold who accounted for 3,145 total yards and 29 touchdowns during the regular season. While San Diego State leads the historical series 22-11, UNLV dominated the most recent encounter 41-20 in 2024 and enters with clear momentum after winning three straight games. The Aztecs enter as the only bowl team with a losing record (6-7) and are missing multiple starters, including their primary receivers and secondary contributors. Betting volume heavily favors the Rebels straight up on the neutral field in Honolulu, reflecting the wide gap in offensive execution. UNLV secures the outright victory as long as Arnold protects the football and avoids unforced turnovers against an exhausted Aztecs defense.",
-          "awayRecord": "6-7",
-          "homeRecord": "8-4",
-          "startTime": "2026-12-25T00:00Z"
+          "rationale": "This NFC West clash features two stingy defensive units, with Seattle allowing just 16.6 points per game and the Rams conceding only 19.1 points per contest. Both offenses are compromised by significant absences, as the Rams have ruled out primary receiver Davante Adams (hamstring) and linebacker Omar Speights, while Seattle ruled out productive running back Zach Charbonnet with a concussion. Market sentiment drove this total down from lookahead figures above 45 down to 38.5 as sharp money reacted to the missing offensive firepower and Mike Macdonald's defensive scheme. In high-stakes late-season divisional rematches, both coaching staffs prioritize ball security and defensive field position over aggressive downfield passing. This under lands safely if Seattle's replenished pass rush stifles Stafford's quick passing game while the Rams' top-tier light-box run defense limits Seattle's ground efficiency.",
+          "awayRecord": "8-6",
+          "homeRecord": "9-5",
+          "startTime": "2026-12-26T01:15Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
         }
       ]
     }
   ],
-  "playerProps": []
+  "playerProps": [
+    {
+      "player": "Austin Reaves",
+      "team": "Los Angeles Lakers",
+      "game": "Philadelphia 76ers vs Los Angeles Lakers",
+      "propType": "points",
+      "pick": "Austin Reaves Over 23.5 Points",
+      "odds": "-110",
+      "confidence": "high",
+      "rationale": "Luka Doncic has been officially ruled out due to a right quadriceps contusion, vacating 36.0 points and over 35 minutes per game of primary ball-handling usage. Austin Reaves steps into the clear number one scoring option role for Los Angeles, having already averaged 27.9 points per game in December with multiple 30-plus point outings during Doncic absences. Philadelphia is also without defensive anchor Joel Embiid due to an ankle injury, providing Reaves clear pathways to attack the paint and generate trips to the free-throw line. With expected usage climbing well over 30 percent, Reaves has an immense scoring ceiling today.",
+      "caution": null
+    },
+    {
+      "player": "Jared McCain",
+      "team": "Oklahoma City Thunder",
+      "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+      "propType": "points",
+      "pick": "Jared McCain Over 14.5 Points",
+      "odds": "-115",
+      "confidence": "high",
+      "rationale": "Oklahoma City is severely shorthanded along the perimeter with secondary scorer Jalen Williams (ankle), defensive guard Cason Wallace (shoulder), and Ajay Mitchell (knee) all sidelined. This absence cluster elevates Jared McCain into a locked-in 30-plus minute starting role as the primary complementary creator next to Shai Gilgeous-Alexander. With Minnesota concentrating its best perimeter stoppers on Gilgeous-Alexander, McCain should see elevated double-digit field goal volume and catch-and-shoot opportunities.",
+      "caution": null
+    },
+    {
+      "player": "Ayo Dosunmu",
+      "team": "Minnesota Timberwolves",
+      "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+      "propType": "points",
+      "pick": "Ayo Dosunmu Over 16.5 Points",
+      "odds": "-110",
+      "confidence": "medium",
+      "rationale": "Minnesota continues to play without franchise cornerstone Anthony Edwards due to knee surgery, while key bench sparkplug Bones Hyland is also ruled out with an ankle sprain. Ayo Dosunmu has absorbed a substantial offensive workload as a starting guard, averaging 18.0 points per game during Edwards' prolonged absence. Facing a battered Oklahoma City perimeter missing primary point-of-attack defenders Cason Wallace and Jalen Williams, Dosunmu should easily log 32-plus minutes with high-efficiency scoring looks.",
+      "caution": null
+    },
+    {
+      "player": "Isaiah Hartenstein",
+      "team": "Oklahoma City Thunder",
+      "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+      "propType": "rebounds",
+      "pick": "Isaiah Hartenstein Over 9.5 Rebounds",
+      "odds": "-115",
+      "confidence": "high",
+      "rationale": "The Thunder frontcourt is depleted with Chet Holmgren recovering from a patellar tendon injury and Jaylin Williams sidelined with an illness. Isaiah Hartenstein is Oklahoma City's lone traditional center available to battle Minnesota's interior presence led by Rudy Gobert. Holmgren's absence concentrates nearly all defensive rebounding responsibilities onto Hartenstein, who is projected for 32 to 35 minutes and has consistently cleared double-digit boards when playing full starter workloads.",
+      "caution": null
+    },
+    {
+      "player": "Derrick Jones Jr.",
+      "team": "Denver Nuggets",
+      "game": "Denver Nuggets vs Golden State Warriors",
+      "propType": "points",
+      "pick": "Derrick Jones Jr. Over 8.5 Points",
+      "odds": "-110",
+      "confidence": "medium",
+      "rationale": "Denver travels to Golden State without key bench scorer DeMar DeRozan (personal) and reserve forward Trevon Brazile (thumb). Following his recent arrival in the Aaron Gordon trade, Derrick Jones Jr. immediately capitalized on expanded playing time, posting 12 points in 28 minutes against the Lakers on Wednesday. Golden State's frontcourt is depleted with Kristaps Porzingis and Jimmy Butler III both out, giving Jones Jr. high-efficiency rim-running and cutting opportunities set up by Nikola Jokic.",
+      "caution": null
+    }
+  ]
 }

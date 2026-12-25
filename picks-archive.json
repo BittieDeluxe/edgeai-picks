@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-24",
+    "sports": [
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Houston Texans vs Philadelphia Eagles",
+            "betType": "total",
+            "pick": "Under 35.5",
+            "odds": "-109",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Houston Texans 17, Philadelphia Eagles 13"
+          },
+          {
+            "game": "Houston Texans vs Philadelphia Eagles",
+            "betType": "spread",
+            "pick": "Houston Texans -6.5",
+            "odds": "-108",
+            "confidence": "high",
+            "result": "L",
+            "score": "Houston Texans 17, Philadelphia Eagles 13"
+          },
+          {
+            "game": "Houston Texans vs Philadelphia Eagles",
+            "betType": "prop",
+            "pick": "C.J. Stroud Under 216.5 Passing Yards",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "C.J. Stroud: 114 Passing Yards (line 216.5)"
+          },
+          {
+            "game": "Houston Texans vs Philadelphia Eagles",
+            "betType": "prop",
+            "pick": "Tank Bigsby Over 55.5 Rushing Yards",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Tank Bigsby: 69 Rushing Yards (line 55.5)"
+          },
+          {
+            "game": "Houston Texans vs Philadelphia Eagles",
+            "betType": "prop",
+            "pick": "Woody Marks Over 37.5 Rushing Yards",
+            "odds": "-120",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Woody Marks: 68 Rushing Yards (line 37.5)"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "San Diego State Aztecs vs UNLV Rebels",
+            "betType": "spread",
+            "pick": "UNLV Rebels -5.5",
+            "odds": "-110",
+            "confidence": "high",
+            "result": "W",
+            "score": "San Diego State Aztecs 25, UNLV Rebels 47"
+          },
+          {
+            "game": "San Diego State Aztecs vs UNLV Rebels",
+            "betType": "total",
+            "pick": "Under 51.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "San Diego State Aztecs 25, UNLV Rebels 47"
+          },
+          {
+            "game": "Wyoming Cowboys vs Tulane Green Wave",
+            "betType": "total",
+            "pick": "Under 46.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Wyoming Cowboys 34, Tulane Green Wave 26"
+          },
+          {
+            "game": "Wyoming Cowboys vs Tulane Green Wave",
+            "betType": "spread",
+            "pick": "Tulane Green Wave -1.5",
+            "odds": "-104",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Wyoming Cowboys 34, Tulane Green Wave 26"
+          },
+          {
+            "game": "San Diego State Aztecs vs UNLV Rebels",
+            "betType": "moneyline",
+            "pick": "UNLV Rebels",
+            "odds": "-210",
+            "confidence": "medium",
+            "result": "W",
+            "score": "San Diego State Aztecs 25, UNLV Rebels 47"
+          }
+        ]
+      }
+    ],
+    "playerProps": []
+  },
+  {
     "date": "2026-12-23",
     "sports": [
       {
@@ -4942,253 +5048,6 @@
             "confidence": "high",
             "result": "W",
             "score": "LAFC 2, St. Louis CITY SC 3"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-22",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Denver Nuggets @ Chicago Bulls",
-            "betType": "total",
-            "pick": "Over 236.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Denver Nuggets 151, Chicago Bulls 145"
-          },
-          {
-            "game": "Boston Celtics @ Golden State Warriors",
-            "betType": "spread",
-            "pick": "Boston Celtics -8.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Boston Celtics 87, Golden State Warriors 88"
-          },
-          {
-            "game": "Indiana Pacers @ New York Knicks",
-            "betType": "total",
-            "pick": "Under 214.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Indiana Pacers 106, New York Knicks 113"
-          },
-          {
-            "game": "Orlando Magic @ Washington Wizards",
-            "betType": "total",
-            "pick": "Over 219.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Orlando Magic 96, Washington Wizards 116"
-          },
-          {
-            "game": "Oklahoma City Thunder @ Miami Heat",
-            "betType": "total",
-            "pick": "Under 231.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Oklahoma City Thunder 113, Miami Heat 123"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Carolina Hurricanes @ New York Rangers",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-125",
-            "confidence": "high",
-            "result": "L",
-            "score": "Carolina Hurricanes 5, New York Rangers 2"
-          },
-          {
-            "game": "Buffalo Sabres @ Tampa Bay Lightning",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Buffalo Sabres 6, Tampa Bay Lightning 2"
-          },
-          {
-            "game": "Edmonton Oilers @ St. Louis Blues",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-135",
-            "confidence": "high",
-            "result": "W",
-            "score": "Edmonton Oilers 4, St. Louis Blues 5"
-          },
-          {
-            "game": "Pittsburgh Penguins @ Dallas Stars",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-130",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Pittsburgh Penguins 0, Dallas Stars 1"
-          },
-          {
-            "game": "Carolina Hurricanes @ New York Rangers",
-            "betType": "moneyline",
-            "pick": "Carolina Hurricanes",
-            "odds": "-162",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Carolina Hurricanes 5, New York Rangers 2"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Miami Dolphins vs Buffalo Bills",
-            "betType": "total",
-            "pick": "Under 45.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Miami Dolphins 9, Buffalo Bills 26"
-          },
-          {
-            "game": "Arizona Cardinals vs Kansas City Chiefs",
-            "betType": "total",
-            "pick": "Under 40.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Arizona Cardinals 7, Kansas City Chiefs 34"
-          },
-          {
-            "game": "New Orleans Saints vs Chicago Bears",
-            "betType": "total",
-            "pick": "Under 47.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "W",
-            "score": "New Orleans Saints 13, Chicago Bears 21"
-          },
-          {
-            "game": "Tampa Bay Buccaneers vs Detroit Lions",
-            "betType": "total",
-            "pick": "Over 48.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Tampa Bay Buccaneers 21, Detroit Lions 31"
-          },
-          {
-            "game": "Pittsburgh Steelers vs Philadelphia Eagles",
-            "betType": "total",
-            "pick": "Over 37.5",
-            "odds": "-107",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Pittsburgh Steelers 16, Philadelphia Eagles 19"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Delaware Blue Hens vs UCLA Bruins",
-            "betType": "total",
-            "pick": "Over 145.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Delaware Blue Hens 48, UCLA Bruins 85"
-          },
-          {
-            "game": "Southern Indiana Screaming Eagles vs Texas Longhorns",
-            "betType": "total",
-            "pick": "Over 151.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Southern Indiana Screaming Eagles 61, Texas Longhorns 97"
-          },
-          {
-            "game": "Louisiana Ragin' Cajuns vs USC Trojans",
-            "betType": "total",
-            "pick": "Under 145.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Louisiana Ragin' Cajuns 56, USC Trojans 82"
-          },
-          {
-            "game": "Southern Indiana Screaming Eagles vs Texas Longhorns",
-            "betType": "spread",
-            "pick": "Southern Indiana Screaming Eagles +39.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Southern Indiana Screaming Eagles 61, Texas Longhorns 97"
-          },
-          {
-            "game": "Louisiana Ragin' Cajuns vs USC Trojans",
-            "betType": "spread",
-            "pick": "USC Trojans -32.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Louisiana Ragin' Cajuns 56, USC Trojans 82"
-          }
-        ]
-      },
-      {
-        "sport": "MLS",
-        "picks": [
-          {
-            "game": "FC Cincinnati @ Nashville SC",
-            "betType": "total",
-            "pick": "Under 3.5",
-            "odds": "-150",
-            "confidence": "high",
-            "result": "W",
-            "score": "FC Cincinnati 1, Nashville SC 0"
-          },
-          {
-            "game": "Charlotte FC @ Chicago Fire FC",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "-120",
-            "confidence": "high",
-            "result": "L",
-            "score": "Charlotte FC 2, Chicago Fire FC 1"
-          },
-          {
-            "game": "Real Salt Lake @ Vancouver Whitecaps",
-            "betType": "moneyline",
-            "pick": "Vancouver Whitecaps",
-            "odds": "-210",
-            "confidence": "high",
-            "result": "W",
-            "score": "Real Salt Lake 0, Vancouver Whitecaps 2"
-          },
-          {
-            "game": "Real Salt Lake @ Vancouver Whitecaps",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Real Salt Lake 0, Vancouver Whitecaps 2"
           }
         ]
       }
