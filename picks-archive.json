@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-25",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Philadelphia 76ers vs Los Angeles Lakers",
+            "betType": "spread",
+            "pick": "Philadelphia 76ers -1.5",
+            "odds": "+100",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Philadelphia 76ers 126, Los Angeles Lakers 104"
+          },
+          {
+            "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+            "betType": "total",
+            "pick": "Under 223.5",
+            "odds": "-118",
+            "confidence": "high",
+            "result": "W",
+            "score": "Oklahoma City Thunder 114, Minnesota Timberwolves 107"
+          },
+          {
+            "game": "Denver Nuggets vs Golden State Warriors",
+            "betType": "spread",
+            "pick": "Denver Nuggets -4.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Denver Nuggets 116, Golden State Warriors 108"
+          },
+          {
+            "game": "Miami Heat vs Boston Celtics",
+            "betType": "total",
+            "pick": "Under 227.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Miami Heat 85, Boston Celtics 131"
+          },
+          {
+            "game": "Denver Nuggets vs Golden State Warriors",
+            "betType": "total",
+            "pick": "Over 235.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Denver Nuggets 116, Golden State Warriors 108"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Green Bay Packers vs Chicago Bears",
+            "betType": "total",
+            "pick": "Under 47.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Green Bay Packers 19, Chicago Bears 21"
+          },
+          {
+            "game": "Buffalo Bills vs Denver Broncos",
+            "betType": "total",
+            "pick": "Under 53.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Buffalo Bills 24, Denver Broncos 20"
+          },
+          {
+            "game": "Buffalo Bills vs Denver Broncos",
+            "betType": "spread",
+            "pick": "Denver Broncos +3",
+            "odds": "-107",
+            "confidence": "high",
+            "result": "L",
+            "score": "Buffalo Bills 24, Denver Broncos 20"
+          },
+          {
+            "game": "Los Angeles Rams vs Seattle Seahawks",
+            "betType": "spread",
+            "pick": "Seattle Seahawks -3.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Los Angeles Rams 13, Seattle Seahawks 20"
+          },
+          {
+            "game": "Los Angeles Rams vs Seattle Seahawks",
+            "betType": "total",
+            "pick": "Under 38.5",
+            "odds": "-109",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Los Angeles Rams 13, Seattle Seahawks 20"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Austin Reaves",
+        "team": "Los Angeles Lakers",
+        "game": "Philadelphia 76ers vs Los Angeles Lakers",
+        "propType": "points",
+        "pick": "Austin Reaves Over 23.5 Points",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "Luka Doncic has been officially ruled out due to a right quadriceps contusion, vacating 36.0 points and over 35 minutes per game of primary ball-handling usage. Austin Reaves steps into the clear number one scoring option role for Los Angeles, having already averaged 27.9 points per game in December with multiple 30-plus point outings during Doncic absences. Philadelphia is also without defensive anchor Joel Embiid due to an ankle injury, providing Reaves clear pathways to attack the paint and generate trips to the free-throw line. With expected usage climbing well over 30 percent, Reaves has an immense scoring ceiling today.",
+        "caution": null,
+        "result": "W",
+        "score": "Austin Reaves: 25 Points (line 23.5)"
+      },
+      {
+        "player": "Jared McCain",
+        "team": "Oklahoma City Thunder",
+        "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+        "propType": "points",
+        "pick": "Jared McCain Over 14.5 Points",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "Oklahoma City is severely shorthanded along the perimeter with secondary scorer Jalen Williams (ankle), defensive guard Cason Wallace (shoulder), and Ajay Mitchell (knee) all sidelined. This absence cluster elevates Jared McCain into a locked-in 30-plus minute starting role as the primary complementary creator next to Shai Gilgeous-Alexander. With Minnesota concentrating its best perimeter stoppers on Gilgeous-Alexander, McCain should see elevated double-digit field goal volume and catch-and-shoot opportunities.",
+        "caution": null,
+        "result": "W",
+        "score": "Jared McCain: 31 Points (line 14.5)"
+      },
+      {
+        "player": "Ayo Dosunmu",
+        "team": "Minnesota Timberwolves",
+        "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+        "propType": "points",
+        "pick": "Ayo Dosunmu Over 16.5 Points",
+        "odds": "-110",
+        "confidence": "medium",
+        "rationale": "Minnesota continues to play without franchise cornerstone Anthony Edwards due to knee surgery, while key bench sparkplug Bones Hyland is also ruled out with an ankle sprain. Ayo Dosunmu has absorbed a substantial offensive workload as a starting guard, averaging 18.0 points per game during Edwards' prolonged absence. Facing a battered Oklahoma City perimeter missing primary point-of-attack defenders Cason Wallace and Jalen Williams, Dosunmu should easily log 32-plus minutes with high-efficiency scoring looks.",
+        "caution": null,
+        "result": "W",
+        "score": "Ayo Dosunmu: 18 Points (line 16.5)"
+      },
+      {
+        "player": "Isaiah Hartenstein",
+        "team": "Oklahoma City Thunder",
+        "game": "Oklahoma City Thunder vs Minnesota Timberwolves",
+        "propType": "rebounds",
+        "pick": "Isaiah Hartenstein Over 9.5 Rebounds",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "The Thunder frontcourt is depleted with Chet Holmgren recovering from a patellar tendon injury and Jaylin Williams sidelined with an illness. Isaiah Hartenstein is Oklahoma City's lone traditional center available to battle Minnesota's interior presence led by Rudy Gobert. Holmgren's absence concentrates nearly all defensive rebounding responsibilities onto Hartenstein, who is projected for 32 to 35 minutes and has consistently cleared double-digit boards when playing full starter workloads.",
+        "caution": null,
+        "result": "L",
+        "score": "Isaiah Hartenstein: 9 Rebounds (line 9.5)"
+      },
+      {
+        "player": "Derrick Jones Jr.",
+        "team": "Denver Nuggets",
+        "game": "Denver Nuggets vs Golden State Warriors",
+        "propType": "points",
+        "pick": "Derrick Jones Jr. Over 8.5 Points",
+        "odds": "-110",
+        "confidence": "medium",
+        "rationale": "Denver travels to Golden State without key bench scorer DeMar DeRozan (personal) and reserve forward Trevon Brazile (thumb). Following his recent arrival in the Aaron Gordon trade, Derrick Jones Jr. immediately capitalized on expanded playing time, posting 12 points in 28 minutes against the Lakers on Wednesday. Golden State's frontcourt is depleted with Kristaps Porzingis and Jimmy Butler III both out, giving Jones Jr. high-efficiency rim-running and cutting opportunities set up by Nikola Jokic.",
+        "caution": null,
+        "result": "W",
+        "score": "Derrick Jones Jr.: 10 Points (line 8.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "sports": [
       {
@@ -4842,216 +5014,5 @@
         "score": "Franz Wagner: 20 Points (line 23.5)"
       }
     ]
-  },
-  {
-    "date": "2026-11-23",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "San Antonio Spurs vs Sacramento Kings",
-            "betType": "total",
-            "pick": "Over 224.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "W",
-            "score": "San Antonio Spurs 123, Sacramento Kings 107"
-          },
-          {
-            "game": "Milwaukee Bucks vs Toronto Raptors",
-            "betType": "spread",
-            "pick": "Toronto Raptors -10.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Milwaukee Bucks 116, Toronto Raptors 111"
-          },
-          {
-            "game": "Cleveland Cavaliers vs Chicago Bulls",
-            "betType": "total",
-            "pick": "Over 241.5",
-            "odds": "-106",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cleveland Cavaliers 108, Chicago Bulls 122"
-          },
-          {
-            "game": "Brooklyn Nets vs Minnesota Timberwolves",
-            "betType": "spread",
-            "pick": "Minnesota Timberwolves -11.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Brooklyn Nets 116, Minnesota Timberwolves 142"
-          },
-          {
-            "game": "Phoenix Suns vs New Orleans Pelicans",
-            "betType": "total",
-            "pick": "Over 233.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Phoenix Suns 123, New Orleans Pelicans 119"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Columbus Blue Jackets vs New Jersey Devils",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-135",
-            "confidence": "high",
-            "result": "W",
-            "score": "Columbus Blue Jackets 2, New Jersey Devils 3"
-          },
-          {
-            "game": "Los Angeles Kings vs Montreal Canadiens",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Los Angeles Kings 2, Montreal Canadiens 1"
-          },
-          {
-            "game": "Calgary Flames vs Ottawa Senators",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-120",
-            "confidence": "high",
-            "result": "L",
-            "score": "Calgary Flames 1, Ottawa Senators 2"
-          },
-          {
-            "game": "Toronto Maple Leafs vs New York Islanders",
-            "betType": "total",
-            "pick": "New York Islanders Team Total Over 3.5",
-            "odds": "-104",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Toronto Maple Leafs 4, New York Islanders 2"
-          },
-          {
-            "game": "Minnesota Wild vs San Jose Sharks",
-            "betType": "spread",
-            "pick": "Minnesota Wild -1.5",
-            "odds": "+136",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Minnesota Wild 5, San Jose Sharks 2"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Cincinnati Bengals @ Washington Commanders",
-            "betType": "total",
-            "pick": "Over 54.5",
-            "odds": "-113",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cincinnati Bengals 20, Washington Commanders 22"
-          },
-          {
-            "game": "Cincinnati Bengals @ Washington Commanders",
-            "betType": "prop",
-            "pick": "Ja'Marr Chase Over 100.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "high",
-            "result": "L",
-            "score": "Ja'Marr Chase: 31 Receiving Yards (line 100.5)"
-          },
-          {
-            "game": "Cincinnati Bengals @ Washington Commanders",
-            "betType": "prop",
-            "pick": "Stefon Diggs Over 47.5 Receiving Yards",
-            "odds": "-114",
-            "confidence": "high",
-            "result": "L",
-            "score": "Stefon Diggs: 45 Receiving Yards (line 47.5)"
-          },
-          {
-            "game": "Cincinnati Bengals @ Washington Commanders",
-            "betType": "prop",
-            "pick": "Jayden Daniels Over 41.5 Rushing Yards",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Jayden Daniels: 55 Rushing Yards (line 41.5)"
-          },
-          {
-            "game": "Cincinnati Bengals @ Washington Commanders",
-            "betType": "spread",
-            "pick": "Cincinnati Bengals -6",
-            "odds": "-120",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cincinnati Bengals 20, Washington Commanders 22"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Washington Huskies @ BYU Cougars",
-            "betType": "total",
-            "pick": "Under 162.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Washington Huskies 77, BYU Cougars 83"
-          },
-          {
-            "game": "Denver Pioneers @ Kansas Jayhawks",
-            "betType": "total",
-            "pick": "Over 157.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Denver Pioneers 67, Kansas Jayhawks 84"
-          },
-          {
-            "game": "Colorado State Rams @ Arizona Wildcats",
-            "betType": "total",
-            "pick": "Over 158.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Colorado State Rams 83, Arizona Wildcats 96"
-          },
-          {
-            "game": "Winthrop Eagles @ Illinois Fighting Illini",
-            "betType": "spread",
-            "pick": "Illinois Fighting Illini -42.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Winthrop Eagles 83, Illinois Fighting Illini 133"
-          }
-        ]
-      },
-      {
-        "sport": "MLS",
-        "picks": [
-          {
-            "game": "LAFC @ St. Louis CITY SC",
-            "betType": "total",
-            "pick": "Over 2.5",
-            "odds": "-165",
-            "confidence": "high",
-            "result": "W",
-            "score": "LAFC 2, St. Louis CITY SC 3"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
   }
 ]
