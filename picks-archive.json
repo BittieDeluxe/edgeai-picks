@@ -1,5 +1,277 @@
 [
   {
+    "date": "2026-12-26",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Detroit Pistons vs Chicago Bulls",
+            "betType": "spread",
+            "pick": "Chicago Bulls +4.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Detroit Pistons 115, Chicago Bulls 106"
+          },
+          {
+            "game": "Portland Trail Blazers vs Washington Wizards",
+            "betType": "total",
+            "pick": "Under 219.5",
+            "odds": "-107",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Portland Trail Blazers 113, Washington Wizards 123"
+          },
+          {
+            "game": "Charlotte Hornets vs Atlanta Hawks",
+            "betType": "total",
+            "pick": "Under 213.5",
+            "odds": "-107",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Charlotte Hornets 111, Atlanta Hawks 107"
+          },
+          {
+            "game": "Indiana Pacers vs Utah Jazz",
+            "betType": "total",
+            "pick": "Under 233.5",
+            "odds": "-113",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Indiana Pacers 118, Utah Jazz 114"
+          },
+          {
+            "game": "Memphis Grizzlies vs LA Clippers",
+            "betType": "total",
+            "pick": "Under 220.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Memphis Grizzlies 122, LA Clippers 100"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Pittsburgh Penguins vs Carolina Hurricanes",
+            "betType": "spread",
+            "pick": "Carolina Hurricanes -1.5",
+            "odds": "-135",
+            "confidence": "high",
+            "result": "W",
+            "score": "Pittsburgh Penguins 2, Carolina Hurricanes 8"
+          },
+          {
+            "game": "Winnipeg Jets vs Minnesota Wild",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-130",
+            "confidence": "high",
+            "result": "W",
+            "score": "Winnipeg Jets 3, Minnesota Wild 2"
+          },
+          {
+            "game": "Detroit Red Wings vs Nashville Predators",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-135",
+            "confidence": "high",
+            "result": "W",
+            "score": "Detroit Red Wings 1, Nashville Predators 3"
+          },
+          {
+            "game": "Toronto Maple Leafs vs Montreal Canadiens",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-130",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Toronto Maple Leafs 2, Montreal Canadiens 3"
+          },
+          {
+            "game": "New York Islanders vs Boston Bruins",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-122",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New York Islanders 2, Boston Bruins 5"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Cincinnati Bengals vs Indianapolis Colts",
+            "betType": "total",
+            "pick": "Under 54.5",
+            "odds": "-113",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Cincinnati Bengals 41, Indianapolis Colts 23"
+          },
+          {
+            "game": "Washington Commanders vs Minnesota Vikings",
+            "betType": "total",
+            "pick": "Under 42.5",
+            "odds": "-103",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Washington Commanders 17, Minnesota Vikings 10"
+          },
+          {
+            "game": "Washington Commanders vs Minnesota Vikings",
+            "betType": "spread",
+            "pick": "Minnesota Vikings -7",
+            "odds": "-114",
+            "confidence": "high",
+            "result": "L",
+            "score": "Washington Commanders 17, Minnesota Vikings 10"
+          },
+          {
+            "game": "Washington Commanders vs Minnesota Vikings",
+            "betType": "prop",
+            "pick": "Justin Jefferson Over 79.5 Receiving Yards",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Justin Jefferson: 59 Receiving Yards (line 79.5)"
+          },
+          {
+            "game": "Cincinnati Bengals vs Indianapolis Colts",
+            "betType": "prop",
+            "pick": "Jonathan Taylor Over 59.5 Rushing Yards",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Jonathan Taylor: 62 Rushing Yards (line 59.5)"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Virginia Cavaliers vs Northwestern Wildcats",
+            "betType": "total",
+            "pick": "Under 46.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Virginia Cavaliers 14, Northwestern Wildcats 20"
+          },
+          {
+            "game": "James Madison Dukes vs Pittsburgh Panthers",
+            "betType": "spread",
+            "pick": "James Madison Dukes -9.5",
+            "odds": "-120",
+            "confidence": "high",
+            "result": "W",
+            "score": "James Madison Dukes 31, Pittsburgh Panthers 17"
+          },
+          {
+            "game": "Illinois Fighting Illini vs North Carolina Tar Heels",
+            "betType": "spread",
+            "pick": "North Carolina Tar Heels -7.5",
+            "odds": "-110",
+            "confidence": "high",
+            "result": "L",
+            "score": "Illinois Fighting Illini 35, North Carolina Tar Heels 14"
+          },
+          {
+            "game": "Marshall Thundering Herd vs Central Michigan Chippewas",
+            "betType": "total",
+            "pick": "Under 43.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Marshall Thundering Herd 41, Central Michigan Chippewas 24"
+          },
+          {
+            "game": "Minnesota Golden Gophers vs UCF Knights",
+            "betType": "total",
+            "pick": "Under 41.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Minnesota Golden Gophers 3, UCF Knights 24"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Cooper Flagg",
+        "team": "Dallas Mavericks",
+        "game": "Phoenix Suns vs Dallas Mavericks",
+        "propType": "assists",
+        "pick": "Cooper Flagg Over 8.5 Assists",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "With Kyrie Irving (knee), P.J. Washington (finger), and Dereck Lively II (foot) all sidelined, the Mavericks have handed primary offensive initiation duties to Cooper Flagg. Over his last 20 games, Flagg is averaging 8.6 assists alongside 28.5 points, highlighted by a 15-assist performance in 38 minutes against Sacramento. Facing a Phoenix defense that ranks 21st in defensive rating, Flagg will dominate Dallas' usage rate and easily generate high-volume assist chances.",
+        "caution": null,
+        "result": "W",
+        "score": "Cooper Flagg: 15 Assists (line 8.5)"
+      },
+      {
+        "player": "Andrew Nembhard",
+        "team": "Indiana Pacers",
+        "game": "Indiana Pacers vs Utah Jazz",
+        "propType": "assists",
+        "pick": "Andrew Nembhard Over 6.5 Assists",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "Tyrese Haliburton remains out with a left hamstring strain, elevating Andrew Nembhard into the undisputed starting floor general role. Nembhard is averaging 7.1 assists over his last 20 games and historically produces 8.0 assists per game when Haliburton does not play. In a contest carrying a 233.5 total against Utah's 22nd-ranked defense and 5th-ranked pace, Nembhard is positioned for 32-plus minutes of elite playmaking opportunities.",
+        "caution": null,
+        "result": "L",
+        "score": "Andrew Nembhard: 6 Assists (line 6.5)"
+      },
+      {
+        "player": "Dyson Daniels",
+        "team": "Atlanta Hawks",
+        "game": "Charlotte Hornets vs Atlanta Hawks",
+        "propType": "assists",
+        "pick": "Dyson Daniels Over 6.5 Assists",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "Atlanta is missing its primary offensive hub Jalen Johnson (ankle) along with veteran ball-handler C.J. McCollum (calf) and Aaron Wiggins (Achilles). Without Johnson's team-leading 6.2 assists and McCollum's shot-creation, Dyson Daniels takes over significant half-court and transition passing responsibilities. Daniels has averaged 6.5 assists and 8.9 rebounds over his last 20 games and will see an expanded minutes load against Charlotte's injury-hit perimeter defense.",
+        "caution": null,
+        "result": "L",
+        "score": "Dyson Daniels: 4 Assists (line 6.5)"
+      },
+      {
+        "player": "Desmond Bane",
+        "team": "Orlando Magic",
+        "game": "Toronto Raptors vs Orlando Magic",
+        "propType": "threes",
+        "pick": "Desmond Bane Over 3.5 Threes",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "Orlando continues to play without its two leading offensive engines, Paolo Banchero and Franz Wagner, leaving Desmond Bane as the unquestioned first option. Bane has capitalized on this massive usage spike, averaging 4.6 made three-pointers per game on heavy volume over his last 20 appearances. Toronto has struggled defensively on the perimeter all season, giving Bane ample looks to clear this line.",
+        "caution": null,
+        "result": "L",
+        "score": "Desmond Bane: 3-9 Threes (line 3.5)"
+      },
+      {
+        "player": "Daniss Jenkins",
+        "team": "Detroit Pistons",
+        "game": "Detroit Pistons vs Chicago Bulls",
+        "propType": "points",
+        "pick": "Daniss Jenkins Over 16.5 Points",
+        "odds": "-110",
+        "confidence": "medium",
+        "rationale": "The Pistons have ruled out franchise cornerstone Cade Cunningham (knee tendinopathy) and starting center Jalen Duren (hamstring), vacating substantial offensive usage. In Cunningham's absence, Jenkins steps into the primary shot creator role, having averaged 16.6 points over his last 20 games. Jenkins gets a premier matchup against a Chicago defense that ranks 27th in defensive rating and 2nd in overall pace.",
+        "caution": null,
+        "result": "L",
+        "score": "Daniss Jenkins: 9 Points (line 16.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "sports": [
       {
@@ -4785,234 +5057,5 @@
       }
     ],
     "playerProps": []
-  },
-  {
-    "date": "2026-11-24",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Boston Celtics vs Washington Wizards",
-            "betType": "total",
-            "pick": "Under 218.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Boston Celtics 131, Washington Wizards 116"
-          },
-          {
-            "game": "Dallas Mavericks vs Denver Nuggets",
-            "betType": "total",
-            "pick": "Over 234.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Dallas Mavericks 120, Denver Nuggets 101"
-          },
-          {
-            "game": "Detroit Pistons vs Orlando Magic",
-            "betType": "spread",
-            "pick": "Detroit Pistons -2.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Detroit Pistons 104, Orlando Magic 86"
-          },
-          {
-            "game": "Dallas Mavericks vs Denver Nuggets",
-            "betType": "prop",
-            "pick": "Cooper Flagg Over 24.5 points",
-            "odds": "N/A",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Cooper Flagg: 24 points (line 24.5)"
-          },
-          {
-            "game": "Boston Celtics vs Washington Wizards",
-            "betType": "spread",
-            "pick": "Boston Celtics -11.5",
-            "odds": "-104",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Boston Celtics 131, Washington Wizards 116"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Vegas Golden Knights vs Edmonton Oilers",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+104",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Vegas Golden Knights 5, Edmonton Oilers 3"
-          },
-          {
-            "game": "Vegas Golden Knights vs Edmonton Oilers",
-            "betType": "moneyline",
-            "pick": "Vegas Golden Knights",
-            "odds": "-122",
-            "confidence": "high",
-            "result": "W",
-            "score": "Vegas Golden Knights 5, Edmonton Oilers 3"
-          },
-          {
-            "game": "Vegas Golden Knights vs Edmonton Oilers",
-            "betType": "spread",
-            "pick": "Edmonton Oilers +1.5",
-            "odds": "-250",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Vegas Golden Knights 5, Edmonton Oilers 3"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "Kent State Golden Flashes @ Eastern Michigan Eagles",
-            "betType": "total",
-            "pick": "Over 46.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Kent State Golden Flashes 12, Eastern Michigan Eagles 17"
-          },
-          {
-            "game": "Miami (OH) RedHawks @ Western Michigan Broncos",
-            "betType": "total",
-            "pick": "Under 45.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Miami (OH) RedHawks 28, Western Michigan Broncos 24"
-          },
-          {
-            "game": "Kent State Golden Flashes @ Eastern Michigan Eagles",
-            "betType": "spread",
-            "pick": "Eastern Michigan Eagles -5.5",
-            "odds": "-115",
-            "confidence": "high",
-            "result": "L",
-            "score": "Kent State Golden Flashes 12, Eastern Michigan Eagles 17"
-          },
-          {
-            "game": "Miami (OH) RedHawks @ Western Michigan Broncos",
-            "betType": "spread",
-            "pick": "Western Michigan Broncos -5.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Miami (OH) RedHawks 28, Western Michigan Broncos 24"
-          },
-          {
-            "game": "Miami (OH) RedHawks @ Western Michigan Broncos",
-            "betType": "moneyline",
-            "pick": "Western Michigan Broncos",
-            "odds": "-220",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Miami (OH) RedHawks 28, Western Michigan Broncos 24"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Vanderbilt Commodores @ Ohio State Buckeyes",
-            "betType": "total",
-            "pick": "Over 156.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Vanderbilt Commodores 72, Ohio State Buckeyes 66"
-          },
-          {
-            "game": "Baylor Bears @ Alabama Crimson Tide",
-            "betType": "total",
-            "pick": "Over 174.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Baylor Bears 68, Alabama Crimson Tide 63"
-          },
-          {
-            "game": "Texas Tech Red Raiders @ Louisville Cardinals",
-            "betType": "total",
-            "pick": "Under 153.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Texas Tech Red Raiders 64, Louisville Cardinals 72"
-          },
-          {
-            "game": "Oregon Ducks @ St. John's Red Storm",
-            "betType": "total",
-            "pick": "Under 156.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Oregon Ducks 79, St. John's Red Storm 90"
-          },
-          {
-            "game": "Vanderbilt Commodores @ Ohio State Buckeyes",
-            "betType": "spread",
-            "pick": "Vanderbilt Commodores -1.5",
-            "odds": "-118",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Vanderbilt Commodores 72, Ohio State Buckeyes 66"
-          }
-        ]
-      },
-      {
-        "sport": "MLS",
-        "picks": [
-          {
-            "game": "Houston Dynamo FC @ San Jose Earthquakes",
-            "betType": "total",
-            "pick": "Over 2.5",
-            "odds": "-150",
-            "confidence": "high",
-            "result": "W",
-            "score": "Houston Dynamo FC 1, San Jose Earthquakes 2"
-          }
-        ]
-      }
-    ],
-    "playerProps": [
-      {
-        "player": "Derrick White",
-        "team": "Boston Celtics",
-        "game": "Boston Celtics vs Washington Wizards",
-        "propType": "assists",
-        "pick": "Derrick White Over 4.5 Assists",
-        "odds": "-114",
-        "confidence": "high",
-        "rationale": "Derrick White is averaging 5.0 assists per game this season. The Washington Wizards are allowing the second-most assists per 48 minutes (28.5), indicating a favorable matchup for White to exceed his assist prop.",
-        "caution": null,
-        "result": "W",
-        "score": "Derrick White: 5 Assists (line 4.5)"
-      },
-      {
-        "player": "Franz Wagner",
-        "team": "Orlando Magic",
-        "game": "Detroit Pistons vs Orlando Magic",
-        "propType": "points",
-        "pick": "Franz Wagner Over 23.5 Points",
-        "odds": "-115",
-        "confidence": "high",
-        "rationale": "With Paolo Banchero (right high ankle sprain) out, Franz Wagner has taken on an increased scoring role for the Magic. He is averaging 24.5 points per game this season and has cleared this 23.5 point line in seven of his last ten games. He is also averaging 19.6 shots per game, indicating high volume.",
-        "caution": null,
-        "result": "L",
-        "score": "Franz Wagner: 20 Points (line 23.5)"
-      }
-    ]
   }
 ]
