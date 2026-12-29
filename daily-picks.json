@@ -1,101 +1,26 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T20:56:08.369Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:51:57.585Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "New Orleans Pelicans vs Toronto Raptors",
+          "game": "Orlando Magic vs Charlotte Hornets",
           "betType": "total",
-          "pick": "Under 223.5",
-          "odds": "-114",
-          "confidence": "medium",
-          "rationale": "Toronto enters this matchup averaging just 102.6 points over their last five games since Scottie Barnes suffered a right knee strain, and Barnes remains officially ruled out tonight. Six of the Raptors' last seven games have gone under the total, including a dismal 94-84 loss in Orlando where they shot 4-of-31 from beyond the arc. New Orleans is mired in a seven-game losing skid and has failed to score more than 98 points in three of their last four games, ranking 26th in offensive efficiency. With sharp money consistently depressing totals across books and both sluggish rosters struggling to generate perimeter offense, this matchup sets up for a low-scoring grind that stays below 223.5 points.",
-          "awayRecord": "8-25",
-          "homeRecord": "12-19",
-          "startTime": "2026-12-29T00:30Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Golden State Warriors vs Phoenix Suns",
-          "betType": "spread",
-          "pick": "Phoenix Suns -9.5",
-          "odds": "-106",
-          "confidence": "medium",
-          "rationale": "The Warriors find themselves in a brutal scheduling and injury spot, playing their third game in four nights on the second leg of a back-to-back. Stephen Curry hyperextended his right knee late in Sunday's contest and has been officially ruled out alongside Draymond Green, De'Anthony Melton, and Al Horford. This news triggered immediate line movement, driving the spread from Suns -7.5 up to -9.5 as sharp money poured in on Phoenix. Golden State has struggled away from home all season with a 5-12 record against the spread on the road and a -9.1 scoring margin. Led by Devin Booker—who has scored 31 or more points in six of his last seven games—the well-rested Suns should control tempo and comfortably cover the 9.5-point margin.",
-          "awayRecord": "16-16",
-          "homeRecord": "15-16",
-          "startTime": "2026-12-29T02:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Golden State Warriors vs Phoenix Suns",
-          "betType": "total",
-          "pick": "Under 219.5",
+          "pick": "Over 204.5",
           "odds": "-110",
           "confidence": "medium",
-          "rationale": "With Stephen Curry sidelined, Golden State loses their premier offensive focal point and shot creator who boasts a team-leading +20.7 on/off net rating. The Warriors are forced to hand heavy primary scoring duties to rookie Yaxel Lendeborg and Brandin Podziemski on tired legs. Phoenix's home games have leaned lower-scoring when facing depleted opponents, and Golden State will likely slow down their pace into half-court sets to preserve energy on a back-to-back. Model projections anticipate Golden State having serious difficulties surpassing the 100-point plateau. Expect prolonged scoring dry spells from the shorthanded visitors to keep this contest well under the 219.5-point total.",
-          "awayRecord": "16-16",
-          "homeRecord": "15-16",
-          "startTime": "2026-12-29T02:00Z",
+          "rationale": "Charlotte and Orlando combined for 243 total points in their meeting just last week, with the Hornets scoring 129 in a runaway victory. The season venue splits further indicate value, as Magic road fixtures and Hornets home games have produced an average of 216 combined points per game. Charlotte enters riding a four-game winning streak with improved offensive continuity, while Orlando continues to miss wing defender Franz Wagner to shore up perimeter stops. With a low benchmark of 204.5, this pick clears if both squads sustain average fast-break conversion and push past early shooting slumps.",
+          "awayRecord": "17-14",
+          "homeRecord": "13-18",
+          "startTime": "2026-12-30T00:00Z",
           "awayLast5": [
+            "L",
             "W",
             "L",
-            "L",
-            "L",
+            "W",
             "W"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "game": "Minnesota Timberwolves vs Denver Nuggets",
-          "betType": "total",
-          "pick": "Under 229.5",
-          "odds": "-105",
-          "confidence": "medium",
-          "rationale": "Both Northwest Division rivals are competing on zero days of rest on the second night of a back-to-back after intense Sunday games. Minnesota remains without offensive superstar Anthony Edwards due to knee recovery, while Jonathan Kuminga, Bones Hyland, and Terrence Shannon Jr. are also sidelined. Despite the missing pieces, Minnesota maintains the NBA's third-ranked defensive efficiency behind Rudy Gobert and Jaden McDaniels. Denver is also shorthanded with DeMar DeRozan and Rui Hachimura out, and head-to-head encounters between Nikola Jokic and Gobert consistently result in half-court execution rather than fast-break pace. Fatigue at altitude should temper late-game scoring bursts and keep the final tally under 229.5 points.",
-          "awayRecord": "21-12",
-          "homeRecord": "18-12",
-          "startTime": "2026-12-29T03:30Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "W",
-            "L",
-            "L"
           ],
           "homeLast5": [
             "L",
@@ -106,27 +31,102 @@
           ]
         },
         {
-          "game": "Cleveland Cavaliers vs Boston Celtics",
+          "game": "Milwaukee Bucks vs Oklahoma City Thunder",
           "betType": "spread",
-          "pick": "Boston Celtics -10.5",
+          "pick": "Oklahoma City Thunder -12.5",
           "odds": "-105",
           "confidence": "medium",
-          "rationale": "The Celtics enter TD Garden riding a dominant 12-game winning streak and enjoying a substantial rest edge after blowing out Miami by 46 points on Christmas Day. In contrast, Cleveland travels to Boston on the second night of a road back-to-back after starters Donovan Mitchell and James Harden logged heavy minutes Sunday against Washington. Boston is 13-2 straight-up at home and features the league's top-ranked defense, allowing just 103.9 points per game on 42.6% opponent shooting. Although Cleveland has strung together four consecutive victories, those came against sub-.500 competition that failed to challenge their interior defense. Facing Boston's elite perimeter shooting and top-tier offensive spacing, the tired Cavaliers will likely fade late, enabling Boston to clear the double-digit spread.",
-          "awayRecord": "15-17",
-          "homeRecord": "23-8",
-          "startTime": "2026-12-29T01:00Z",
+          "rationale": "The Bucks have lost 10 consecutive games and remain dreadful away from home with a 1-15 road record, suffering defeats by an average of 14.0 points per contest on the road. Milwaukee is without starting center Myles Turner due to injury, removing their premier rim protection against Oklahoma City's high-efficiency paint attacks led by Shai Gilgeous-Alexander. The Thunder's offensive backcourt is thriving behind Jared McCain, who has averaged 23.2 points per game over his last five outings to punish defenses allowing near 120 points per 100 possessions. Oklahoma City holds significant advantages in rest, depth, and turnover margin, needing only to maintain control of the defensive glass to win by 13 or more points.",
+          "awayRecord": "5-28",
+          "homeRecord": "18-14",
+          "startTime": "2026-12-30T01:00Z",
           "awayLast5": [
             "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "San Antonio Spurs vs Memphis Grizzlies",
+          "betType": "total",
+          "pick": "Under 217.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "When these division rivals collided in the NBA Cup on December 8, they generated a low-scoring defensive battle that San Antonio won 109-91, falling well short of a 218.5 closing line. San Antonio star Victor Wembanyama is listed as questionable with an ankle sprain, which either limits his offensive output or reduces the Spurs' scoring ceiling should he be held out. Memphis is returning home under significant fatigue after playing consecutive road contests in Los Angeles, while the Spurs play again tomorrow night in Charlotte and will likely look to control tempo. For this total to cash, both teams must contest the three-point arc aggressively and keep secondary-break points at a minimum to stay below 218 points.",
+          "awayRecord": "28-6",
+          "homeRecord": "22-12",
+          "startTime": "2026-12-30T01:00Z",
+          "awayLast5": [
+            "W",
             "W",
             "W",
             "W",
             "W"
           ],
           "homeLast5": [
+            "L",
             "W",
             "W",
             "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Chicago Bulls vs Atlanta Hawks",
+          "betType": "spread",
+          "pick": "Chicago Bulls +5.5",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "Chicago has controlled this head-to-head series of late, winning four straight matchups against Atlanta, including a 125-117 overtime road triumph in November. Atlanta is severely depleted without do-it-all forward Jalen Johnson, who remains sidelined with an ankle issue after averaging 19.7 points and 8.9 rebounds. The Hawks enter after a humiliating 132-96 blowout defeat against San Antonio and have dropped their previous home game against Charlotte, failing to cover inflated spreads as home favorites. Led by veteran guard Norman Powell, the Bulls need to exploit Atlanta's weakened interior rebounding and shoot efficiently in transition to stay within 5 points or win outright.",
+          "awayRecord": "13-18",
+          "homeRecord": "18-13",
+          "startTime": "2026-12-30T00:00Z",
+          "awayLast5": [
             "W",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Houston Rockets vs Los Angeles Lakers",
+          "betType": "total",
+          "pick": "Over 225.5",
+          "odds": "-115",
+          "confidence": "medium",
+          "rationale": "Houston's road outings have averaged 231.1 combined points this season, while Los Angeles home contests have averaged 230.8 points, demonstrating a reliable pace baseline. The Rockets have surpassed 220 combined points in 12 of their 14 road games and bring an in-form Alperen Sengun, who is averaging 25.8 points per game across his last five appearances. With Luka Doncic sidelined by a quad injury, the Lakers are running through Austin Reaves, who registered 40 points in his last start to anchor a high-possession attack. This over cashes if Houston generates second-chance scoring opportunities on the glass while both sides match each other in fourth-quarter free throw and perimeter shooting volume.",
+          "awayRecord": "22-9",
+          "homeRecord": "24-8",
+          "startTime": "2026-12-30T03:30Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "W",
+            "L",
+            "L",
             "W"
           ]
         }
@@ -136,262 +136,126 @@
       "sport": "NHL",
       "picks": [
         {
-          "game": "Edmonton Oilers vs Washington Capitals",
+          "game": "Columbus Blue Jackets vs Montreal Canadiens",
           "betType": "total",
-          "pick": "Under 6.5",
+          "pick": "Over 5.5",
+          "odds": "-120",
+          "confidence": "high",
+          "rationale": "Columbus and Montreal have turned this matchup into a routine shootout, exceeding 5.5 total goals in five straight head-to-head meetings, including a 4-3 overtime contest on December 22 and a 5-2 Canadiens victory on December 12. The Blue Jackets enter having netted four or more goals in four of their past five outings, while Montreal has also scored at a steady clip. Defensively, Montreal's penalty kill ranks near the bottom of the league at 31st, presenting great opportunities for the Blue Jackets' power play. Betting action has backed the high-scoring trend, keeping the Over 5.5 juiced up to -120. For this wager to cash, both units need to exploit defensive breakdowns and generate at least six combined goals.",
+          "awayRecord": "18-18-2",
+          "homeRecord": "20-12-8",
+          "startTime": "2026-12-30T00:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "game": "Dallas Stars vs Ottawa Senators",
+          "betType": "total",
+          "pick": "Under 5.5",
           "odds": "-125",
           "confidence": "high",
-          "rationale": "Edmonton (28-8-4) enters on the second night of a back-to-back following a grueling 4-3 overtime win in Columbus yesterday, leading to expected heavy legs and backup Tristan Jarry between the pipes. The Oilers will be missing key top-six winger Zach Hyman (migraine) and defenseman Shakir Mukhamadullin, while Washington welcomes top defenseman Jakob Chychrun back from an 11-game injury absence to anchor their blue line. Capitals netminder Logan Thompson has been dialed in this month, and Washington has steadily leaned into a disciplined, structured defensive posture. Line movement reflects steady sharp action shading the total, driving the Under 6.5 price down to -125. For this bet to cash, Thompson must stifle Edmonton’s transitional rushes and keep this cross-conference clash within a 3-2 or 4-2 script.",
-          "awayRecord": "28-8-4",
-          "homeRecord": "20-15-0",
-          "startTime": "2026-12-29T00:00Z",
+          "rationale": "This cross-conference matchup features a marquee goaltending duel between Ottawa's Linus Ullmark, who boasts a .928 save percentage, and Dallas' Jake Oettinger. Ottawa has played low-event hockey throughout December, with four of its last six contests finishing with three or fewer total goals, including 2-1, 1-0, and 2-1 decisions. The Stars arrive following a tight 3-2 overtime loss against Montreal and consistently lean on disciplined five-on-five defense when traveling. Sharp market sentiment has moved the Under 5.5 price down to -125, signaling strong respect for both starting netminders. To secure the win, Ullmark and Oettinger must control high-danger rebounds and suppress special-teams scoring to keep the game at five goals or fewer.",
+          "awayRecord": "22-12-3",
+          "homeRecord": "23-11-5",
+          "startTime": "2026-12-30T00:00Z",
           "awayLast5": [
             "L",
-            "W",
-            "W",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
             "L",
             "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Tampa Bay Lightning vs Carolina Hurricanes",
-          "betType": "spread",
-          "pick": "Carolina Hurricanes -1.5",
-          "odds": "+110",
-          "confidence": "high",
-          "rationale": "The Carolina Hurricanes (28-6-3) boast one of the most dominant home-ice records in the league at 14-2-2 with a staggering +2.3 average goal differential at Lenovo Center. Conversely, the Tampa Bay Lightning have dropped three straight games and are severely compromised by injuries, missing Brandon Hagel, Conor Geekie, and Yanni Gourde, forcing them to skate defenseman Victor Hedman at forward. Carolina already defeated Tampa Bay 3-1 earlier this season, and starting netminder Pyotr Kochetkov enters in elite form sporting a 19-2-1 record alongside a 1.81 GAA. Sharp money has backed Carolina across the board, making the +110 puck line an outstanding plus-money value. A cover will require Carolina’s relentless forecheck to exploit Tampa’s depleted bottom-six depth and pull away by multiple goals in the third period.",
-          "awayRecord": "20-13-5",
-          "homeRecord": "28-6-3",
-          "startTime": "2026-12-29T00:00Z",
-          "awayLast5": [
             "W",
-            "W",
-            "L",
-            "L",
             "L"
           ],
           "homeLast5": [
-            "W",
+            "L",
+            "L",
             "L",
             "W",
-            "L",
-            "W"
+            "L"
           ]
         },
         {
-          "game": "Los Angeles Kings vs Vancouver Canucks",
+          "game": "Nashville Predators vs Tampa Bay Lightning",
           "betType": "total",
           "pick": "Under 6.5",
-          "odds": "-122",
-          "confidence": "high",
-          "rationale": "Vancouver's league-worst offense (8-30-2) suffered another massive blow with franchise center Elias Pettersson landing back on injured reserve with an upper-body injury. Meanwhile, the Kings arrive fresh off a dominant 4-0 shutout over Utah where netminder Anton Forsberg stopped all 31 shots faced. Head-to-head, Los Angeles routinely dictates a low-event tempo against division opponents by suppressing high-danger chances and clogging the neutral zone. Heavy sharp movement has pushed this total downward, with the books pricing Under 6.5 at a steep -122 juice. If Forsberg maintains his steady form in net and Vancouver’s depleted forward lines are held to two goals or fewer, this under should cash comfortably.",
-          "awayRecord": "16-17-3",
-          "homeRecord": "8-30-2",
-          "startTime": "2026-12-29T02:30Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "L",
-            "W",
-            "L"
-          ]
-        },
-        {
-          "game": "Detroit Red Wings vs Buffalo Sabres",
-          "betType": "moneyline",
-          "pick": "Buffalo Sabres",
-          "odds": "-130",
-          "confidence": "medium",
-          "rationale": "Buffalo (20-13-5) enters tonight riding a red-hot seven-game winning streak, scoring four or more goals in five consecutive contests. Top center Tage Thompson has been unstoppable with four points in his last outing alongside emerging winger Josh Doan. Detroit (14-19-5), by contrast, is just 6-9-2 on the road, ranks 22nd in scoring at 2.63 goals per game, and suffers from defensive inconsistency in front of netminder Michal Postava. Market action has favored Buffalo at home, keeping the Sabres as solid -130 favorites against a Red Wings club dealing with trade deadline distractions. For Buffalo to secure the victory, their top-six scoring punch must capitalize on Detroit's vulnerable 74.7% penalty kill.",
-          "awayRecord": "14-19-5",
-          "homeRecord": "20-13-5",
-          "startTime": "2026-12-29T00:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Nashville Predators vs Florida Panthers",
-          "betType": "total",
-          "pick": "Over 6.5",
-          "odds": "-102",
-          "confidence": "medium",
-          "rationale": "Florida gives the starting nod tonight to backup goaltender Akira Schmid, who enters with an uninspiring .885 save percentage and 2.92 GAA. The Panthers offense remains potent, averaging 3.34 goals per game behind red-hot sniper Sam Reinhart (goals in four straight games) and Matthew Tkachuk (47 points). Nashville brings plenty of scoring pedigree on the road with Steven Stamkos, Filip Forsberg, and Roman Josi capable of attacking Schmid in the crease. Head-to-head, recent encounters between Florida and Nashville have featured open-ice flow, including Florida's 6-2 victory earlier this season. To eclipse the 6.5 total, both power-play units must exploit the soft goaltending matchup and create rapid transitional odd-man rushes.",
-          "awayRecord": "20-10-8",
-          "homeRecord": "22-11-5",
-          "startTime": "2026-12-29T00:00Z",
-          "awayLast5": [
-            "L",
-            "W",
-            "W",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "L",
-            "L",
-            "W",
-            "L",
-            "W"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "NFL",
-      "picks": [
-        {
-          "game": "New York Giants vs Detroit Lions",
-          "betType": "spread",
-          "pick": "Detroit Lions -7",
-          "odds": "-110",
-          "confidence": "high",
-          "rationale": "Detroit enters Week 16 boasting an 11-3 record and a dominant 7-1 mark at Ford Field, needing a win to keep pace for the NFC North crown. The Lions face a New York secondary decimated by injuries, with starting cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion) both ruled out, joining Greg Newsome II on injured reserve. Furthermore, the Giants are without starting guard Jon Runyan Jr. (knee), leaving young quarterback J.J. McCarthy vulnerable against a Detroit defensive front that leads the NFL with 52 sacks. Detroit won the previous meeting between these teams 34-27, and New York's compromised secondary will struggle to contain the Lions' balanced offensive attack. For this pick to cover, Detroit's defensive front must disrupt McCarthy early to set up short fields and allow the Lions to pull away by more than a touchdown.",
-          "awayRecord": "8-5-1",
-          "homeRecord": "11-3",
-          "startTime": "2026-12-29T01:15Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "New York Giants vs Detroit Lions",
-          "betType": "total",
-          "pick": "Under 50.5",
-          "odds": "-108",
-          "confidence": "medium",
-          "rationale": "A total of 50.5 represents a high scoring expectation for a primetime matchup where New York's offensive efficiency is severely compromised. The Giants average just 22.4 points per game and will be without key receiver Darnell Mooney (knee) and starting interior lineman Jon Runyan Jr. (knee). Detroit's offense is also dealing with key injuries, as All-Pro receiver Amon-Ra St. Brown is listed as questionable with cracked ribs and running back Isiah Pacheco is nursing an ankle injury. New York relies heavily on a ground game with Cam Skattebo and Tyrone Tracy Jr., which helps bleed the clock and lengthen possessions. For the under to cash, Detroit must sustain methodical drives on the ground while their pass rush prevents the Giants from sustaining sustained drives into the end zone.",
-          "awayRecord": "8-5-1",
-          "homeRecord": "11-3",
-          "startTime": "2026-12-29T01:15Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "New York Giants vs Detroit Lions",
-          "betType": "prop",
-          "pick": "Jared Goff Over 255.5 passing yards",
-          "odds": "-115",
-          "confidence": "high",
-          "rationale": "Lions quarterback Jared Goff enters Monday night fully healthy and averaging 267.1 passing yards per game with 3,740 yards through 14 contests. Goff gets a dream matchup against a New York secondary missing starting boundary cornerbacks Paulson Adebo and Deonte Banks. Operating indoors at Ford Field, where Goff commands one of the NFL's top-rated passing offenses, Detroit's pass protection will allow him time to dissect New York's backup defensive backs. Even with Amon-Ra St. Brown battling cracked ribs, Detroit's perimeter threats and tight ends create massive separation advantages against New York's depth coverage. For this prop to clear, Goff needs to exploit single coverage on intermediate routes and push past 256 passing yards before Detroit shifts into run-heavy clock killing.",
-          "propPlayer": "Jared Goff",
-          "propTeam": "Detroit Lions",
-          "awayRecord": "8-5-1",
-          "homeRecord": "11-3",
-          "startTime": "2026-12-29T01:15Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "New York Giants vs Detroit Lions",
-          "betType": "prop",
-          "pick": "Malik Nabers Over 68.5 receiving yards",
           "odds": "-135",
-          "confidence": "medium",
-          "rationale": "Malik Nabers has established himself as the focal point of the Giants' passing offense, catching 84 passes for 1,011 yards and averaging over 75 receiving yards per game with J.J. McCarthy under center. With complementary receiver Darnell Mooney ruled out due to a knee injury, Nabers will command an enormous target share against a Detroit defense that surrenders 237.5 passing yards per contest. Detroit has allowed an opposing wide receiver to eclipse 85 receiving yards in each of their last four games. Facing a game script where the Giants are touchdown underdogs on the road, McCarthy will have to rely on Nabers heavily to move the chains. For this prop to hit, Nabers must haul in 5 to 7 receptions and generate yardage after the catch on downfield and intermediate concepts.",
-          "propPlayer": "Malik Nabers",
-          "propTeam": "New York Giants",
-          "awayRecord": "8-5-1",
-          "homeRecord": "11-3",
-          "startTime": "2026-12-29T01:15Z",
+          "confidence": "high",
+          "rationale": "Tampa Bay enters this contest on a four-game losing streak and is depleted by forward injuries, with Yanni Gourde, Emil Lilleberg, Conor Geekie, and Sam O'Reilly ruled out. Furthermore, top scorers Jake Guentzel and Brandon Hagel are nursing day-to-day ailments, contributing to the Lightning averaging just 2.5 goals per game over their last 10 games. Nashville brings one of the league's sturdiest road defensive structures, sporting an 11-4-4 record away from home while conceding only 3.1 goals per game. The market has steadily steamed the total toward the Under, driving odds to -135 at 6.5. This pick hits if Nashville neutralizes Tampa's shorthanded offensive attack and limits high-danger rush chances below a seven-goal ceiling.",
+          "awayRecord": "20-10-9",
+          "homeRecord": "20-14-5",
+          "startTime": "2026-12-30T00:00Z",
           "awayLast5": [
             "W",
             "W",
             "L",
-            "L",
-            "W"
+            "W",
+            "L"
           ],
           "homeLast5": [
             "W",
             "L",
-            "W",
-            "W",
-            "W"
+            "L",
+            "L",
+            "L"
           ]
         },
         {
-          "game": "New York Giants vs Detroit Lions",
-          "betType": "prop",
-          "pick": "Jahmyr Gibbs Over 102.5 rushing yards",
-          "odds": "-114",
+          "game": "Carolina Hurricanes vs Pittsburgh Penguins",
+          "betType": "spread",
+          "pick": "Carolina Hurricanes -1.5",
+          "odds": "+114",
           "confidence": "medium",
-          "rationale": "Jahmyr Gibbs is having an exceptional campaign, leading the NFL with 1,470 rushing yards, 19 rushing touchdowns, and 2,031 yards from scrimmage. Gibbs is coming off a 133-yard rushing performance against Minnesota in Week 15 and has cleared 102.5 rushing yards in six of his past nine games. The Giants' run defense ranks 24th in the league, giving up 123.7 rushing yards per contest and allowing over 135 ground yards in three of their last four outings. With backfield mate Isiah Pacheco questionable with an ankle injury and receiver Amon-Ra St. Brown playing hurt, Detroit will rely heavily on Gibbs as their offensive centerpiece. For this bet to cash, Gibbs needs roughly 18 to 22 carries to exploit New York's front and break off multiple chunk runs in positive game script.",
-          "propPlayer": "Jahmyr Gibbs",
-          "propTeam": "Detroit Lions",
-          "awayRecord": "8-5-1",
-          "homeRecord": "11-3",
-          "startTime": "2026-12-29T01:15Z",
+          "rationale": "The Metropolitan Division-leading Hurricanes (29-6-3) are playing dominant hockey, having dismantled this same Pittsburgh team 8-2 on December 26 before cruising to a 6-2 victory over Tampa Bay. Pittsburgh (15-20-3) has surrendered 16 goals across its past three games and is missing key center Evgeni Malkin due to an upper-body injury. Carolina's relentless attack averages 4.1 goals per game and has routinely exposed Pittsburgh's vulnerable defensive pairings this season. Although the Hurricanes are on the second night of a back-to-back with backup netminder Brandon Bussi projected to start, the puck line at +114 provides exceptional plus-money value. Carolina needs to establish sustained forechecking pressure and pull away by two or more goals against a reeling Penguins squad.",
+          "awayRecord": "29-6-3",
+          "homeRecord": "15-20-3",
+          "startTime": "2026-12-30T00:00Z",
           "awayLast5": [
-            "W",
+            "L",
             "W",
             "L",
-            "L",
+            "W",
             "W"
           ],
           "homeLast5": [
             "W",
             "L",
             "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Toronto Maple Leafs vs Anaheim Ducks",
+          "betType": "moneyline",
+          "pick": "Anaheim Ducks",
+          "odds": "-118",
+          "confidence": "medium",
+          "rationale": "The Toronto Maple Leafs are struggling mightily, dropping seven consecutive road games and going 1-10 in their last 11 games overall to fall to 12-21-7. Toronto's offense has stalled, scoring two goals or fewer in five of their last six games while giving up 3.35 goals against per contest. Conversely, Anaheim (19-18-3) has been rolling at Honda Center, winning five consecutive home games while scoring 22 goals, sparked by Cutter Gauthier's 31 goals on the campaign. The Ducks already beat Toronto 4-3 on the road on December 13 and hold an edge in special teams execution. Backing Anaheim at -118 requires the Ducks to exploit Toronto's defensive lapses and close out another home victory.",
+          "awayRecord": "12-21-7",
+          "homeRecord": "19-18-3",
+          "startTime": "2026-12-30T03:00Z",
+          "awayLast5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "L",
             "W",
             "W"
           ]
@@ -402,26 +266,59 @@
       "sport": "NCAAF",
       "picks": [
         {
-          "game": "Duke Blue Devils vs Arizona Wildcats",
+          "game": "Oklahoma State Cowboys vs Clemson Tigers",
           "betType": "total",
-          "pick": "Under 50.5",
-          "odds": "-108",
+          "pick": "Under 49.5",
+          "odds": "-106",
           "confidence": "medium",
-          "rationale": "Duke faces significant offensive disruption following hand surgery to starting quarterback Walker Eget, thrusting redshirt freshman Dan Mahan into his first collegiate start. To protect their young passer, head coach Manny Diaz and the Blue Devils will lean heavily on running back Nate Sheppard to control possession and shorten the game on the ground. Defensively, Duke has been exceptional all year, ranking 11th nationally in scoring defense at just 17.0 points per game allowed and conceding only 114.8 rushing yards per contest. While Arizona quarterback Noah Fifita leads a potent passing attack, Duke's top-30 total defense is well-equipped to limit explosive plays and stall drives inside the red zone. With a run-heavy Duke game script draining the clock and struggling for touchdowns, this matchup sets up to stay well below the 50.5 total.",
-          "awayRecord": "7-5",
-          "homeRecord": "9-3",
-          "startTime": "2026-12-28T22:00Z"
+          "rationale": "The Pop-Tarts Bowl features dramatic quarterback attrition that significantly suppresses both passing attacks. Oklahoma State must cope without star quarterback Drew Mestemaker (3,926 yards, 34 touchdowns), who opted out for the NFL Draft, thrusting true freshman Broderick Vehrs into his first career collegiate start. Clemson is down to third-string quarterback Trent Pearman following Tait Reynolds' meniscus injury and Christopher Vizzina's transfer portal entry, while also missing starting left tackle Brayden Jacobs and running back Jarvis Green. Sharp action has driven the total down from an opening 51.5 to 49.5 as both coaching staffs will likely emphasize clock-chewing run schemes with Caleb Hawkins and Gideon Davidson. For this pick to hit, both defenses must control the line of scrimmage on early downs and prevent explosive chunk plays from backup signal-callers.",
+          "awayRecord": "8-4",
+          "homeRecord": "8-4",
+          "startTime": "2026-12-29T22:30Z"
         },
         {
-          "game": "Duke Blue Devils vs Arizona Wildcats",
-          "betType": "spread",
-          "pick": "Arizona Wildcats -12.5",
-          "odds": "-110",
+          "game": "East Carolina Pirates vs South Carolina Gamecocks",
+          "betType": "total",
+          "pick": "Under 47.5",
+          "odds": "-115",
           "confidence": "medium",
-          "rationale": "Heavy sharp action has steamed Arizona across multiple key thresholds from an opening spread of -5.5 up to -12.5 after Duke starting quarterback Walker Eget was ruled out due to hand surgery. The Wildcats enter San Diego with strong motivation, seeking Brent Brennan's first bowl victory and the program's fifth 10-win season in star quarterback Noah Fifita's final collegiate appearance. In contrast, the Blue Devils stumbled down the stretch with three consecutive losses to end the regular season and now must rely on inexperienced redshirt freshman Dan Mahan against an aggressive Arizona front. Although Duke's defense remains disciplined, a one-dimensional offense unable to generate consistent passing will repeatedly surrender short fields. Expect Fifita and Arizona's perimeter talent to steadily pull away in the second half and cover the 12.5-point margin.",
+          "rationale": "Both offenses enter the Birmingham Bowl disrupted by departures, opt-outs, and coordinator turnover. East Carolina lost starting quarterback Emory Williams to the transfer portal and operates under interim playcallers after both coordinators departed, leaving Mitch Griffis to start. South Carolina will be without wide receiver Mazeo Bennett Jr. and running back Matt Fuller, limiting LaNorris Sellers' weapons against an ECU front that leads the FBS with 8.8 tackles for loss per game. The Gamecocks averaged just 17 points over their regular-season finale against Clemson, and sharp money has held this total firmly below 48 points. As long as neither side gives away short fields via special-teams miscues, this matchup projects as a sluggish, low-scoring battle that finishes well under 47.5.",
           "awayRecord": "7-5",
-          "homeRecord": "9-3",
-          "startTime": "2026-12-28T22:00Z"
+          "homeRecord": "6-6",
+          "startTime": "2026-12-29T19:00Z"
+        },
+        {
+          "game": "Oklahoma State Cowboys vs Clemson Tigers",
+          "betType": "spread",
+          "pick": "Clemson Tigers -2.5",
+          "odds": "-122",
+          "confidence": "high",
+          "rationale": "Oklahoma State faces a daunting situational handicap after losing offensive focal point Drew Mestemaker to NFL Draft preparation and seeing both coordinators take jobs elsewhere. True freshman Broderick Vehrs has attempted only 16 collegiate passes and now makes his first career start against a disciplined Dabo Swinney defense. Clemson quarterback Trent Pearman already proved capable down the stretch, leading the Tigers to back-to-back upset wins over Duke and South Carolina to cap an 8-4 regular season. Sharp market support flipped this line from an early pick'em out to Clemson -2.5 due to the severe disparity in quarterback experience. Clemson will cover this short spread if their defensive front contains running back Caleb Hawkins and forces Vehrs into obvious passing situations.",
+          "awayRecord": "8-4",
+          "homeRecord": "8-4",
+          "startTime": "2026-12-29T22:30Z"
+        },
+        {
+          "game": "East Carolina Pirates vs South Carolina Gamecocks",
+          "betType": "spread",
+          "pick": "East Carolina Pirates +13.5",
+          "odds": "+100",
+          "confidence": "medium",
+          "rationale": "South Carolina enters the postseason in an uninspiring spot after dropping their final three regular-season contests to finish at 6-6. The Gamecocks are severely depleted along their defensive front and secondary, with star pass rusher Dylan Stewart, defensive back Vicari Swain, and offensive tackle Jacarrius Peak among those opting out. East Carolina closed its season with four wins in its last five outings and brings postseason motivation as it searches for a third consecutive bowl victory. Market movement has shown buyback on the underdog, pushing the spread down from an opening +15 to +13.5 at plus-money value. East Carolina covers this generous two-touchdown cushion by leaning on their AAC-best rush defense (135.5 yards allowed per game) to keep South Carolina within striking distance.",
+          "awayRecord": "7-5",
+          "homeRecord": "6-6",
+          "startTime": "2026-12-29T19:00Z"
+        },
+        {
+          "game": "Houston Cougars vs Oregon Ducks",
+          "betType": "total",
+          "pick": "Over 61.5",
+          "odds": "-106",
+          "confidence": "medium",
+          "rationale": "The Alamo Bowl inside the Alamodome provides ideal indoor conditions for two high-powered offenses that average over 34 points per game. Houston ranks eighth nationally in total offense (478.3 yards per game) and leads the nation with a 56.1% third-down conversion rate behind dynamic quarterback Keisean Henderson and rusher Makhi Hughes. Oregon's offense remains potent with Dylan Raiola under center, having posted 2,143 yards and 17 passing touchdowns during his eight starts. The Ducks' defense will be missing key defensive personnel including edge rusher Teitum Tuioti, while Houston's defense showed vulnerability late in the year against pass-heavy attacks. This game sails over 61.5 points if both offenses exploit matchup advantages on the fast turf and avoid stalling inside the red zone.",
+          "awayRecord": "9-3",
+          "homeRecord": "8-4",
+          "startTime": "2026-12-30T02:00Z"
         }
       ]
     },
@@ -429,37 +326,37 @@
       "sport": "NCAAB",
       "picks": [
         {
-          "game": "Mississippi Valley State Delta Devils @ Texas Tech Red Raiders",
+          "game": "Virginia Cavaliers vs Clemson Tigers",
           "betType": "total",
-          "pick": "Under 133.5",
-          "odds": "-115",
-          "confidence": "medium",
-          "rationale": "Texas Tech enters this nonconference finale severely compromised in the frontcourt with consensus All-American forward JT Toppin (21.8 PPG, 10.8 RPG) sidelined indefinitely following a setback in his knee rehab. Without Toppin's low-post scoring gravity, Grant McCasland's offense ground to a halt against Duke, managing just 48 points on 32% shooting. Mississippi Valley State is winless at 0-12, shooting a dismal 37.4% from the field while playing near the bottom of Division I in offensive efficiency. The market reflects this slog, as sharp action drove the opening total down from 135.5 to 133.5. With McCasland prioritizing defensive execution and pacing ahead of the Big 12 opener against Cincinnati, Texas Tech will control possessions and keep this game comfortably under the number.",
-          "awayRecord": "0-12",
-          "homeRecord": "9-3",
-          "startTime": "2026-12-29T00:30Z"
-        },
-        {
-          "game": "Incarnate Word Cardinals @ Arizona Wildcats",
-          "betType": "total",
-          "pick": "Under 153.5",
+          "pick": "Under 141.5",
           "odds": "-113",
           "confidence": "medium",
-          "rationale": "Arizona head coach Tommy Lloyd is managing the workload of star sophomore Ivan Kharchenkov (20.0 PPG, 7.2 RPG, 5.1 APG), who missed the last two contests with a foot injury and is expected to be rested ahead of Saturday's Big 12 opener at Iowa State. The Cardinals have been suffocated by elite competition this year, generating just 35 points against Texas Tech and 55 against Gonzaga. Incarnate Word averages only 60.9 PPG on the road and faces a daunting interior obstacle against 7-foot-2 Motiejus Krivas, who ranks fifth nationally with 36 blocked shots. Once Arizona secures an insurmountable second-half cushion, Lloyd will pull his starters, leading to an extended bench run and prolonged possessions that preserve the under.",
-          "awayRecord": "2-12",
-          "homeRecord": "11-2",
-          "startTime": "2026-12-29T02:00Z"
+          "rationale": "Virginia enters this ACC matchup boasting an elite defense that allows just 63.8 points per game on the season and has surrendered only 51.7 points per contest over its last three games. Clemson's offense is struggling mightily, having scored 66 or fewer points in four of its last five games while averaging 59.3 points in its last six, compounded by season-ending ACL injuries to Zac Foster and Carter Welling. The Under is 6-0 across Virginia's last six games, and Clemson's last five contests have averaged an anemic 119.6 total combined points. With sharp money taking the Under despite the public pushing the opening line of 138.5 up to 141.5, market indicators strongly support a low-scoring grinder. For this pick to hit, Virginia's slow half-court tempo and Johann Grunloh's rim protection must keep Clemson under 65 points.",
+          "awayRecord": "12-1",
+          "homeRecord": "7-7",
+          "startTime": "2026-12-29T17:00Z"
         },
         {
-          "game": "Washington State Cougars @ LSU Tigers",
+          "game": "Texas A&M-Corpus Christi Islanders vs Houston Cougars",
+          "betType": "total",
+          "pick": "Under 138.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Houston's signature lockdown defense allows just 49.3 points per game at the Fertitta Center, anchoring one of the most suffocating, slow-paced half-court units in the nation. The Islanders have historically struggled to generate offense against Houston, scoring just 51 and 50 points in their previous two matchups which both finished comfortably under this number. Furthermore, Cougars scoring leader Mercy Miller is nursing a minor ankle issue, leading Kelvin Sampson to likely rotate bench reserves once a commanding lead is established. Market tracking indicates that all reported sharp dollars on the total are heavily backing the Under as the line sits steady at 138.5. The bet cashes easily if Houston controls the tempo and stifles Texas A&M-Corpus Christi into another sub-55-point performance.",
+          "awayRecord": "7-6",
+          "homeRecord": "12-1",
+          "startTime": "2026-12-29T19:00Z"
+        },
+        {
+          "game": "San Diego State Aztecs vs UCLA Bruins",
           "betType": "spread",
-          "pick": "LSU Tigers -19.5",
-          "odds": "-111",
-          "confidence": "high",
-          "rationale": "No. 4 ranked LSU is rolling at 12-0 with an undefeated 10-0 home mark, boasting an impressive +21.2 average scoring margin and the nation's 10th-ranked scoring attack (90.7 PPG). Washington State sits at 6-9 overall, 3-6 away from home, and must make a cross-country trek to Baton Rouge after struggling to generate offense against mid-major opposition. Led by Donovan Dent (15.9 PPG, 8.5 APG) and physical forward Mo Dioubate (15 points, 12 rebounds last game), LSU possesses massive advantages in transition efficiency and rim protection (6.4 blocks per game). Washington State coughs up 15.5 turnovers per contest, which plays directly into LSU's relentless transition attack. Expect the Tigers to dictate tempo early and pull away for a blowout victory exceeding 20 points.",
-          "awayRecord": "6-9",
-          "homeRecord": "12-0",
-          "startTime": "2026-12-29T01:00Z",
+          "pick": "San Diego State Aztecs +9.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "San Diego State enters Pauley Pavilion riding a four-game winning streak and has covered the spread in five straight contests, backed by an elite defense allowing only 65.7 points over its last 10 games. Head-to-head history supports the Aztecs in competitive spots, as Brian Dutcher's program has defeated Mick Cronin's Bruins straight up in each of their last two meetings. While UCLA is 12-1 and undefeated at home, Cronin-coached squads have historically struggled to cover massive numbers against high-caliber defensive opponents with tournament pedigrees. The spread opened at +9.5 and has seen steady backing from dog-oriented sharps respecting San Diego State's physical interior presence. This cover cashes as long as SDSU's Tae Simmons and Latrell Davis score timely baskets while limiting UCLA's transition fast-break opportunities.",
+          "awayRecord": "10-2",
+          "homeRecord": "12-1",
+          "startTime": "2026-12-30T03:00Z",
           "homeLast5": [
             "W",
             "W",
@@ -469,84 +366,84 @@
           ]
         },
         {
-          "game": "Jackson State Tigers @ Ole Miss Rebels",
+          "game": "NC State Wolfpack vs Miami Hurricanes",
           "betType": "total",
-          "pick": "Under 139.5",
-          "odds": "-108",
+          "pick": "Over 153.5",
+          "odds": "-110",
           "confidence": "medium",
-          "rationale": "Chris Beard's No. 19 Rebels boast one of the country's stingiest defenses, holding opponents to low-percentage looks and limiting Southern Miss to just 56 points in their last outing. Jackson State has dropped eight consecutive games and historically struggles to generate offense in Oxford, having mustered only 45 points in their previous head-to-head meeting against Ole Miss. While Ole Miss has scored 80+ points against lesser competition, Beard prefers to bleed clock and emphasize half-court execution when holding commanding second-half leads. The only volatility comes from Jackson State turnovers fueling quick Rebel transition buckets, but Jackson State's projected sub-50 point floor makes Under 139.5 the sharp side.",
-          "awayRecord": "2-11",
-          "homeRecord": "12-1",
-          "startTime": "2026-12-29T00:00Z"
+          "rationale": "NC State has been one of the most consistent Over bets in college basketball, with the Over hitting in 24 of the Wolfpack's last 29 games and going 6-0-1 in their last seven as road underdogs. Miami brings an electric home offense into this ACC opener, averaging over 82 points per contest at the Watsco Center during an active six-game home winning streak. Recent history between these programs features high-octane battles, evidenced by their 77-76 thriller that produced 153 total points. Sharp money has driven strong support for the Over, as NC State's top-tier transition frequency matches up against a Miami squad shooting efficiently from deep. The Over will hit as long as both perimeter attacks maintain their regular scoring rhythms and capitalize on free-throw opportunities late.",
+          "awayRecord": "10-4",
+          "homeRecord": "11-3",
+          "startTime": "2026-12-30T01:00Z"
         },
         {
-          "game": "Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats",
-          "betType": "spread",
-          "pick": "Gardner-Webb Runnin' Bulldogs +30.5",
-          "odds": "-111",
+          "game": "Seattle U Redhawks vs Illinois Fighting Illini",
+          "betType": "total",
+          "pick": "Under 167.5",
+          "odds": "-105",
           "confidence": "medium",
-          "rationale": "Covering more than 30 points in college basketball requires sustained 40-minute intensity that Kentucky simply does not need to expend ahead of their SEC schedule tipping off later this week. Mark Pope's Wildcats have had lapses against lesser teams, notably trailing Sacred Heart 42-34 at halftime on December 22 before recovering to win. Gardner-Webb comes in having covered in three of its last five games against top-tier opponents, and analytical models show value on the Bulldogs getting over 30 points. While Kentucky will win easily, a mid-game defensive lull and deep bench substitutions over the final 10 minutes should leave the back door wide open for Gardner-Webb to cover +30.5.",
-          "awayRecord": "4-10",
-          "homeRecord": "10-3",
-          "startTime": "2026-12-29T00:00Z"
+          "rationale": "A total set at 167.5 represents an exceptionally high bar that prices in nearly flawless offensive execution from both teams over 40 minutes. While No. 1 Illinois averages an impressive 106.6 points per game, Seattle U enters with the nation's second-ranked road defensive efficiency and allows only 63.0 points per contest. Chris Victor's Redhawks play a disciplined, low-turnover style that will deliberately slow down possessions and restrict Illinois' transition run-outs. Dimers' predictive model and line tracking identify substantial edge on Under 167.5, projecting a final combined tally closer to 162 points. This pick hits if Seattle's defensive rebounding limits second-chance putbacks and prevents Illinois from reaching the triple-digit threshold.",
+          "awayRecord": "11-3",
+          "homeRecord": "11-1",
+          "startTime": "2026-12-30T00:00Z"
         }
       ]
     }
   ],
   "playerProps": [
     {
-      "player": "Brandin Podziemski",
-      "team": "Golden State Warriors",
-      "game": "Golden State Warriors vs Phoenix Suns",
+      "player": "Desmond Bane",
+      "team": "Orlando Magic",
+      "game": "Orlando Magic vs Charlotte Hornets",
       "propType": "points",
-      "pick": "Brandin Podziemski Over 17.5 Points",
+      "pick": "Desmond Bane Over 21.5 Points",
+      "odds": "-115",
+      "confidence": "high",
+      "rationale": "With Paolo Banchero and Franz Wagner both sidelined due to ankle sprains, Orlando's offense runs entirely through Desmond Bane as the primary scoring option. Bane has scored 22 or more points in four of his last five games, including a 28-point performance against this same Charlotte defense last week. In an expanded role demanding 18-22 field goal attempts, Bane should easily clear this scoring threshold.",
+      "caution": null
+    },
+    {
+      "player": "Andrew Nembhard",
+      "team": "Indiana Pacers",
+      "game": "LA Clippers vs Indiana Pacers",
+      "propType": "assists",
+      "pick": "Andrew Nembhard Over 6.5 Assists",
+      "odds": "-115",
+      "confidence": "high",
+      "rationale": "With Tyrese Haliburton ruled out indefinitely due to a left hamstring strain, Andrew Nembhard commands full playmaking duties as the Pacers' primary floor general. Over his last 20 games, Nembhard is averaging 6.7 assists and logs 32-35 minutes whenever Haliburton sits. He draws an ideal matchup against a struggling 6-25 Clippers squad that ranks poorly in transition defense and perimeter containment.",
+      "caution": null
+    },
+    {
+      "player": "Dyson Daniels",
+      "team": "Atlanta Hawks",
+      "game": "Chicago Bulls vs Atlanta Hawks",
+      "propType": "rebounds",
+      "pick": "Dyson Daniels Over 7.5 Rebounds",
       "odds": "-110",
       "confidence": "high",
-      "rationale": "Stephen Curry has been ruled out with a knee injury alongside Draymond Green, Al Horford, and De'Anthony Melton on the second leg of a back-to-back. With Golden State missing its top primary ball-handlers and creators, Podziemski steps into unquestioned lead guard usage and 35+ minute volume. In 12 games without Curry this season, Podziemski is averaging 17.7 points and has regularly eclipsed this mark. Facing a Phoenix perimeter defense missing primary wing stopper Dillon Brooks, Podziemski is primed for high-volume scoring.",
+      "rationale": "Atlanta remains without primary forward Jalen Johnson due to an ankle sprain, which vacates significant rebounding opportunities across the frontcourt. Daniels leads the Hawks with 8.4 rebounds per game this season and will log heavy minutes at multiple positions. Facing a Chicago team that allows 118.7 points per game and plays at a fast tempo, Daniels has ample rebound opportunities.",
       "caution": null
     },
     {
-      "player": "Yaxel Lendeborg",
-      "team": "Golden State Warriors",
-      "game": "Golden State Warriors vs Phoenix Suns",
+      "player": "Stephon Castle",
+      "team": "San Antonio Spurs",
+      "game": "San Antonio Spurs vs Memphis Grizzlies",
       "propType": "assists",
-      "pick": "Yaxel Lendeborg Over 5.5 Assists",
-      "odds": "+115",
-      "confidence": "medium",
-      "rationale": "With Stephen Curry and Draymond Green both sidelined, Golden State loses its top two playmaking hubs and must redirect offense through frontcourt connectors. Lendeborg's minutes and on-ball creation responsibilities spike significantly when Green is inactive. He is tasked with orchestrating the Warriors' short-roll and secondary motion against Phoenix. The matchup is further softened with Suns perimeter defender Dillon Brooks ruled out, providing Lendeborg clean passing lanes to clear 5.5 assists at plus money.",
-      "caution": null
-    },
-    {
-      "player": "Immanuel Quickley",
-      "team": "Toronto Raptors",
-      "game": "New Orleans Pelicans vs Toronto Raptors",
-      "propType": "threes",
-      "pick": "Immanuel Quickley Over 2.5 Threes",
-      "odds": "-139",
+      "pick": "Stephon Castle Over 6.5 Assists",
+      "odds": "-115",
       "confidence": "high",
-      "rationale": "Toronto remains without primary initiators Scottie Barnes and Kawhi Leonard, leaving Quickley as the undisputed engine of the offense. Quickley regularly fires 8 to 10 attempts from deep when Barnes sits, having hit at least three triples in three of his last five games. New Orleans allows high three-point attempt rates and ranks 29th against shooting guards and 20th against point guards. Bouncing back from a rare cold night against Orlando, Quickley should see elite volume against the Pelicans' soft perimeter defense.",
+      "rationale": "Starting point guard De'Aaron Fox is out with a hamstring strain, shifting primary ball-handling and playmaking duties directly to Stephon Castle. Over his last 20 games, Castle has averaged 7.5 assists per game while running San Antonio's high-efficiency offense. Against a Memphis defense missing several perimeter contributors, Castle should comfortably distribute 7 or more helpers.",
       "caution": null
     },
     {
-      "player": "Zion Williamson",
-      "team": "New Orleans Pelicans",
-      "game": "New Orleans Pelicans vs Toronto Raptors",
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "game": "Miami Heat vs Dallas Mavericks",
       "propType": "points",
-      "pick": "Zion Williamson Over 22.5 Points",
-      "odds": "-112",
+      "pick": "Cooper Flagg Over 26.5 Points",
+      "odds": "-115",
       "confidence": "high",
-      "rationale": "Williamson enters this matchup averaging 23.7 points over his last 11 games and has cleared 22.5 points in 17 of 29 contests this season. Toronto is severely thinned along the frontline with Scottie Barnes, Kawhi Leonard, and Trayce Jackson-Davis all sidelined. The Raptors rank 29th in opponent field goal percentage and have no interior wing capable of stopping Williamson's penetration. With New Orleans carrying a clean injury report and leaning on Zion's scoring, this matchup presents a clear ceiling game.",
-      "caution": null
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "Denver Nuggets",
-      "game": "Minnesota Timberwolves vs Denver Nuggets",
-      "propType": "assists",
-      "pick": "Nikola Jokic Over 9.5 Assists",
-      "odds": "+110",
-      "confidence": "high",
-      "rationale": "Denver hosts Minnesota on the second half of a back-to-back, facing a Timberwolves squad missing Anthony Edwards and key defensive depth. With DeMar DeRozan and Rui Hachimura sidelined for Denver, Jokic's playmaking role becomes even more centralized around cutters like Jamal Murray and Christian Braun. Jokic averages 9.3 assists per game over his last 20 outings and frequently exceeds double-digit assists against Minnesota's drop coverage. Without Edwards to contest passing angles, Jokic provides strong plus-money value to reach 10+ assists.",
+      "rationale": "Dallas is without Kyrie Irving due to knee management and P.J. Washington due to a finger injury, leaving Cooper Flagg as the undisputed focal point of the offense. Flagg is already averaging 27.6 points per game and experiences an elite usage spike in games without Irving. With projected volume exceeding 20 field goal attempts and 36+ minutes of action, Flagg is poised for a big scoring night.",
       "caution": null
     }
   ]

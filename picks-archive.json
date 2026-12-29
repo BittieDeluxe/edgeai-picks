@@ -1,5 +1,300 @@
 [
   {
+    "date": "2026-12-28",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "New Orleans Pelicans vs Toronto Raptors",
+            "betType": "total",
+            "pick": "Under 223.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "New Orleans Pelicans 95, Toronto Raptors 108"
+          },
+          {
+            "game": "Golden State Warriors vs Phoenix Suns",
+            "betType": "spread",
+            "pick": "Phoenix Suns -9.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Golden State Warriors 107, Phoenix Suns 110"
+          },
+          {
+            "game": "Golden State Warriors vs Phoenix Suns",
+            "betType": "total",
+            "pick": "Under 219.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Golden State Warriors 107, Phoenix Suns 110"
+          },
+          {
+            "game": "Minnesota Timberwolves vs Denver Nuggets",
+            "betType": "total",
+            "pick": "Under 229.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Minnesota Timberwolves 113, Denver Nuggets 101"
+          },
+          {
+            "game": "Cleveland Cavaliers vs Boston Celtics",
+            "betType": "spread",
+            "pick": "Boston Celtics -10.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Cleveland Cavaliers 120, Boston Celtics 134"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Edmonton Oilers vs Washington Capitals",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-125",
+            "confidence": "high",
+            "result": "W",
+            "score": "Edmonton Oilers 2, Washington Capitals 4"
+          },
+          {
+            "game": "Tampa Bay Lightning vs Carolina Hurricanes",
+            "betType": "spread",
+            "pick": "Carolina Hurricanes -1.5",
+            "odds": "+110",
+            "confidence": "high",
+            "result": "W",
+            "score": "Tampa Bay Lightning 2, Carolina Hurricanes 6"
+          },
+          {
+            "game": "Los Angeles Kings vs Vancouver Canucks",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-122",
+            "confidence": "high",
+            "result": "W",
+            "score": "Los Angeles Kings 3, Vancouver Canucks 2"
+          },
+          {
+            "game": "Detroit Red Wings vs Buffalo Sabres",
+            "betType": "moneyline",
+            "pick": "Buffalo Sabres",
+            "odds": "-130",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Detroit Red Wings 6, Buffalo Sabres 2"
+          },
+          {
+            "game": "Nashville Predators vs Florida Panthers",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-102",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Nashville Predators 2, Florida Panthers 3"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "New York Giants vs Detroit Lions",
+            "betType": "spread",
+            "pick": "Detroit Lions -7",
+            "odds": "-110",
+            "confidence": "high",
+            "result": "P",
+            "score": "New York Giants 10, Detroit Lions 17"
+          },
+          {
+            "game": "New York Giants vs Detroit Lions",
+            "betType": "total",
+            "pick": "Under 50.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "W",
+            "score": "New York Giants 10, Detroit Lions 17"
+          },
+          {
+            "game": "New York Giants vs Detroit Lions",
+            "betType": "prop",
+            "pick": "Jared Goff Over 255.5 passing yards",
+            "odds": "-115",
+            "confidence": "high",
+            "result": "W",
+            "score": "Jared Goff: 275 passing yards (line 255.5)"
+          },
+          {
+            "game": "New York Giants vs Detroit Lions",
+            "betType": "prop",
+            "pick": "Malik Nabers Over 68.5 receiving yards",
+            "odds": "-135",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Malik Nabers: 34 receiving yards (line 68.5)"
+          },
+          {
+            "game": "New York Giants vs Detroit Lions",
+            "betType": "prop",
+            "pick": "Jahmyr Gibbs Over 102.5 rushing yards",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Jahmyr Gibbs: 94 rushing yards (line 102.5)"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Duke Blue Devils vs Arizona Wildcats",
+            "betType": "total",
+            "pick": "Under 50.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Duke Blue Devils 14, Arizona Wildcats 24"
+          },
+          {
+            "game": "Duke Blue Devils vs Arizona Wildcats",
+            "betType": "spread",
+            "pick": "Arizona Wildcats -12.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Duke Blue Devils 14, Arizona Wildcats 24"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "Mississippi Valley State Delta Devils @ Texas Tech Red Raiders",
+            "betType": "total",
+            "pick": "Under 133.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Mississippi Valley State Delta Devils 55, Texas Tech Red Raiders 93"
+          },
+          {
+            "game": "Incarnate Word Cardinals @ Arizona Wildcats",
+            "betType": "total",
+            "pick": "Under 153.5",
+            "odds": "-113",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Incarnate Word Cardinals 61, Arizona Wildcats 91"
+          },
+          {
+            "game": "Washington State Cougars @ LSU Tigers",
+            "betType": "spread",
+            "pick": "LSU Tigers -19.5",
+            "odds": "-111",
+            "confidence": "high",
+            "result": "W",
+            "score": "Washington State Cougars 63, LSU Tigers 86"
+          },
+          {
+            "game": "Jackson State Tigers @ Ole Miss Rebels",
+            "betType": "total",
+            "pick": "Under 139.5",
+            "odds": "-108",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Jackson State Tigers 49, Ole Miss Rebels 94"
+          },
+          {
+            "game": "Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats",
+            "betType": "spread",
+            "pick": "Gardner-Webb Runnin' Bulldogs +30.5",
+            "odds": "-111",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Gardner-Webb Runnin' Bulldogs 60, Kentucky Wildcats 73"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Brandin Podziemski",
+        "team": "Golden State Warriors",
+        "game": "Golden State Warriors vs Phoenix Suns",
+        "propType": "points",
+        "pick": "Brandin Podziemski Over 17.5 Points",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "Stephen Curry has been ruled out with a knee injury alongside Draymond Green, Al Horford, and De'Anthony Melton on the second leg of a back-to-back. With Golden State missing its top primary ball-handlers and creators, Podziemski steps into unquestioned lead guard usage and 35+ minute volume. In 12 games without Curry this season, Podziemski is averaging 17.7 points and has regularly eclipsed this mark. Facing a Phoenix perimeter defense missing primary wing stopper Dillon Brooks, Podziemski is primed for high-volume scoring.",
+        "caution": null,
+        "result": "L",
+        "score": "Brandin Podziemski: 15 Points (line 17.5)"
+      },
+      {
+        "player": "Yaxel Lendeborg",
+        "team": "Golden State Warriors",
+        "game": "Golden State Warriors vs Phoenix Suns",
+        "propType": "assists",
+        "pick": "Yaxel Lendeborg Over 5.5 Assists",
+        "odds": "+115",
+        "confidence": "medium",
+        "rationale": "With Stephen Curry and Draymond Green both sidelined, Golden State loses its top two playmaking hubs and must redirect offense through frontcourt connectors. Lendeborg's minutes and on-ball creation responsibilities spike significantly when Green is inactive. He is tasked with orchestrating the Warriors' short-roll and secondary motion against Phoenix. The matchup is further softened with Suns perimeter defender Dillon Brooks ruled out, providing Lendeborg clean passing lanes to clear 5.5 assists at plus money.",
+        "caution": null,
+        "result": "L",
+        "score": "Yaxel Lendeborg: 4 Assists (line 5.5)"
+      },
+      {
+        "player": "Immanuel Quickley",
+        "team": "Toronto Raptors",
+        "game": "New Orleans Pelicans vs Toronto Raptors",
+        "propType": "threes",
+        "pick": "Immanuel Quickley Over 2.5 Threes",
+        "odds": "-139",
+        "confidence": "high",
+        "rationale": "Toronto remains without primary initiators Scottie Barnes and Kawhi Leonard, leaving Quickley as the undisputed engine of the offense. Quickley regularly fires 8 to 10 attempts from deep when Barnes sits, having hit at least three triples in three of his last five games. New Orleans allows high three-point attempt rates and ranks 29th against shooting guards and 20th against point guards. Bouncing back from a rare cold night against Orlando, Quickley should see elite volume against the Pelicans' soft perimeter defense.",
+        "caution": null,
+        "result": "W",
+        "score": "Immanuel Quickley: 3-8 Threes (line 2.5)"
+      },
+      {
+        "player": "Zion Williamson",
+        "team": "New Orleans Pelicans",
+        "game": "New Orleans Pelicans vs Toronto Raptors",
+        "propType": "points",
+        "pick": "Zion Williamson Over 22.5 Points",
+        "odds": "-112",
+        "confidence": "high",
+        "rationale": "Williamson enters this matchup averaging 23.7 points over his last 11 games and has cleared 22.5 points in 17 of 29 contests this season. Toronto is severely thinned along the frontline with Scottie Barnes, Kawhi Leonard, and Trayce Jackson-Davis all sidelined. The Raptors rank 29th in opponent field goal percentage and have no interior wing capable of stopping Williamson's penetration. With New Orleans carrying a clean injury report and leaning on Zion's scoring, this matchup presents a clear ceiling game.",
+        "caution": null,
+        "result": "L",
+        "score": "Zion Williamson: 12 Points (line 22.5)"
+      },
+      {
+        "player": "Nikola Jokic",
+        "team": "Denver Nuggets",
+        "game": "Minnesota Timberwolves vs Denver Nuggets",
+        "propType": "assists",
+        "pick": "Nikola Jokic Over 9.5 Assists",
+        "odds": "+110",
+        "confidence": "high",
+        "rationale": "Denver hosts Minnesota on the second half of a back-to-back, facing a Timberwolves squad missing Anthony Edwards and key defensive depth. With DeMar DeRozan and Rui Hachimura sidelined for Denver, Jokic's playmaking role becomes even more centralized around cutters like Jamal Murray and Christian Braun. Jokic averages 9.3 assists per game over his last 20 outings and frequently exceeds double-digit assists against Minnesota's drop coverage. Without Edwards to contest passing angles, Jokic provides strong plus-money value to reach 10+ assists.",
+        "caution": null,
+        "result": "L",
+        "score": "Nikola Jokic: 2 Assists (line 9.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "sports": [
       {
@@ -4839,185 +5134,6 @@
             "confidence": "high",
             "result": "W",
             "score": "Inter Miami CF 0, Columbus Crew 1"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-26",
-    "sports": [
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Philadelphia Eagles vs Dallas Cowboys",
-            "betType": "total",
-            "pick": "Under 49.5",
-            "odds": "-107",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Philadelphia Eagles 39, Dallas Cowboys 38"
-          },
-          {
-            "game": "Kansas City Chiefs vs Buffalo Bills",
-            "betType": "total",
-            "pick": "Under 45.5",
-            "odds": "-109",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Kansas City Chiefs 10, Buffalo Bills 13"
-          },
-          {
-            "game": "Philadelphia Eagles vs Dallas Cowboys",
-            "betType": "spread",
-            "pick": "Dallas Cowboys -8.5",
-            "odds": "-109",
-            "confidence": "high",
-            "result": "L",
-            "score": "Philadelphia Eagles 39, Dallas Cowboys 38"
-          },
-          {
-            "game": "Kansas City Chiefs vs Buffalo Bills",
-            "betType": "spread",
-            "pick": "Buffalo Bills -3",
-            "odds": "-101",
-            "confidence": "medium",
-            "result": "P",
-            "score": "Kansas City Chiefs 10, Buffalo Bills 13"
-          },
-          {
-            "game": "Kansas City Chiefs vs Buffalo Bills",
-            "betType": "moneyline",
-            "pick": "Kansas City Chiefs (+130)",
-            "odds": "+130",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Kansas City Chiefs 10, Buffalo Bills 13"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "TCU Horned Frogs @ Texas Tech Red Raiders",
-            "betType": "spread",
-            "pick": "Texas Tech Red Raiders -14",
-            "odds": "-108",
-            "confidence": "high",
-            "result": "W",
-            "score": "TCU Horned Frogs 27, Texas Tech Red Raiders 48"
-          },
-          {
-            "game": "TCU Horned Frogs @ Texas Tech Red Raiders",
-            "betType": "total",
-            "pick": "Over 46.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "TCU Horned Frogs 27, Texas Tech Red Raiders 48"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Tennessee Volunteers vs Iowa State Cyclones",
-            "betType": "total",
-            "pick": "Under 139.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Tennessee Volunteers 75, Iowa State Cyclones 64"
-          },
-          {
-            "game": "Baylor Bears vs Gonzaga Bulldogs",
-            "betType": "total",
-            "pick": "Under 153.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Baylor Bears 64, Gonzaga Bulldogs 72"
-          },
-          {
-            "game": "Utah State Aggies vs USC Trojans",
-            "betType": "total",
-            "pick": "Under 157.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "USC Trojans 74, Utah State Aggies 78"
-          },
-          {
-            "game": "Miami Hurricanes vs Michigan Wolverines",
-            "betType": "total",
-            "pick": "Under 159.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Miami Hurricanes 97, Michigan Wolverines 70"
-          },
-          {
-            "game": "Georgetown Hoyas vs Texas Longhorns",
-            "betType": "total",
-            "pick": "Under 153.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Georgetown Hoyas 83, Texas Longhorns 92"
-          }
-        ]
-      },
-      {
-        "sport": "UEL",
-        "picks": [
-          {
-            "game": "Real Sociedad @ Crystal Palace",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "+120",
-            "confidence": "high",
-            "result": "L",
-            "score": "Real Sociedad 1, Crystal Palace 2"
-          },
-          {
-            "game": "Lillestrom @ Lyon",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "+120",
-            "confidence": "high",
-            "result": "L",
-            "score": "Lillestrom 0, Lyon 0"
-          },
-          {
-            "game": "AZ Alkmaar @ Sparta Prague",
-            "betType": "total",
-            "pick": "Over 2.5",
-            "odds": "-145",
-            "confidence": "high",
-            "result": "W",
-            "score": "AZ Alkmaar 4, Sparta Prague 2"
-          },
-          {
-            "game": "Celtic @ Torreense",
-            "betType": "total",
-            "pick": "Over 3.5",
-            "odds": "+105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Celtic 2, Torreense 1"
-          },
-          {
-            "game": "AZ Alkmaar @ Sparta Prague",
-            "betType": "moneyline",
-            "pick": "AZ Alkmaar",
-            "odds": "+160",
-            "confidence": "medium",
-            "result": "W",
-            "score": "AZ Alkmaar 4, Sparta Prague 2"
           }
         ]
       }
