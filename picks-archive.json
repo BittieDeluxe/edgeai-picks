@@ -1,5 +1,277 @@
 [
   {
+    "date": "2026-12-30",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Boston Celtics vs Chicago Bulls",
+            "betType": "spread",
+            "pick": "Boston Celtics -11.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Boston Celtics 115, Chicago Bulls 100"
+          },
+          {
+            "game": "Houston Rockets vs Golden State Warriors",
+            "betType": "spread",
+            "pick": "Houston Rockets -8.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Houston Rockets 105, Golden State Warriors 106"
+          },
+          {
+            "game": "Washington Wizards vs Toronto Raptors",
+            "betType": "total",
+            "pick": "Under 217.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Washington Wizards 100, Toronto Raptors 113"
+          },
+          {
+            "game": "New Orleans Pelicans vs Detroit Pistons",
+            "betType": "total",
+            "pick": "Under 218.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "New Orleans Pelicans 97, Detroit Pistons 115"
+          },
+          {
+            "game": "New York Knicks vs Utah Jazz",
+            "betType": "total",
+            "pick": "Under 225.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New York Knicks 115, Utah Jazz 111"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Buffalo Sabres vs Florida Panthers",
+            "betType": "total",
+            "pick": "Over 6.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Buffalo Sabres 3, Florida Panthers 4"
+          },
+          {
+            "game": "Seattle Kraken vs Vancouver Canucks",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Seattle Kraken 1, Vancouver Canucks 3"
+          },
+          {
+            "game": "Toronto Maple Leafs vs Los Angeles Kings",
+            "betType": "spread",
+            "pick": "Los Angeles Kings -1.5",
+            "odds": "+150",
+            "confidence": "high",
+            "result": "L",
+            "score": "Toronto Maple Leafs 2, Los Angeles Kings 3"
+          },
+          {
+            "game": "Edmonton Oilers vs Boston Bruins",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-120",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Edmonton Oilers 4, Boston Bruins 1"
+          },
+          {
+            "game": "Washington Capitals vs New York Islanders",
+            "betType": "moneyline",
+            "pick": "Washington Capitals",
+            "odds": "-142",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Washington Capitals 4, New York Islanders 2"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+            "betType": "total",
+            "pick": "Under 44.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Penn State Nittany Lions 27, Kentucky Wildcats 20"
+          },
+          {
+            "game": "Miami Hurricanes @ Utah Utes",
+            "betType": "total",
+            "pick": "Under 62.5",
+            "odds": "-115",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Miami Hurricanes 18, Utah Utes 35"
+          },
+          {
+            "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+            "betType": "spread",
+            "pick": "Kentucky Wildcats -2.5",
+            "odds": "-116",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Penn State Nittany Lions 27, Kentucky Wildcats 20"
+          },
+          {
+            "game": "Miami Hurricanes @ Utah Utes",
+            "betType": "spread",
+            "pick": "Utah Utes -1.5",
+            "odds": "+100",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Miami Hurricanes 18, Utah Utes 35"
+          },
+          {
+            "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+            "betType": "moneyline",
+            "pick": "Kentucky Wildcats",
+            "odds": "-142",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Penn State Nittany Lions 27, Kentucky Wildcats 20"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "USC Trojans @ Purdue Boilermakers",
+            "betType": "spread",
+            "pick": "Purdue Boilermakers -2.5",
+            "odds": "-114",
+            "confidence": "high",
+            "result": "W",
+            "score": "USC Trojans 76, Purdue Boilermakers 81"
+          },
+          {
+            "game": "St. John's Red Storm @ Providence Friars",
+            "betType": "total",
+            "pick": "Under 153.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "St. John's Red Storm 58, Providence Friars 79"
+          },
+          {
+            "game": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
+            "betType": "total",
+            "pick": "Under 153.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Duke Blue Devils 80, Georgia Tech Yellow Jackets 60"
+          },
+          {
+            "game": "USC Trojans @ Purdue Boilermakers",
+            "betType": "total",
+            "pick": "Under 143.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "L",
+            "score": "USC Trojans 76, Purdue Boilermakers 81"
+          },
+          {
+            "game": "New Haven Chargers @ Nebraska Cornhuskers",
+            "betType": "total",
+            "pick": "Under 141.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New Haven Chargers 53, Nebraska Cornhuskers 93"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Cam Thomas",
+        "team": "Utah Jazz",
+        "game": "New York Knicks vs Utah Jazz",
+        "propType": "points",
+        "pick": "Cam Thomas Over 11.5 Points",
+        "odds": "-114",
+        "confidence": "high",
+        "rationale": "With rookie starter Darryn Peterson ruled out due to an adductor strain and Josh Green also sidelined, Thomas absorbs a significant scoring burden in the Utah backcourt. Over his last five games, Thomas has seen his playing time increase to 19.2 minutes per contest, averaging 15.2 points and scoring 16 or more in three consecutive games. He already produced 16 points against the Knicks in New York just a week ago. Facing a Knicks perimeter defense vulnerable to scoring guards, Thomas offers strong value to easily clear this depressed scoring total.",
+        "caution": null,
+        "result": "L",
+        "score": "Cam Thomas: 5 Points (line 11.5)"
+      },
+      {
+        "player": "Brandin Podziemski",
+        "team": "Golden State Warriors",
+        "game": "Houston Rockets vs Golden State Warriors",
+        "propType": "threes",
+        "pick": "Brandin Podziemski Over 2.5 Threes",
+        "odds": "+105",
+        "confidence": "high",
+        "rationale": "With Stephen Curry ruled out due to a knee injury and several rotational wings traded or sidelined, Podziemski steps into primary shooting volume on the perimeter. Over his last five outings, Podziemski has averaged 8.8 three-point attempts per game, up noticeably from his season baseline. Furthermore, he has made three or more triples in 11 of 15 home games at Chase Center this season. Houston is playing on zero days of rest on a back-to-back, giving Podziemski ample open perimeter looks to cash this plus-money prop.",
+        "caution": null,
+        "result": "W",
+        "score": "Brandin Podziemski: 6-11 Threes (line 2.5)"
+      },
+      {
+        "player": "Ace Bailey",
+        "team": "Utah Jazz",
+        "game": "New York Knicks vs Utah Jazz",
+        "propType": "points",
+        "pick": "Ace Bailey Over 13.5 Points",
+        "odds": "-104",
+        "confidence": "high",
+        "rationale": "Darryn Peterson's absence due to an adductor issue cements Bailey into massive volume, logging between 30 and 34 minutes per contest over Utah's recent stretch. Bailey has thrived with the extra usage, averaging 17.6 points per game this month while taking 13 shots per night across his past five games. He has cleared 13.5 points in four of his last five games, including a 22-point eruption against the Knicks in their previous meeting. With Jusuf Nurkic also out inside, Utah will rely heavily on Bailey's perimeter and midrange creation.",
+        "caution": null,
+        "result": "L",
+        "score": "Ace Bailey: 12 Points (line 13.5)"
+      },
+      {
+        "player": "Trae Young",
+        "team": "Washington Wizards",
+        "game": "Washington Wizards vs Toronto Raptors",
+        "propType": "assists",
+        "pick": "Trae Young Over 8.5 Assists",
+        "odds": "+113",
+        "confidence": "medium",
+        "rationale": "With Anthony Davis held out after being traded to Golden State, the Wizards' offense runs completely through Young as the lone primary engine. Young averages 9.1 assists on the season and has eclipsed this 8.5 threshold in 9 of his last 12 December games, including an 11-assist performance versus Toronto on December 22. The Raptors enter tonight without their top defenders, as both Scottie Barnes and Kawhi Leonard remain sidelined. Young's secure 34-plus minutes and high pick-and-roll frequency make plus-money odds on a line below his season average a sharp angle.",
+        "caution": "Washington's supporting cast could struggle to convert scoring chances with roster churn following the Anthony Davis trade.",
+        "result": "W",
+        "score": "Trae Young: 9 Assists (line 8.5)"
+      },
+      {
+        "player": "Reed Sheppard",
+        "team": "Houston Rockets",
+        "game": "Houston Rockets vs Golden State Warriors",
+        "propType": "points",
+        "pick": "Reed Sheppard Over 9.5 Points",
+        "odds": "-113",
+        "confidence": "medium",
+        "rationale": "Starting point guard Fred VanVleet is unlikely to play on the second night of a back-to-back, leaving a major void in Houston's guard rotation. In four games without VanVleet this season, Sheppard has stepped into extended ball-handling minutes and cleared 9.5 points in three of them. The Warriors are without Stephen Curry, severely compromising their perimeter defensive resistance. With Tari Eason also banged up, Sheppard is poised for 24-28 minutes of floor time and double-digit scoring opportunities.",
+        "caution": "Blowout risk exists with Golden State heavily depleted, which could limit fourth-quarter starter minutes.",
+        "result": "W",
+        "score": "Reed Sheppard: 15 Points (line 9.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "sports": [
       {
@@ -4930,212 +5202,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Queens University Royals 60, Houston Cougars 95"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-28",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "Philadelphia 76ers @ Houston Rockets",
-            "betType": "total",
-            "pick": "Over 219.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Philadelphia 76ers 93, Houston Rockets 131"
-          },
-          {
-            "game": "Oklahoma City Thunder @ Milwaukee Bucks",
-            "betType": "spread",
-            "pick": "Milwaukee Bucks +11.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Oklahoma City Thunder 111, Milwaukee Bucks 119"
-          },
-          {
-            "game": "Brooklyn Nets @ Charlotte Hornets",
-            "betType": "total",
-            "pick": "Under 212.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Brooklyn Nets 118, Charlotte Hornets 116"
-          },
-          {
-            "game": "Orlando Magic @ Washington Wizards",
-            "betType": "total",
-            "pick": "Under 218.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Orlando Magic 116, Washington Wizards 91"
-          },
-          {
-            "game": "Indiana Pacers @ Chicago Bulls",
-            "betType": "total",
-            "pick": "Under 232.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Indiana Pacers 107, Chicago Bulls 108"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Tampa Bay Lightning vs Florida Panthers",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "+110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Tampa Bay Lightning 2, Florida Panthers 1"
-          },
-          {
-            "game": "Utah Mammoth vs Dallas Stars",
-            "betType": "total",
-            "pick": "Over 5.5",
-            "odds": "-130",
-            "confidence": "high",
-            "result": "W",
-            "score": "Utah Mammoth 4, Dallas Stars 7"
-          },
-          {
-            "game": "Washington Capitals vs St. Louis Blues",
-            "betType": "moneyline",
-            "pick": "St. Louis Blues",
-            "odds": "-102",
-            "confidence": "high",
-            "result": "L",
-            "score": "Washington Capitals 4, St. Louis Blues 1"
-          },
-          {
-            "game": "Winnipeg Jets vs New Jersey Devils",
-            "betType": "spread",
-            "pick": "Winnipeg Jets +1.5",
-            "odds": "-162",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Winnipeg Jets 1, New Jersey Devils 2"
-          },
-          {
-            "game": "Toronto Maple Leafs vs Pittsburgh Penguins",
-            "betType": "total",
-            "pick": "Over 6.5",
-            "odds": "-135",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Toronto Maple Leafs 2, Pittsburgh Penguins 3"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAF",
-        "picks": [
-          {
-            "game": "SMU Mustangs @ Stanford Cardinal",
-            "betType": "total",
-            "pick": "Under 60.5",
-            "odds": "-112",
-            "confidence": "medium",
-            "result": "L",
-            "score": "SMU Mustangs 34, Stanford Cardinal 35"
-          },
-          {
-            "game": "Oklahoma Sooners @ Missouri Tigers",
-            "betType": "total",
-            "pick": "Under 41.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Oklahoma Sooners 34, Missouri Tigers 31"
-          },
-          {
-            "game": "USC Trojans @ UCLA Bruins",
-            "betType": "total",
-            "pick": "Under 45.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "USC Trojans 45, UCLA Bruins 10"
-          },
-          {
-            "game": "Troy Trojans @ Arkansas State Red Wolves",
-            "betType": "total",
-            "pick": "Under 47.5",
-            "odds": "-115",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Troy Trojans 7, Arkansas State Red Wolves 21"
-          },
-          {
-            "game": "Baylor Bears @ Houston Cougars",
-            "betType": "moneyline",
-            "pick": "Houston Cougars",
-            "odds": "-160",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Baylor Bears 27, Houston Cougars 30"
-          }
-        ]
-      },
-      {
-        "sport": "MLS",
-        "picks": [
-          {
-            "game": "San Jose Earthquakes @ Houston Dynamo FC",
-            "betType": "total",
-            "pick": "Over 2.5",
-            "odds": "-135",
-            "confidence": "high",
-            "result": "W",
-            "score": "San Jose Earthquakes 2, Houston Dynamo FC 3"
-          },
-          {
-            "game": "New England Revolution @ Philadelphia Union",
-            "betType": "total",
-            "pick": "Under 3.5",
-            "odds": "-175",
-            "confidence": "high",
-            "result": "W",
-            "score": "New England Revolution 0, Philadelphia Union 1"
-          },
-          {
-            "game": "Nashville SC @ FC Cincinnati",
-            "betType": "total",
-            "pick": "Under 3.5",
-            "odds": "-165",
-            "confidence": "high",
-            "result": "W",
-            "score": "Nashville SC 0, FC Cincinnati 1"
-          },
-          {
-            "game": "St. Louis CITY SC @ LAFC",
-            "betType": "total",
-            "pick": "Over 2.5",
-            "odds": "-185",
-            "confidence": "medium",
-            "result": "W",
-            "score": "St. Louis CITY SC 1, LAFC 4"
-          },
-          {
-            "game": "FC Dallas @ Portland Timbers",
-            "betType": "moneyline",
-            "pick": "FC Dallas",
-            "odds": "+200",
-            "confidence": "medium",
-            "result": "L",
-            "score": "FC Dallas 2, Portland Timbers 2"
           }
         ]
       }
