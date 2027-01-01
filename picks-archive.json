@@ -1,5 +1,300 @@
 [
   {
+    "date": "2026-12-31",
+    "sports": [
+      {
+        "sport": "NBA",
+        "picks": [
+          {
+            "game": "Denver Nuggets vs Minnesota Timberwolves",
+            "betType": "total",
+            "pick": "Under 231.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Denver Nuggets 123, Minnesota Timberwolves 114"
+          },
+          {
+            "game": "Orlando Magic vs Indiana Pacers",
+            "betType": "total",
+            "pick": "Under 217.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Orlando Magic 135, Indiana Pacers 110"
+          },
+          {
+            "game": "Miami Heat vs Oklahoma City Thunder",
+            "betType": "spread",
+            "pick": "Miami Heat +2.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Miami Heat 109, Oklahoma City Thunder 114"
+          },
+          {
+            "game": "Milwaukee Bucks vs Atlanta Hawks",
+            "betType": "total",
+            "pick": "Under 228.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Milwaukee Bucks 111, Atlanta Hawks 128"
+          },
+          {
+            "game": "New York Knicks vs Phoenix Suns",
+            "betType": "total",
+            "pick": "Over 214.5",
+            "odds": "-105",
+            "confidence": "medium",
+            "result": "W",
+            "score": "New York Knicks 102, Phoenix Suns 121"
+          }
+        ]
+      },
+      {
+        "sport": "NHL",
+        "picks": [
+          {
+            "game": "Colorado Avalanche vs Utah Mammoth",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-125",
+            "confidence": "high",
+            "result": "W",
+            "score": "Colorado Avalanche 1, Utah Mammoth 2"
+          },
+          {
+            "game": "Carolina Hurricanes vs Detroit Red Wings",
+            "betType": "spread",
+            "pick": "Carolina Hurricanes -1.5",
+            "odds": "-110",
+            "confidence": "high",
+            "result": "W",
+            "score": "Carolina Hurricanes 5, Detroit Red Wings 3"
+          },
+          {
+            "game": "Winnipeg Jets vs Calgary Flames",
+            "betType": "total",
+            "pick": "Under 6.5",
+            "odds": "-125",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Winnipeg Jets 2, Calgary Flames 5"
+          },
+          {
+            "game": "New York Rangers vs Dallas Stars",
+            "betType": "total",
+            "pick": "Under 5.5",
+            "odds": "+102",
+            "confidence": "medium",
+            "result": "L",
+            "score": "New York Rangers 5, Dallas Stars 4"
+          },
+          {
+            "game": "Montreal Canadiens vs Tampa Bay Lightning",
+            "betType": "moneyline",
+            "pick": "Montreal Canadiens",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Montreal Canadiens 4, Tampa Bay Lightning 1"
+          }
+        ]
+      },
+      {
+        "sport": "NFL",
+        "picks": [
+          {
+            "game": "Baltimore Ravens @ Cincinnati Bengals",
+            "betType": "spread",
+            "pick": "Cincinnati Bengals -11.5",
+            "odds": "-107",
+            "confidence": "high",
+            "result": "L",
+            "score": "Baltimore Ravens 30, Cincinnati Bengals 37"
+          },
+          {
+            "game": "Baltimore Ravens @ Cincinnati Bengals",
+            "betType": "total",
+            "pick": "Over 51.5",
+            "odds": "-114",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Baltimore Ravens 30, Cincinnati Bengals 37"
+          },
+          {
+            "game": "Baltimore Ravens @ Cincinnati Bengals",
+            "betType": "prop",
+            "pick": "Ja'Marr Chase Over 85.5 Receiving Yards",
+            "odds": "-113",
+            "confidence": "high",
+            "result": "W",
+            "score": "Ja'Marr Chase: 185 Receiving Yards (line 85.5)"
+          },
+          {
+            "game": "Baltimore Ravens @ Cincinnati Bengals",
+            "betType": "prop",
+            "pick": "Joe Burrow Over 274.5 Passing Yards",
+            "odds": "-113",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Joe Burrow: 410 Passing Yards (line 274.5)"
+          },
+          {
+            "game": "Baltimore Ravens @ Cincinnati Bengals",
+            "betType": "prop",
+            "pick": "Derrick Henry Under 44.5 Rushing Yards",
+            "odds": "-113",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Derrick Henry: 109 Rushing Yards (line 44.5)"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAF",
+        "picks": [
+          {
+            "game": "SMU Mustangs vs UCLA Bruins",
+            "betType": "spread",
+            "pick": "UCLA Bruins -10.5",
+            "odds": "-114",
+            "confidence": "high",
+            "result": "W",
+            "score": "SMU Mustangs 0, UCLA Bruins 30"
+          },
+          {
+            "game": "SMU Mustangs vs UCLA Bruins",
+            "betType": "total",
+            "pick": "Under 49.5",
+            "odds": "-116",
+            "confidence": "high",
+            "result": "W",
+            "score": "SMU Mustangs 0, UCLA Bruins 30"
+          },
+          {
+            "game": "Florida Gators vs Nebraska Cornhuskers",
+            "betType": "total",
+            "pick": "Under 47.5",
+            "odds": "-110",
+            "confidence": "medium",
+            "result": "W",
+            "score": "Florida Gators 18, Nebraska Cornhuskers 22"
+          },
+          {
+            "game": "USC Trojans vs Ole Miss Rebels",
+            "betType": "spread",
+            "pick": "Ole Miss Rebels -4.5",
+            "odds": "-120",
+            "confidence": "medium",
+            "result": "W",
+            "score": "USC Trojans 24, Ole Miss Rebels 35"
+          },
+          {
+            "game": "Baylor Bears vs Missouri Tigers",
+            "betType": "total",
+            "pick": "Under 43.5",
+            "odds": "-106",
+            "confidence": "medium",
+            "result": "L",
+            "score": "Baylor Bears 28, Missouri Tigers 31"
+          }
+        ]
+      },
+      {
+        "sport": "NCAAB",
+        "picks": [
+          {
+            "game": "UConn Huskies vs Butler Bulldogs",
+            "betType": "total",
+            "pick": "Over 143.5",
+            "odds": "-112",
+            "confidence": "medium",
+            "result": "L",
+            "score": "UConn Huskies 72, Butler Bulldogs 60"
+          },
+          {
+            "game": "UConn Huskies vs Butler Bulldogs",
+            "betType": "spread",
+            "pick": "Butler Bulldogs +8.5",
+            "odds": "-116",
+            "confidence": "high",
+            "result": "L",
+            "score": "UConn Huskies 72, Butler Bulldogs 60"
+          }
+        ]
+      }
+    ],
+    "playerProps": [
+      {
+        "player": "Desmond Bane",
+        "team": "Orlando Magic",
+        "game": "Orlando Magic vs Indiana Pacers",
+        "propType": "points",
+        "pick": "Desmond Bane Over 19.5 Points",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "Orlando is severely depleted with primary stars Paolo Banchero and Franz Wagner both ruled out due to ankle injuries, vacating nearly 50 combined points per game of team scoring. In their absence, Bane steps into the clear alpha scoring role as the primary perimeter creator and focal point of the Magic offense. Facing an Indiana defense missing Tyrese Haliburton, Bane is projected to see heavy usage and 18-20+ shot attempts, giving him a massive scoring projection relative to this line.",
+        "caution": null,
+        "result": "W",
+        "score": "Desmond Bane: 22 Points (line 19.5)"
+      },
+      {
+        "player": "Onyeka Okongwu",
+        "team": "Atlanta Hawks",
+        "game": "Milwaukee Bucks vs Atlanta Hawks",
+        "propType": "points",
+        "pick": "Onyeka Okongwu Over 15.5 Points",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "Atlanta remains without primary forward Jalen Johnson due to an ankle injury, funneling substantial frontcourt touches and rim-running duties directly to Okongwu. Okongwu has flourished in an expanded offensive role, averaging 21 points per game over his last five outings. Milwaukee enters having lost 11 consecutive games while missing interior anchor Myles Turner, giving Okongwu an ideal matchup to clear his line.",
+        "caution": null,
+        "result": "L",
+        "score": "Onyeka Okongwu: 13 Points (line 15.5)"
+      },
+      {
+        "player": "Carter Bryant",
+        "team": "San Antonio Spurs",
+        "game": "San Antonio Spurs vs Charlotte Hornets",
+        "propType": "points",
+        "pick": "Carter Bryant Over 5.5 Points",
+        "odds": "-115",
+        "confidence": "high",
+        "rationale": "San Antonio has ruled out both starting point guard De'Aaron Fox and key wing scorer Keldon Johnson, opening up meaningful rotational minutes. Bryant has capitalized on the vacated perimeter minutes by scoring 21 and 18 points in his last two games. The books have been slow to adjust his scoring line upward from bench-warmer pricing, leaving a massive edge for him to score at least six points.",
+        "caution": null,
+        "result": "L",
+        "score": "Carter Bryant: 0 Points (line 5.5)"
+      },
+      {
+        "player": "Shai Gilgeous-Alexander",
+        "team": "Oklahoma City Thunder",
+        "game": "Miami Heat vs Oklahoma City Thunder",
+        "propType": "points",
+        "pick": "Shai Gilgeous-Alexander Over 31.5 Points",
+        "odds": "-120",
+        "confidence": "high",
+        "rationale": "Oklahoma City is missing crucial co-stars Jalen Williams and Chet Holmgren, alongside perimeter guards Cason Wallace and Ajay Mitchell. This leaves Gilgeous-Alexander shouldering an extraordinary 38%+ usage rate, as demonstrated by his 40-point explosion on Tuesday against Milwaukee. Against a Miami squad that struggles with elite downhill guards, SGA is primed for heavy minutes and volume to surpass 31.5 points.",
+        "caution": null,
+        "result": "W",
+        "score": "Shai Gilgeous-Alexander: 40 Points (line 31.5)"
+      },
+      {
+        "player": "Nikola Jokic",
+        "team": "Denver Nuggets",
+        "game": "Denver Nuggets vs Minnesota Timberwolves",
+        "propType": "assists",
+        "pick": "Nikola Jokic Over 9.5 Assists",
+        "odds": "-110",
+        "confidence": "high",
+        "rationale": "Minnesota enters tonight missing Anthony Edwards, Bones Hyland, Jonathan Kuminga, and Terrence Shannon, weakening their perimeter containment and transition resistance. Jokic averages 8.9 assists per game on the season and commands the high post as Denver's offensive engine. With Minnesota's compromised perimeter rotation, Jokic's ability to pick apart compromised coverages and find Jamal Murray and cutters gives him immense assist upside.",
+        "caution": null,
+        "result": "L",
+        "score": "Nikola Jokic: 3 Assists (line 9.5)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "sports": [
       {
@@ -5005,203 +5300,6 @@
             "confidence": "medium",
             "result": "L",
             "score": "Rider Broncs 49, UConn Huskies 103"
-          }
-        ]
-      }
-    ],
-    "playerProps": []
-  },
-  {
-    "date": "2026-11-29",
-    "sports": [
-      {
-        "sport": "NBA",
-        "picks": [
-          {
-            "game": "LA Clippers vs Golden State Warriors",
-            "betType": "total",
-            "pick": "LA Clippers @ Golden State Warriors Under 215.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "?",
-            "score": "LA Clippers 103, Golden State Warriors 105"
-          },
-          {
-            "game": "Denver Nuggets vs Toronto Raptors",
-            "betType": "total",
-            "pick": "Denver Nuggets @ Toronto Raptors Under 223.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Denver Nuggets 105, Toronto Raptors 118"
-          },
-          {
-            "game": "Phoenix Suns vs Utah Jazz",
-            "betType": "spread",
-            "pick": "Phoenix Suns -4.5",
-            "odds": "-118",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Phoenix Suns 105, Utah Jazz 112"
-          },
-          {
-            "game": "Miami Heat vs Cleveland Cavaliers",
-            "betType": "total",
-            "pick": "Miami Heat @ Cleveland Cavaliers Over 239.5",
-            "odds": "-118",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Miami Heat 124, Cleveland Cavaliers 119"
-          },
-          {
-            "game": "Los Angeles Lakers vs Memphis Grizzlies",
-            "betType": "total",
-            "pick": "Los Angeles Lakers @ Memphis Grizzlies Over 230.5",
-            "odds": "-105",
-            "confidence": "medium",
-            "result": "?",
-            "score": "Los Angeles Lakers 103, Memphis Grizzlies 95"
-          }
-        ]
-      },
-      {
-        "sport": "NHL",
-        "picks": [
-          {
-            "game": "Minnesota Wild vs Chicago Blackhawks",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-142",
-            "confidence": "high",
-            "result": "W",
-            "score": "Minnesota Wild 2, Chicago Blackhawks 3"
-          },
-          {
-            "game": "Vancouver Canucks vs Boston Bruins",
-            "betType": "total",
-            "pick": "Under 6.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Vancouver Canucks 3, Boston Bruins 4"
-          },
-          {
-            "game": "Vancouver Canucks vs Boston Bruins",
-            "betType": "spread",
-            "pick": "Boston Bruins -1.5",
-            "odds": "-118",
-            "confidence": "high",
-            "result": "L",
-            "score": "Vancouver Canucks 3, Boston Bruins 4"
-          },
-          {
-            "game": "Minnesota Wild vs Chicago Blackhawks",
-            "betType": "spread",
-            "pick": "Minnesota Wild -1.5",
-            "odds": "+105",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Minnesota Wild 2, Chicago Blackhawks 3"
-          },
-          {
-            "game": "Minnesota Wild vs Chicago Blackhawks",
-            "betType": "moneyline",
-            "pick": "Minnesota Wild",
-            "odds": "-250",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Minnesota Wild 2, Chicago Blackhawks 3"
-          }
-        ]
-      },
-      {
-        "sport": "NFL",
-        "picks": [
-          {
-            "game": "Seattle Seahawks vs San Francisco 49ers",
-            "betType": "total",
-            "pick": "Under 40.5",
-            "odds": "-111",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Seattle Seahawks 17, San Francisco 49ers 20"
-          },
-          {
-            "game": "New England Patriots vs Los Angeles Chargers",
-            "betType": "total",
-            "pick": "Under 36.5",
-            "odds": "-116",
-            "confidence": "high",
-            "result": "L",
-            "score": "New England Patriots 35, Los Angeles Chargers 10"
-          },
-          {
-            "game": "Baltimore Ravens vs Houston Texans",
-            "betType": "total",
-            "pick": "Over 47.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "Baltimore Ravens 23, Houston Texans 26"
-          },
-          {
-            "game": "New York Giants vs Indianapolis Colts",
-            "betType": "spread",
-            "pick": "Indianapolis Colts +4.5",
-            "odds": "-114",
-            "confidence": "medium",
-            "result": "W",
-            "score": "New York Giants 34, Indianapolis Colts 30"
-          },
-          {
-            "game": "New York Jets vs Miami Dolphins",
-            "betType": "spread",
-            "pick": "Miami Dolphins +6.5",
-            "odds": "-108",
-            "confidence": "medium",
-            "result": "L",
-            "score": "New York Jets 23, Miami Dolphins 12"
-          }
-        ]
-      },
-      {
-        "sport": "NCAAB",
-        "picks": [
-          {
-            "game": "Memphis Tigers vs Dayton Flyers",
-            "betType": "spread",
-            "pick": "Dayton Flyers +5.5",
-            "odds": "-110",
-            "confidence": "high",
-            "result": "W",
-            "score": "Memphis Tigers 70, Dayton Flyers 78"
-          },
-          {
-            "game": "Memphis Tigers vs Dayton Flyers",
-            "betType": "total",
-            "pick": "Over 153.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Memphis Tigers 70, Dayton Flyers 78"
-          },
-          {
-            "game": "Queens University Royals vs Houston Cougars",
-            "betType": "spread",
-            "pick": "Houston Cougars -35.5",
-            "odds": "-115",
-            "confidence": "high",
-            "result": "L",
-            "score": "Queens University Royals 60, Houston Cougars 95"
-          },
-          {
-            "game": "Queens University Royals vs Houston Cougars",
-            "betType": "total",
-            "pick": "Under 154.5",
-            "odds": "-110",
-            "confidence": "medium",
-            "result": "L",
-            "score": "Queens University Royals 60, Houston Cougars 95"
           }
         ]
       }

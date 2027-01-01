@@ -1,97 +1,122 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T15:30:40.574Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T11:30:29.859Z",
   "sports": [
     {
       "sport": "NBA",
       "picks": [
         {
-          "game": "Denver Nuggets vs Minnesota Timberwolves",
-          "betType": "total",
-          "pick": "Under 231.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Minnesota enters this matchup without superstar Anthony Edwards due to a knee injury alongside Donte DiVincenzo and Bones Hyland, removing their primary isolation shot-creator. Denver is similarly thinned out without DeMar DeRozan and Rui Hachimura, limiting their secondary wing creation against top-tier defenses. Even with missing personnel, Minnesota maintains the league's 3rd-ranked defensive rating at 108.1, and 23 of their 33 contests this season have stayed under 230.5 total points. Recent head-to-head matchups between these Western rivals have heavily leaned toward grinding half-court play, including a 218-point duel earlier this week. This under hits if Minnesota's frontcourt slows Nikola Jokic's hit-ahead transition passes and forces extended half-court execution.",
-          "awayRecord": "18-13",
-          "homeRecord": "22-12",
-          "startTime": "2026-12-31T21:00Z",
-          "awayLast5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Orlando Magic vs Indiana Pacers",
+          "game": "San Antonio Spurs @ Washington Wizards",
           "betType": "total",
           "pick": "Under 217.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Both teams have had their offensive engines stripped by injuries, as Orlando has ruled out both Franz Wagner and Paolo Banchero with ankle sprains, while Indiana remains without franchise point guard Tyrese Haliburton. Orlando's offense has plummeted without its top two scorers, highlighted by a dreadful 79-point performance against Charlotte and a 28th-ranked pace of 96.3 possessions per game. Indiana's transition game slows down dramatically without Haliburton orchestrating fast breaks, forcing them into methodical sets through Pascal Siakam and Ivica Zubac. Despite the offensive setbacks, Orlando's defense remains an elite top-10 unit (109.3 rating) that leads the NBA with a 76.0% defensive rebounding rate, giving Indiana minimal second-chance looks. This game comfortably stays under if both shorthanded perimeter groups continue their recent cold shooting from distance.",
-          "awayRecord": "17-15",
-          "homeRecord": "15-18",
-          "startTime": "2026-12-31T20:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "W",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Miami Heat vs Oklahoma City Thunder",
-          "betType": "spread",
-          "pick": "Miami Heat +2.5",
-          "odds": "-114",
-          "confidence": "medium",
-          "rationale": "Oklahoma City faces a catastrophic injury report with starting center Chet Holmgren, key scorer Jalen Williams, Cason Wallace, and Thomas Sorber all confirmed out. In stark contrast, the Heat arrive with a completely empty injury report and a fully intact core featuring Giannis Antetokounmpo, Bam Adebayo, and Klay Thompson. Miami plays at the fastest pace in the entire NBA (103.5 possessions per 48 minutes), which will severely fatigue Oklahoma City's thinned reserve unit. Without Holmgren anchoring the paint, the Thunder have surrendered 112.4 points per 100 possessions over their last 10 games and have no physical answer for Giannis and Adebayo at the rim. Miami covering this small spread requires them to capitalize on OKC's depleted frontcourt and dominate the interior rebounding battle.",
-          "awayRecord": "20-13",
-          "homeRecord": "19-14",
-          "startTime": "2027-01-01T01:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "L"
-          ],
-          "homeLast5": [
-            "L",
-            "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        {
-          "game": "Milwaukee Bucks vs Atlanta Hawks",
-          "betType": "total",
-          "pick": "Under 228.5",
           "odds": "-106",
           "confidence": "medium",
-          "rationale": "Milwaukee enters this contest missing vital contributors Kyle Kuzma, Jaime Jaquez Jr., and Myles Turner, decimating their frontcourt scoring depth. The Bucks have dropped eight consecutive road games and have struggled to reach the 104-point threshold over their recent schedule. Atlanta also plays without secondary hub Jalen Johnson due to an ankle injury, sapping significant transition speed and playmaking from the Hawks' offense. Dyson Daniels continues to anchor Atlanta's perimeter defense while leading the league with 3.0 steals per contest, creating a difficult matchup for a turnover-prone Milwaukee backcourt. This total stays under if Atlanta jumps out to an early working lead and controls tempo against a depleted Bucks offense.",
-          "awayRecord": "5-29",
-          "homeRecord": "19-13",
-          "startTime": "2026-12-31T20:00Z",
+          "rationale": "San Antonio enters Friday on a seven-game winning streak, anchored by the league's second-rated scoring defense allowing just 104.6 points per game. The Spurs are playing their third game in four nights with heavy travel, taking the floor without key contributors De'Aaron Fox and Keldon Johnson. Washington's offense ranks near the bottom of the NBA at 26th overall (108.9 PPG) and faces a massive void with Kristaps Porzingis, Draymond Green, and Moses Moody sidelined. Head-to-head meetings have favored lower outputs, with San Antonio routinely clamping down on the Wizards in halfcourt sets. Expect tired legs and depleted rotations to suppress scoring and keep this matchup well under the 217.5 total.",
+          "awayRecord": "30-6",
+          "homeRecord": "12-22",
+          "startTime": "2027-01-01T22:00Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Dallas Mavericks @ Houston Rockets",
+          "betType": "total",
+          "pick": "Under 220.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "Dallas enters this in-state clash on a five-game win streak, but their offensive capabilities are decimated with Kyrie Irving, Dereck Lively II, and PJ Washington out, while rookie star Cooper Flagg and Daniel Gafford are listed doubtful. Stripped of their top shot-creators and paint scoring, the Mavericks will face severe hurdles generating clean looks against Houston's physical interior defense. Meanwhile, the Rockets have struggled offensively in recent outings, dropping four of their last five games and generating just 105 points against Golden State. With Dallas lacking the firepower to force a high tempo and Houston grinding possessions in the halfcourt, scoring opportunities will be sparse. Look for an extended defensive battle that stays under the 220.5 line.",
+          "awayRecord": "20-11",
+          "homeRecord": "22-11",
+          "startTime": "2027-01-02T01:30Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Philadelphia 76ers @ Milwaukee Bucks",
+          "betType": "spread",
+          "pick": "Philadelphia 76ers -10.5",
+          "odds": "-118",
+          "confidence": "medium",
+          "rationale": "The Milwaukee Bucks (5-30) are enduring a nightmare season on a 12-game losing streak and enter Friday on zero days of rest after being blown out 128-111 in Atlanta on Thursday. Milwaukee is missing Myles Turner, Kyle Kuzma, Jaime Jaquez Jr., and Ryan Rollins, contributing to a league-worst defense yielding 119.8 points per game. Conversely, Philadelphia (22-12) will be well-rested as Joel Embiid and LeBron James both sat out Wednesday's contest to manage workloads. The Sixers possess a sturdy 11-6 road record and hold an overwhelming talent advantage at every position against Milwaukee's thin rotation. With Milwaukee exhausted on the second half of a back-to-back, Philadelphia should comfortably pull away and cover double digits.",
+          "awayRecord": "22-12",
+          "homeRecord": "5-30",
+          "startTime": "2027-01-02T01:00Z",
           "awayLast5": [
             "L",
+            "W",
+            "W",
+            "W",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "game": "Boston Celtics @ Utah Jazz",
+          "betType": "total",
+          "pick": "Under 225.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The Boston Celtics boast the NBA's most suffocating defense, conceding a league-low 104.2 points per contest. Overall, Celtics games this season have averaged just 218.8 total points, falling nearly seven full points beneath tonight's total of 225.5. The Jazz (9-25) have lost four straight at home and lack the perimeter shot creation needed to puncture Boston's switch-heavy defense. While Boston possesses an elite offense, playing in the elevation of Salt Lake City at the start of a road trip frequently causes perimeter shooting variance and controlled pacing. Boston should dictate the pace defensively, holding Utah down and keeping this game comfortably under the total.",
+          "awayRecord": "25-8",
+          "homeRecord": "9-25",
+          "startTime": "2027-01-02T02:30Z",
+          "awayLast5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "homeLast5": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "LA Clippers @ Toronto Raptors",
+          "betType": "spread",
+          "pick": "Toronto Raptors -8.5",
+          "odds": "-110",
+          "confidence": "medium",
+          "rationale": "The LA Clippers (6-27) have been dreadful on the road this season, producing an abysmal 1-16 straight-up record while dropping 12 of their past 13 games overall. Making matters worse, the Clippers are playing the second leg of a road back-to-back after getting routed in Cleveland on Thursday. Even with Toronto missing Scottie Barnes and Kawhi Leonard, the Raptors are rested, disciplined at home, and already topped the Clippers by multiple possessions earlier in the campaign. The Clippers rank 24th in scoring and 30th in second-chance opportunities, leaving them ill-equipped to mount comebacks when fatigue settles in. Toronto's rest advantage and superior transition defense should enable them to pull away late and cover the 8.5 points.",
+          "awayRecord": "6-27",
+          "homeRecord": "14-19",
+          "startTime": "2027-01-02T00:30Z",
+          "awayLast5": [
+            "W",
             "L",
             "L",
             "L",
@@ -99,31 +124,6 @@
           ],
           "homeLast5": [
             "L",
-            "W",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "New York Knicks vs Phoenix Suns",
-          "betType": "total",
-          "pick": "Over 214.5",
-          "odds": "-105",
-          "confidence": "medium",
-          "rationale": "This 214.5 line is set unusually low for a Phoenix home matchup, sitting well below Phoenix's season contest average of 223.6 total points. The Suns enter with hot offensive form after putting up 123 points in a win over Philadelphia on Wednesday, powered by Devin Booker's 27.1 scoring average and Miles Bridges' 33-point outburst. New York brings elite individual shot creation through Jalen Brunson and Karl-Anthony Towns to exploit a Phoenix squad that allows 113.5 points per contest over recent stretches. Recent head-to-head games between these two teams have reliably surpassed this benchmark, including matchups hitting 218 and 224 points. Expect both competitive 17-16 teams to play their offensive leaders heavy fourth-quarter minutes in a fast-paced finish that clears this total.",
-          "awayRecord": "17-16",
-          "homeRecord": "17-16",
-          "startTime": "2027-01-01T02:00Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "W",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
             "L",
             "L",
             "W",
@@ -136,67 +136,42 @@
       "sport": "NHL",
       "picks": [
         {
-          "game": "Colorado Avalanche vs Utah Mammoth",
-          "betType": "total",
-          "pick": "Under 6.5",
-          "odds": "-125",
-          "confidence": "high",
-          "rationale": "The 2027 NHL Winter Classic takes place outdoors at Rice-Eccles Stadium, an environment historically known for slower ice speeds, altered puck bounces, and depressed offensive scoring. Utah enters averaging just 3.10 goals per game, while Colorado has allowed only 2.74 goals against on the season behind structured defensive play. In their previous meeting on December 14, Utah secured a tight 3-2 victory at Ball Arena, staying well below this number. Heavy sharp action has shaded this total toward the under at -125, anticipating that cold outdoor conditions and positional play will suppress rush chances. For this wager to cash, both squads need to combine for six or fewer total goals in a classic outdoor battle.",
-          "awayRecord": "23-10-5",
-          "homeRecord": "21-15-5",
-          "startTime": "2026-12-31T23:00Z",
-          "awayLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Carolina Hurricanes vs Detroit Red Wings",
+          "game": "Minnesota Wild vs Pittsburgh Penguins",
           "betType": "spread",
-          "pick": "Carolina Hurricanes -1.5",
-          "odds": "-110",
+          "pick": "Minnesota Wild -1.5",
+          "odds": "+120",
           "confidence": "high",
-          "rationale": "The league-leading Hurricanes (30-6-3) enter on a three-game win streak, having won eight of their last 10 games while averaging a blistering 4.7 goals per contest. Detroit (15-20-5) is severely depleted, with key forward Viktor Arvidsson, Mason Appleton, and goaltender Samuel Montembeault all sidelined with injuries. Carolina has dominated this series convincingly, winning eight of the last 10 head-to-head meetings including a decisive 5-2 victory in their most recent matchup. Sharp money has pushed the Hurricanes to heavy puck line favorites at -110 against a Red Wings club that struggles with a 1-7-2 record in one-goal games. The Hurricanes need to leverage their top-ranked offense and shot suppression to secure a multi-goal victory in regulation.",
-          "awayRecord": "30-6-3",
-          "homeRecord": "15-20-5",
-          "startTime": "2026-12-31T19:00Z",
+          "rationale": "This matchup presents the most pronounced situational mismatch on the board, with Minnesota entering on three full days of rest while Pittsburgh plays on zero rest following a 6-3 defeat in Ottawa on Thursday. The Penguins have dropped four consecutive games, yielding 13 goals over their last two contests amid swirling trade rumors surrounding Erik Karlsson. In contrast, the Wild sit near the top of the Western Conference at 25-9-7 and boast the league's fifth-stingiest defense (2.71 goals against per game). Minnesota shut out Pittsburgh 5-0 in their previous meeting and holds a massive +30 goal differential compared to Pittsburgh's negative margin. With backup goaltending and tired legs plaguing Pittsburgh on a back-to-back, backing the Wild to win by multiple goals offers tremendous plus-money value.",
+          "awayRecord": "25-9-7",
+          "homeRecord": "15-22-3",
+          "startTime": "2027-01-01T23:00Z",
           "awayLast5": [
             "W",
             "L",
-            "W",
-            "W",
+            "L",
+            "L",
             "W"
           ],
           "homeLast5": [
             "W",
-            "W",
             "L",
-            "W",
+            "L",
+            "L",
             "L"
           ]
         },
         {
-          "game": "Winnipeg Jets vs Calgary Flames",
+          "game": "Boston Bruins vs Chicago Blackhawks",
           "betType": "total",
           "pick": "Under 6.5",
           "odds": "-125",
-          "confidence": "medium",
-          "rationale": "The Calgary Flames feature one of the league's weakest attacks, ranking 31st in scoring at 2.5 goals per game with a -39 goal differential on the season. Winnipeg (20-16-5) enters in an urgent bounce-back defensive spot after suffering an embarrassing 5-0 shutout defeat against San Jose on Monday. Recent meetings between these Canadian rivals have emphasized grinding, low-event hockey, and Calgary has scored three or fewer goals in eight of their past 10 contests. Sportsbooks have juiced the Under 6.5 to -125 following early sharp money fading Calgary's punchless forward group. To secure a winning ticket, both clubs must combine for six goals or fewer as Winnipeg resets its defensive structure on the road.",
-          "awayRecord": "20-16-5",
-          "homeRecord": "16-20-4",
-          "startTime": "2027-01-01T01:00Z",
+          "confidence": "high",
+          "rationale": "Chicago's offensive production remains heavily compromised with franchise center Connor Bedard sidelined by a shoulder injury and Patrick Kane listed as day-to-day. The Blackhawks rank 31st in the NHL with just 2.50 goals per game and 23.2 shots per contest, having dropped eight of their last 10 games. Boston is dealing with its own significant injury cluster, missing key blueliners Hampus Lindholm, Nikita Zadorov, and Will Borgen alongside two-way center Elias Lindholm. Bruins netminder Jeremy Swayman should encounter manageable shot quality against an anemic Chicago forward group, while Spencer Knight seeks stability at home. Expect a grinding, low-event afternoon clash that remains well short of the seven-goal threshold.",
+          "awayRecord": "21-18-1",
+          "homeRecord": "14-22-2",
+          "startTime": "2027-01-01T20:00Z",
           "awayLast5": [
-            "W",
+            "L",
             "L",
             "W",
             "W",
@@ -204,196 +179,85 @@
           ],
           "homeLast5": [
             "L",
-            "L",
+            "W",
             "L",
             "W",
-            "W"
+            "L"
           ]
         },
         {
-          "game": "New York Rangers vs Dallas Stars",
+          "game": "New Jersey Devils vs Anaheim Ducks",
           "betType": "total",
-          "pick": "Under 5.5",
-          "odds": "+102",
-          "confidence": "medium",
-          "rationale": "Dallas enters this New Year's Eve matchup battered by injuries and seeking defensive accountability following a 5-2 loss in Ottawa where head coach Glen Gulutzan criticized their early readiness. Stars goaltender Jake Oettinger has been rock solid on home ice with a .907 save percentage and 8.47 goals saved above expected across 18 home starts. Despite a three-game winning streak, the Rangers' underlying 5-on-5 metrics suggest sharp regression, ranking 30th in Corsi For percentage and 29th in expected goals during December. The under is further supported by New York hitting the game total under in 16 of their last 25 contests alongside their fourth-ranked penalty kill (84.1%). This plus-money total hits as long as both netminders hold firm and the teams combine for five or fewer goals.",
-          "awayRecord": "21-16-3",
-          "homeRecord": "22-13-3",
-          "startTime": "2027-01-01T02:00Z",
+          "pick": "Over 6.5",
+          "odds": "-130",
+          "confidence": "high",
+          "rationale": "New Jersey features one of the league's most potent attacks, ranking second in the NHL with 154 goals scored (3.76 goals per game) behind Jack Hughes and Nico Hischier. However, the Devils' defensive corps is depleted by injuries to Brett Pesce and Johnathan Kovacevic, leading to five goals surrendered in recent back-to-back outings. Anaheim provides a strong offensive counterpart with Cutter Gauthier pacing the entire NHL with 32 goals, while the Ducks' defense allows a generous 3.58 goals per game. Market movement has pushed the Over to -130 juice as sharp bettors anticipate high-paced transition hockey. With both teams excelling on the rush while struggling to protect high-danger slot areas, this matchup is set up for a high-scoring shootout.",
+          "awayRecord": "27-14-0",
+          "homeRecord": "19-19-3",
+          "startTime": "2027-01-01T21:00Z",
           "awayLast5": [
             "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "homeLast5": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "game": "Florida Panthers vs Nashville Predators",
+          "betType": "total",
+          "pick": "Under 6.5",
+          "odds": "-130",
+          "confidence": "medium",
+          "rationale": "Both clubs enter this New Year's Day matinee facing the front end of a difficult back-to-back set, with Florida hosting Montreal tomorrow and Nashville traveling to Carolina. Nashville relies on tight defensive structure, supported by a top-tier penalty kill and an elite 52% faceoff winning percentage that effectively controls game tempo. Juuse Saros and Jacob Markstrom provide reliable goaltending depth, keeping high-danger rebound chances to a minimum. The total is heavily shaded toward the Under at -130 juice, indicating sharp money anticipating a controlled, conservative pace. As long as both teams avoid prolonged penalty trouble, energy preservation across the back-to-back will keep scoring under 6.5 goals.",
+          "awayRecord": "24-11-5",
+          "homeRecord": "21-10-9",
+          "startTime": "2027-01-01T19:00Z",
+          "awayLast5": [
+            "W",
             "L",
             "W",
             "W",
             "W"
           ],
           "homeLast5": [
-            "L",
-            "W",
             "W",
             "L",
-            "L"
+            "W",
+            "L",
+            "W"
           ]
         },
         {
-          "game": "Montreal Canadiens vs Tampa Bay Lightning",
+          "game": "Philadelphia Flyers vs San Jose Sharks",
           "betType": "moneyline",
-          "pick": "Montreal Canadiens",
-          "odds": "-112",
+          "pick": "San Jose Sharks",
+          "odds": "-108",
           "confidence": "medium",
-          "rationale": "Tampa Bay enters in total disarray having dropped five consecutive games, compounded by the indefinite suspension of superstar winger Nikita Kucherov without pay following an on-bench altercation. Montreal (20-13-8) has played resilient hockey, earning points in three of their last five outings and compiling a strong 16-9 puck line record as road underdogs. The loss of Kucherov strips the Lightning of their primary playmaker and power-play catalyst, severely hindering their 5-on-5 offensive generation. Betting splits reveal decisive sharp consensus backing Montreal, with the Canadiens drawing over 90% of the moneyline handle and flipping the line to -112 road favorites. The Canadiens must capitalize on Tampa Bay's internal turmoil and depleted firepower to secure an outright win at Benchmark International Arena.",
-          "awayRecord": "20-13-8",
-          "homeRecord": "20-14-6",
-          "startTime": "2026-12-31T19:00Z",
+          "rationale": "San Jose has transformed SAP Center into a fortress lately, riding a five-game home winning streak behind high-ceiling rookie center Will Smith. Philadelphia arrives in poor form, dropping three consecutive contests while generating just one goal apiece in recent road losses to Seattle and Chicago. The Flyers own a poor 6-15 road record and rank near the bottom of the league at 2.66 goals scored per game. Projected Philadelphia starter Joseph Woll faces an energized Sharks squad that has demonstrated significantly sharper transition finishing on home ice. With Philadelphia mired in an extended offensive slump, backing the Sharks at near pick'em odds to extend their home streak provides a solid edge.",
+          "awayRecord": "15-19-7",
+          "homeRecord": "21-19-3",
+          "startTime": "2027-01-01T21:00Z",
           "awayLast5": [
             "W",
+            "W",
             "L",
-            "W",
-            "W",
+            "L",
             "L"
           ],
           "homeLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
+            "W",
+            "W",
+            "W",
+            "W",
             "L"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "NFL",
-      "picks": [
-        {
-          "game": "Baltimore Ravens @ Cincinnati Bengals",
-          "betType": "spread",
-          "pick": "Cincinnati Bengals -11.5",
-          "odds": "-107",
-          "confidence": "high",
-          "rationale": "Cincinnati enters this New Year's Eve matchup with an opportunity to clinch their first AFC North title since 2022, creating massive motivation at home. The Bengals already dominated Baltimore 35-13 on the road in Week 7, and the Ravens are now in a far worse injury situation defensively. Baltimore will be without four primary secondary starters tonight, as safety Kyle Hamilton, cornerback Marlon Humphrey, and cornerback Chidobe Awuzie are all ruled out, while safety Jaylinn Hawkins and sack-leader Mike Green (10 sacks) were placed on injured reserve this week. Sharp money has responded by steaming the Bengals from an opening spread of -8.5 all the way through key numbers to -11.5. For Cincinnati to cover this double-digit margin, Joe Burrow and his elite receiver corps simply need to exploit Baltimore's reserve defensive backs and maintain defensive integrity against Jacoby Brissett.",
-          "awayRecord": "5-9-1",
-          "homeRecord": "10-5",
-          "startTime": "2027-01-01T01:15Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Baltimore Ravens @ Cincinnati Bengals",
-          "betType": "total",
-          "pick": "Over 51.5",
-          "odds": "-114",
-          "confidence": "medium",
-          "rationale": "This matchup features two offenses positioned to score in bunches against vulnerable opposing defenses. Cincinnati ranks fifth in the NFL in scoring at 27.9 points per game, and Joe Burrow leads the league with 36 touchdown passes heading into a matchup against a decimated Baltimore secondary missing Kyle Hamilton and Marlon Humphrey. Meanwhile, Baltimore has generated 246.8 passing yards per contest since Jacoby Brissett took over in Week 10, ranking sixth in the NFL over that span. They face a Cincinnati defense that ranks 29th in total yards allowed and 18th in scoring defense at 22.6 points conceded per game. With market action pushing this line upward from 50.5 to 51.5, expect quick scoring drives and blown coverage opportunities to push this game comfortably beyond the total.",
-          "awayRecord": "5-9-1",
-          "homeRecord": "10-5",
-          "startTime": "2027-01-01T01:15Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Baltimore Ravens @ Cincinnati Bengals",
-          "betType": "prop",
-          "pick": "Ja'Marr Chase Over 85.5 Receiving Yards",
-          "odds": "-113",
-          "confidence": "high",
-          "rationale": "Ja'Marr Chase has posted 103 receptions for 1,327 receiving yards (88.5 per game) and nine touchdowns on 153 targets across 15 games this season. He now faces a Baltimore secondary completely stripped of its starting personnel, with All-Pro safety Kyle Hamilton, boundary corner Marlon Humphrey, and veteran Chidobe Awuzie all officially ruled out. In 11 career games against Baltimore, Chase has amassed 1,266 receiving yards, averaging 126 yards per game in head-to-head meetings since 2021. With Cincinnati seeking to clinch the AFC North crown, head coach Zac Taylor will feature Chase early and often on quick slants and deep shots against backup corners. Chase just needs his standard target volume of 9 to 11 looks to easily clear this 85.5-yard threshold against backup defensive backs.",
-          "propPlayer": "Ja'Marr Chase",
-          "propTeam": "Cincinnati Bengals",
-          "awayRecord": "5-9-1",
-          "homeRecord": "10-5",
-          "startTime": "2027-01-01T01:15Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Baltimore Ravens @ Cincinnati Bengals",
-          "betType": "prop",
-          "pick": "Joe Burrow Over 274.5 Passing Yards",
-          "odds": "-113",
-          "confidence": "medium",
-          "rationale": "Joe Burrow ranks second in the NFL with 4,133 passing yards and leads the league with 36 passing scores while completing 70.1% of his attempts this season. In six head-to-head starts against the Ravens since 2021, Burrow has torched Baltimore for an average of 317.0 passing yards per contest. With Baltimore's pass rush compromised by Mike Green's season-ending injury and their secondary missing both starting cornerbacks and Kyle Hamilton, Burrow will have clean pockets and gaping throwing lanes. The only minor risk to this over is positive game script, as Cincinnati leaned heavily on the run in a blowout over Indianapolis last week where Burrow threw for only 117 yards. Assuming Baltimore's Jacoby Brissett-led passing offense keeps Cincinnati throwing into the third quarter, Burrow should readily surpass 275 yards.",
-          "propPlayer": "Joe Burrow",
-          "propTeam": "Cincinnati Bengals",
-          "awayRecord": "5-9-1",
-          "homeRecord": "10-5",
-          "startTime": "2027-01-01T01:15Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
-          ]
-        },
-        {
-          "game": "Baltimore Ravens @ Cincinnati Bengals",
-          "betType": "prop",
-          "pick": "Derrick Henry Under 44.5 Rushing Yards",
-          "odds": "-113",
-          "confidence": "medium",
-          "rationale": "Derrick Henry is averaging 64.4 rushing yards per contest this season, but his recent usage and Baltimore's evolving offensive approach point strongly to the under. Baltimore has increasingly leaned on change-of-pace back Justice Hill, who out-snapped Henry last week and generated a career-high 102 rushing yards on 16 carries against Cleveland. Furthermore, in the Week 7 blowout loss to Cincinnati, Henry was completely neutralized by the negative game script, rushing for a season-low 45 yards on just 2.6 yards per carry. As 11.5-point road underdogs, the Ravens are expected to fall behind early, forcing Jacoby Brissett into an aggressive passing script. Henry has stayed under his rushing yardage total in three straight games and under his rushing attempts line in eight of his last 10 contests, making another sub-45-yard outing the most probable outcome.",
-          "propPlayer": "Derrick Henry",
-          "propTeam": "Baltimore Ravens",
-          "awayRecord": "5-9-1",
-          "homeRecord": "10-5",
-          "startTime": "2027-01-01T01:15Z",
-          "awayLast5": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ],
-          "homeLast5": [
-            "W",
-            "L",
-            "W",
-            "L",
-            "W"
           ]
         }
       ]
@@ -402,144 +266,121 @@
       "sport": "NCAAF",
       "picks": [
         {
-          "game": "SMU Mustangs vs UCLA Bruins",
-          "betType": "spread",
-          "pick": "UCLA Bruins -10.5",
-          "odds": "-114",
-          "confidence": "high",
-          "rationale": "Sharp market action has steamed UCLA from an opening number of -4.5 up to -10.5 due to massive roster attrition for SMU. The Mustangs enter the Sun Bowl missing at least 13 players, including lead running back Kendrick Raphael, top wide receiver Yannick Smith, and tight end Randy Pittman Jr. UCLA boasts a 10-3 record and ranks among the nation's best at attacking the football under defensive coordinator Colin Hitschler. With SMU also finishing the regular season on a three-game losing streak, the Bruins hold overwhelming depth and physical advantages on both lines of scrimmage. For UCLA to cover, their stout defense simply needs to capitalize on SMU's depleted skill positions and force early turnovers.",
-          "awayRecord": "7-5",
-          "homeRecord": "10-3",
-          "startTime": "2026-12-31T19:00Z"
-        },
-        {
-          "game": "SMU Mustangs vs UCLA Bruins",
+          "game": "Iowa Hawkeyes vs Notre Dame Fighting Irish",
           "betType": "total",
-          "pick": "Under 49.5",
-          "odds": "-116",
+          "pick": "Under 44.5",
+          "odds": "-118",
           "confidence": "high",
-          "rationale": "The market total opened at 49.5 and has experienced steady downward pressure across sportsbooks toward 48.5. SMU's offense has been decimated by bowl opt-outs and portal entries, stripped of starting tailback Kendrick Raphael and top aerial weapons Yannick Smith and Randy Pittman Jr. They face a relentless UCLA defense that prioritizes takeaways and excels in disruption. UCLA will likely establish a methodical rushing attack to salt away possessions rather than push an aggressive tempo. As long as UCLA's defense prevents explosive splash plays against SMU's backup playmakers, this matchup should comfortably stay under the 49.5 threshold.",
-          "awayRecord": "7-5",
-          "homeRecord": "10-3",
-          "startTime": "2026-12-31T19:00Z"
+          "rationale": "This Cotton Bowl quarterfinal features two of college football's elite defensive units, as Iowa allows an FBS-best 12.7 points per game and Notre Dame surrenders just 13.2 points along with a nation-leading 256.7 total yards per game. Notre Dame enters refreshed after a 33-day layoff that allowed key defensive starters such as Kyngstonn Viliamu-Asa, Drayk Bowen, and Brauntae Johnson to return to full health. Iowa's offense operates at one of the slowest tempos in the country, relying heavily on field-position battle, punting, and safe between-the-tackles runs that bleed the game clock. Betting action has shaded the under down with juice sitting heavily at -118, demonstrating sharp respect for the defensive profiles of both sides. For this wager to cash, both teams must sustain their regular-season red-zone dominance and keep explosive chunk touchdowns to a minimum.",
+          "awayRecord": "11-2",
+          "homeRecord": "11-1",
+          "startTime": "2027-01-01T17:00Z",
+          "awayLast5": [
+            "W"
+          ]
         },
         {
-          "game": "Florida Gators vs Nebraska Cornhuskers",
-          "betType": "total",
-          "pick": "Under 47.5",
-          "odds": "-110",
-          "confidence": "medium",
-          "rationale": "Nebraska arrives at Raymond James Stadium boasting one of the country's most formidable defenses, ranking inside the top 15 nationally in scoring, total, and rushing defense. Florida will be without its offensive focal point, star running back Jadan Baugh (1,057 yards, 17 rushing touchdowns), who opted out to prepare for the NFL Draft. Both defensive fronts hold massive pass-rushing edges, led by Florida's Jayden Woods (10 sacks) and Nebraska's Jahsear Whittington (5.5 sacks), which will disrupt pocket timing for both Anthony Colandrea and Aaron Philo. With Florida relying on backup rushers and Nebraska favoring conservative game-management, possessions will be milked and points will be at a premium. Under 47.5 hits if red-zone trips result in field goals rather than touchdowns.",
-          "awayRecord": "8-4",
-          "homeRecord": "7-5",
-          "startTime": "2026-12-31T17:00Z"
-        },
-        {
-          "game": "USC Trojans vs Ole Miss Rebels",
+          "game": "Texas Longhorns vs Wake Forest Demon Deacons",
           "betType": "spread",
-          "pick": "Ole Miss Rebels -4.5",
-          "odds": "-120",
-          "confidence": "medium",
-          "rationale": "Line movement has pushed Ole Miss from -3.5 up to -4.5 as sharp money fades an undermanned USC defense. The Trojans will take the field at Allegiant Stadium without star defensive end Luke Wafle and are forced to deploy a patchwork secondary and skeleton crew at linebacker due to opt-outs and departures. Ole Miss quarterback Trinidad Chambliss has a prime opportunity to exploit this depleted back seven in his final collegiate start. While USC quarterback Jayden Maiava remains dangerous, the Trojans will also be without offensive linemen Elijah Vaikona and Cash Jacobsen, leaving them vulnerable to Ole Miss's 32-sack pass rush. If the Rebels' defensive front pressures Maiava into early mistakes, Ole Miss should pull away to cover the short spread.",
-          "awayRecord": "9-3",
-          "homeRecord": "8-4",
-          "startTime": "2026-12-31T20:45Z"
+          "pick": "Texas Longhorns -3.5",
+          "odds": "-105",
+          "confidence": "high",
+          "rationale": "Texas enters the Rose Bowl riding high after a commanding 44-18 first-round rout of Boise State, powered by quarterback Arch Manning and a suffocating run defense that conceded just 38 rushing yards. Wake Forest faces acute institutional disruption after head coach Jake Dickert departed for Michigan, leaving interim coach Justin Kramer to manage the biggest game in program history without their longtime leader. While the Demon Deacons posted an impressive 12-1 campaign, Texas brings a major talent advantage in the trenches where they forced 15 fumbles during the regular season. Despite running back Hollywood Smothers being sidelined with a knee injury, star wideout Ryan Wingo is active to stress Wake Forest's secondary. Texas covers this modest 3.5-point spread by winning the turnover battle and capitalizing on coaching continuity in high-leverage situations.",
+          "awayRecord": "11-3",
+          "homeRecord": "12-1",
+          "startTime": "2027-01-02T01:00Z",
+          "awayLast5": [
+            "W"
+          ]
         },
         {
-          "game": "Baylor Bears vs Missouri Tigers",
+          "game": "Texas Longhorns vs Wake Forest Demon Deacons",
           "betType": "total",
           "pick": "Under 43.5",
-          "odds": "-106",
+          "odds": "-105",
           "confidence": "medium",
-          "rationale": "Both offenses enter the Texas Bowl facing severe transition at the quarterback position, severely curtailing offensive efficiency. Baylor lost starter DJ Lagway and running back Caden Knighten to the transfer portal, forcing backup Nate Bennett under center under an interim staff before Jeff Traylor takes over. Missouri similarly hands the keys to freshman Matt Zollers, meaning head coach Eli Drinkwitz will heavily script the game around bellcow running back Jamal Roberts (1,212 rushing yards). With Roberts grinding out yards against a soft Baylor front, Missouri will bleed the game clock and severely limit total play counts. Barring a flurry of defensive return touchdowns, this matchup sets up as a low-scoring, possession-starved rock fight staying well under 43.5.",
-          "awayRecord": "6-6",
-          "homeRecord": "7-5",
-          "startTime": "2027-01-01T00:30Z"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAB",
-      "picks": [
-        {
-          "game": "UConn Huskies vs Butler Bulldogs",
-          "betType": "total",
-          "pick": "Over 143.5",
-          "odds": "-112",
-          "confidence": "medium",
-          "rationale": "Both offenses have the firepower to eclipse this total, with UConn averaging 81.8 points per game and Butler generating 81.5 points per contest on the season. Butler plays at a brisk pace of 73.1 possessions per game and relies heavily on perimeter volume, attempting 33.4 triples per game and knocking down 11.5 from deep, which matches up favorably against a Huskies defense that has allowed 45% three-point shooting in its losses. Meanwhile, UConn's frontcourt led by Na'jai Hines, who scored a career-high 23 points against Georgetown as the Huskies built a 22-0 paint edge before halftime, should readily exploit a Butler interior defense that just allowed 54% shooting to Marquette. Butler has also shown much sharper ball security at Hinkle Fieldhouse recently, committing just six turnovers against Marquette to ensure fewer wasted possessions. Expect both teams to push into the mid-70s in a high-possession conference battle, carrying the final score past 143.5 points.",
-          "awayRecord": "9-4",
-          "homeRecord": "8-6",
-          "startTime": "2027-01-01T00:00Z"
+          "rationale": "Persistent rainfall in Pasadena has produced soggy, slippery field conditions at the Rose Bowl, setting up a clash dictated by cautious play-calling and ground-heavy ball control. Wake Forest boasts the nation's ninth-ranked scoring defense at 16.7 points per game while yielding just 3.2 yards per carry, creating a difficult matchup for a Texas run game missing back Hollywood Smothers. The Longhorns' defense is equally stingy, allowing just 17.1 points per game and limiting opponent red-zone efficiency throughout the postseason push. Market action has held the total firmly at 43.5, signaling sharp recognition that weather and defensive pressure will limit downfield passing. This under hits as long as both defenses successfully generate stops on third-and-medium and prevent special teams or defensive turnovers from gifting short fields.",
+          "awayRecord": "11-3",
+          "homeRecord": "12-1",
+          "startTime": "2027-01-02T01:00Z",
+          "awayLast5": [
+            "W"
+          ]
         },
         {
-          "game": "UConn Huskies vs Butler Bulldogs",
+          "game": "BYU Cougars vs Georgia Bulldogs",
+          "betType": "total",
+          "pick": "Under 49.5",
+          "odds": "-105",
+          "confidence": "medium",
+          "rationale": "Georgia enters the Peach Bowl surrendering just 13.1 points per game behind one of the country's most formidable defensive fronts. BYU head coach Kalani Sitake intends to play a deliberate, ball-control style around dual-threat quarterback Bear Bachmeier, intentionally running down the play clock to limit Georgia's offensive touches. Kirby Smart routinely relies on conservative ground game scripts in postseason environments, evidenced by Georgia possessing the ball for over 38 minutes in their 34-17 SEC Championship win over Texas. The Cougars' defense showed postseason resilience by forcing timely turnovers in their 31-21 first-round victory over Indiana and limiting deep explosive passing plays all season. If both squads lean into interior rushing attempts and avoid rapid scores, the total should comfortably stay beneath the 49.5-point threshold.",
+          "awayRecord": "11-2",
+          "homeRecord": "12-1",
+          "startTime": "2027-01-01T21:00Z",
+          "awayLast5": [
+            "W"
+          ]
+        },
+        {
+          "game": "BYU Cougars vs Georgia Bulldogs",
           "betType": "spread",
-          "pick": "Butler Bulldogs +8.5",
-          "odds": "-116",
-          "confidence": "high",
-          "rationale": "UConn enters Hinkle Fieldhouse severely compromised in the backcourt, missing preseason Big East Player of the Year Silas Demary Jr. after hand surgery alongside sidelined key contributors Solo Ball (hamstring) and Nik Khamenia (foot). Butler is 7-2 straight-up at home this season, whereas Dan Hurley's Huskies have struggled away from Storrs with a 1-4 record in road and neutral settings, including an 0-1 mark in true road games. The Bulldogs received a major lift with primary scorer and playmaker Jalen Jackson (17.0 PPG) returning from concussion protocol to join Eduardo Klafke, who is coming off a career-best 26-point performance against Marquette. Sharp money has moved this spread down from double-digit opening numbers toward +8.5, respecting Butler's top-tier three-point shooting (fifth nationally) against UConn's thin guard rotation. If Butler continues to protect the basketball at home and connects on double-digit triples, the Bulldogs will easily keep this matchup within the 8.5-point cushion.",
-          "awayRecord": "9-4",
-          "homeRecord": "8-6",
-          "startTime": "2027-01-01T00:00Z"
+          "pick": "BYU Cougars +17.5",
+          "odds": "-108",
+          "confidence": "medium",
+          "rationale": "BYU enters this quarterfinal clash at Mercedes-Benz Stadium carrying an impressive 9-4 record against the spread, having already showcased their physical pedigree by upsetting Notre Dame and beating Indiana 31-21. Georgia is a deserved favorite, but the Bulldogs face a 27-day layoff and have stumbled in this exact quarterfinal round in consecutive seasons, suffering upset losses. While Georgia ruled out several defensive reserves including Amaris Williams and AJ Kruah, BYU's offensive line has held up against high-level pass rushers and paved the way for Bachmeier's efficient ground production. The spread ticked up to 17.5 after opening lower, providing an inflated number for an underdog that matches up well in the trenches and limits explosive plays. BYU covers this hefty 17.5-point cushion by executing sustained rushing drives and avoiding multi-score Georgia transition bursts.",
+          "awayRecord": "11-2",
+          "homeRecord": "12-1",
+          "startTime": "2027-01-01T21:00Z",
+          "awayLast5": [
+            "W"
+          ]
         }
       ]
     }
   ],
   "playerProps": [
     {
+      "player": "Stephon Castle",
+      "team": "San Antonio Spurs",
+      "game": "San Antonio Spurs @ Washington Wizards",
+      "propType": "assists",
+      "pick": "Stephon Castle Over 7.5 Assists",
+      "odds": "+104",
+      "confidence": "high",
+      "rationale": "With starting guard De'Aaron Fox sidelined due to a hamstring strain, Castle assumes full control as the Spurs' primary playmaker and ballhandler. In his most recent start without Fox, Castle logged 34 minutes and dished out 14 assists against Charlotte. Washington ranks among the bottom tiers of the league in perimeter defense and assists allowed per game, giving Castle a massive usage spike to eclipse this line.",
+      "caution": null
+    },
+    {
+      "player": "Daniss Jenkins",
+      "team": "Detroit Pistons",
+      "game": "Orlando Magic @ Detroit Pistons",
+      "propType": "points",
+      "pick": "Daniss Jenkins Over 13.5 Points",
+      "odds": "-122",
+      "confidence": "high",
+      "rationale": "Detroit will be without lead playmaker Cade Cunningham due to right knee tendinopathy, thrusting Jenkins into the starting point guard role and lead creator duties. Jenkins has averaged 15.5 points and over 32 minutes per game across his last 20 outings when Cunningham has been limited or out. With John Collins also sidelined, Detroit relies heavily on Jenkins' shot creation against an Orlando roster missing multiple key defenders.",
+      "caution": null
+    },
+    {
       "player": "Desmond Bane",
       "team": "Orlando Magic",
-      "game": "Orlando Magic vs Indiana Pacers",
+      "game": "Orlando Magic @ Detroit Pistons",
       "propType": "points",
-      "pick": "Desmond Bane Over 19.5 Points",
+      "pick": "Desmond Bane Over 18.5 Points",
+      "odds": "-118",
+      "confidence": "high",
+      "rationale": "Orlando enters this matchup missing its top two offensive stars, Paolo Banchero and Franz Wagner, leaving Bane as the undisputed focal point of the offense. Bane has cleared 18.5 points in seven of his last ten games while averaging 19.3 points on the season in 33.6 minutes per contest. Facing Detroit's backcourt, Bane's shot volume and 25%+ projected usage rate create an ideal scenario for a high-scoring night.",
+      "caution": null
+    },
+    {
+      "player": "Santi Aldama",
+      "team": "Dallas Mavericks",
+      "game": "Dallas Mavericks @ Houston Rockets",
+      "propType": "points",
+      "pick": "Santi Aldama Over 15.5 Points",
       "odds": "-115",
-      "confidence": "high",
-      "rationale": "Orlando is severely depleted with primary stars Paolo Banchero and Franz Wagner both ruled out due to ankle injuries, vacating nearly 50 combined points per game of team scoring. In their absence, Bane steps into the clear alpha scoring role as the primary perimeter creator and focal point of the Magic offense. Facing an Indiana defense missing Tyrese Haliburton, Bane is projected to see heavy usage and 18-20+ shot attempts, giving him a massive scoring projection relative to this line.",
-      "caution": null
-    },
-    {
-      "player": "Onyeka Okongwu",
-      "team": "Atlanta Hawks",
-      "game": "Milwaukee Bucks vs Atlanta Hawks",
-      "propType": "points",
-      "pick": "Onyeka Okongwu Over 15.5 Points",
-      "odds": "-115",
-      "confidence": "high",
-      "rationale": "Atlanta remains without primary forward Jalen Johnson due to an ankle injury, funneling substantial frontcourt touches and rim-running duties directly to Okongwu. Okongwu has flourished in an expanded offensive role, averaging 21 points per game over his last five outings. Milwaukee enters having lost 11 consecutive games while missing interior anchor Myles Turner, giving Okongwu an ideal matchup to clear his line.",
-      "caution": null
-    },
-    {
-      "player": "Carter Bryant",
-      "team": "San Antonio Spurs",
-      "game": "San Antonio Spurs vs Charlotte Hornets",
-      "propType": "points",
-      "pick": "Carter Bryant Over 5.5 Points",
-      "odds": "-115",
-      "confidence": "high",
-      "rationale": "San Antonio has ruled out both starting point guard De'Aaron Fox and key wing scorer Keldon Johnson, opening up meaningful rotational minutes. Bryant has capitalized on the vacated perimeter minutes by scoring 21 and 18 points in his last two games. The books have been slow to adjust his scoring line upward from bench-warmer pricing, leaving a massive edge for him to score at least six points.",
-      "caution": null
-    },
-    {
-      "player": "Shai Gilgeous-Alexander",
-      "team": "Oklahoma City Thunder",
-      "game": "Miami Heat vs Oklahoma City Thunder",
-      "propType": "points",
-      "pick": "Shai Gilgeous-Alexander Over 31.5 Points",
-      "odds": "-120",
-      "confidence": "high",
-      "rationale": "Oklahoma City is missing crucial co-stars Jalen Williams and Chet Holmgren, alongside perimeter guards Cason Wallace and Ajay Mitchell. This leaves Gilgeous-Alexander shouldering an extraordinary 38%+ usage rate, as demonstrated by his 40-point explosion on Tuesday against Milwaukee. Against a Miami squad that struggles with elite downhill guards, SGA is primed for heavy minutes and volume to surpass 31.5 points.",
-      "caution": null
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "Denver Nuggets",
-      "game": "Denver Nuggets vs Minnesota Timberwolves",
-      "propType": "assists",
-      "pick": "Nikola Jokic Over 9.5 Assists",
-      "odds": "-110",
-      "confidence": "high",
-      "rationale": "Minnesota enters tonight missing Anthony Edwards, Bones Hyland, Jonathan Kuminga, and Terrence Shannon, weakening their perimeter containment and transition resistance. Jokic averages 8.9 assists per game on the season and commands the high post as Denver's offensive engine. With Minnesota's compromised perimeter rotation, Jokic's ability to pick apart compromised coverages and find Jamal Murray and cutters gives him immense assist upside.",
+      "confidence": "medium",
+      "rationale": "Dallas is severely short-handed with Kyrie Irving and P.J. Washington ruled out, while Cooper Flagg is doubtful with an arm contusion. In Tuesday's win over Miami, Aldama stepped up to deliver 24 points on 16 shots in 32 minutes of action. With a massive scoring void across the Mavericks' rotation, Aldama will see elevated volume and extended run as one of Dallas' primary scoring options.",
       "caution": null
     }
   ]
